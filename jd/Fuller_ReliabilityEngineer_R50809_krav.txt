@@ -1,0 +1,13 @@
+# Requirements for Reliability Engineer III (Fuller Technologies, R50809, Copenhagen), English, verbatim from the posting
+Bachelor’s degree in Mechanical Engineering or a related engineering discipline.
+At least eight years of experience in reliability engineering, maintenance engineering, asset management, or a related field.
+Extensive experience developing and applying Failure Mode, Effects, and Criticality Analysis (FMECA) or similar reliability methodologies.
+Experience with Integrated Logistic Support (ILS), Integrated Product Support (IPS), Reliability-Centered Maintenance (RCM), or comparable methodologies.
+Experience supporting heavy industrial equipment, preferably within cement, mining, aggregates, power generation, oil and gas, or another process industry.
+Fluency in written and spoken English.
+Willingness to travel up to 10%.
+Proficiency in software, scripting, and analytics tools such as Python, SQL, and Power BI.
+Familiarity with S-Series standards, including S1000D, S2000M, and S3000L.
+Experience providing technical leadership, mentoring, or leading technical projects.
+Strong analytical, critical-thinking, and problem-solving skills.
+Sound knowledge of mechanical equipment and engineering principles.
