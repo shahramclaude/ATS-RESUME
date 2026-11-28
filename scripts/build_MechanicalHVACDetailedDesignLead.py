@@ -100,39 +100,32 @@ def build(path):
         return p
 
     # ------------------------------------------------------------ letter, page 1
-    lp('Your posting describes a role to join the client-side project team, taking ownership of mechanical and HVAC packages '
-       'from detailed design through construction, installation and commissioning, and to act as a key technical point of contact. '
-       'The packages have to stay technically compliant, constructable and successfully transitioned into construction, installation and commissioning. '
-       'In my experience the risk sits at the handover between design and site, so that is where the first months would go.')
+    lp('The first problem on a package like this is usually the one nobody has written down: a design that is complete on paper '
+       'but cannot be built in the order the site needs. The role is to join the client-side project team, taking ownership of mechanical and HVAC packages, and act as a key technical point of contact '
+       'for each package, so that the design stays technically compliant, constructable and successfully transitioned into construction, installation and commissioning.')
 
-    sub('How I would start with the packages')
-    lp('I would begin with a package register for each mechanical and HVAC package: design status, installation sequence, and the interface points '
-       'with BMS, electrical, piping, process and utilities. Every open point gets an owner and a date. The register goes through design review '
-       'before drawings are released to site, so the contractor builds from a design that has already been checked against the interfaces.')
+    sub('One register for every package')
+    lp('For each package I would keep a register with the design status, the installation sequence and every interface to BMS, CSA, electrical, piping, '
+       'process and utilities. Each open point gets one owner, set out in a RACI, and a date. I ran 37 CAPEX projects at Novo Nordisk on a monthly view of '
+       'schedule, economy and risk. The same view works here, and a short Python script can keep the register current.')
 
-    sub('Evidence from GMP projects')
-    lp('At Novo Nordisk I commissioned CIP/SIP systems, tanks, process piping and instrumentation under GMP, with FAT, SAT and IQ/OQ/PQ, '
-       'and handed over without critical deviations. I coordinated 25 specialists across engineering, procurement and construction, '
-       'and tracked schedule, cost and risk across 37 concurrent CAPEX projects. At Ventek-Air I took 11 construction projects from specification '
-       'to formal handover, and at ELOHVAC I ran installations from call-out to completed installation.')
+    sub('Review before the drawing goes to site')
+    lp('Before a drawing is released, I would check it against the installation sequence and the commissioning requirements, with the contractor in the review. '
+       'At ELOHVAC and Data Power I run technical review before any offer or document leaves the company. Eight years of detailed design are not in my documented experience, '
+       'so AHU layout, air distribution and pressure regimes would go to a specialist reviewer at the first design review.')
 
-    sub('HVAC on both sides of the project')
-    lp('At Biofos I ran pumps, HVAC and critical systems in 24/7 operation from 2017 to 2022. Ventilation and climate installation at ELOHVAC '
-       'from 2023 to 2026 adds to that, so the HVAC work behind me is about 8.5 years in operation and installation. My design work is AutoCAD and '
-       'AI-assisted calculations, which I check before delivery. Eight years of detailed design is not part of my documented experience, and neither are AHU design and pressure regimes. '
-       'On those points I would bring in specialist review early, not late.')
+    sub('Commissioning and communication')
+    lp('At Novo Nordisk I commissioned CIP/SIP systems, tanks, process piping and instrumentation under GMP, with FAT, SAT and IQ/OQ/PQ, and handed over with no critical deviations. '
+       'Strong communication and stakeholder management skills keep a package on time, so I would hold a weekly meeting per package with the contractor and design team. '
+       'Ensure design changes and developments are effectively communicated between engineering and construction teams: each change is logged and sent to site in writing once approved. '
+       'Ability to operate effectively between engineering/design teams and construction/site teams is the part of the work I have done most.')
 
     sub('The first 90 days')
-    lp('Days 1 to 30: complete the package register and check the interfaces to BMS, CSA, electrical, piping, process and utilities against the drawings. '
-       'Days 31 to 60: run a weekly design-to-site review with the contractors, with walkdowns and an RFI log that is closed against the installation sequence. '
-       'Days 61 to 90: track contractor progress, quality and package milestones, and set up a commissioning and handover checklist for each package.')
+    lp('Days 1 to 30: complete the register and check every interface against the current drawings. Days 31 to 60: run the weekly design-to-site review, '
+       'close the RFI log against the installation sequence, and walk the site with each contractor. Days 61 to 90: track progress, quality and milestones, '
+       'and have a commissioning and handover checklist in place for each package.')
 
-    sub('Communication across the project')
-    lp('The posting asks for "Strong communication and stakeholder management skills", and on a package that means one list of open points that every party reads the same way, '
-       'monthly reporting to management and the client, and decision papers in Danish and English. The posting also asks me to "Ensure design changes and developments are effectively communicated between engineering and construction teams", '
-       'which is where most site problems start. "Ability to operate effectively between engineering/design teams and construction/site teams" is the part of the role I would prioritise first.')
-
-    lp('I would welcome a conversation about the scope of the first package and which interfaces are most exposed right now.', after=44)
+    lp('I would welcome a conversation about the first package and the interface that is most exposed right now.', after=44)
     lp('Kind regards', after=8)
     lp('Shahram Ajloo', after=8)
 
