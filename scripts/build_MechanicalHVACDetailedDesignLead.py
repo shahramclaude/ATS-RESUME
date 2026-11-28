@@ -100,41 +100,48 @@ def build(path):
         return p
 
     # ------------------------------------------------------------ letter, page 1
-    lp('I am applying for the Mechanical & HVAC Detailed Design Lead role. The role is to join the client-side project team, '
-       'taking ownership of mechanical and HVAC packages from detailed design through construction, installation and commissioning, and to act as a key technical point of contact. '
-       'The packages have to be technically compliant, constructable, and successfully transitioned into construction, installation and commissioning. '
-       'That is the sequence I have worked in on GMP-regulated CAPEX projects, and I would bring that discipline to the package.')
+    lp('Your posting describes a role to join the client-side project team, taking ownership of mechanical and HVAC packages '
+       'from detailed design through construction, installation and commissioning, and to act as a key technical point of contact. '
+       'The packages have to stay technically compliant, constructable and successfully transitioned into construction, installation and commissioning. '
+       'In my experience the risk sits at the handover between design and site, so that is where the first months would go.')
 
-    sub('Design that survives construction')
-    lp('At Novo Nordisk I commissioned CIP/SIP systems, tanks, process piping and instrumentation with FAT, SAT and IQ/OQ/PQ, and I handed over with zero critical deviations. '
-       'For each package I check that the design can be built in the sequence the site needs before it goes out. At ELOHVAC and Data Power I apply technical review before any offer or document leaves the company, '
-       'and I use AI-assisted calculations for sizing and design variants, checked before they reach the client.')
+    sub('How I would start with the packages')
+    lp('I would begin with a package register for each mechanical and HVAC package: design status, installation sequence, and the interface points '
+       'with BMS, electrical, piping, process and utilities. Every open point gets an owner and a date. The register goes through design review '
+       'before drawings are released to site, so the contractor builds from a design that has already been checked against the interfaces.')
 
-    sub('Interfaces across the project')
-    lp('I have coordinated 25 specialists across engineering, procurement and construction at Novo Nordisk, and I have run 37 concurrent CAPEX projects with one plan for schedule, '
-       'economy and risk. I have worked with BMS, CTS and KNX, SCADA and PLC, electrical systems and process piping. The interfaces I have not yet managed are CSA and utilities, '
-       'and I would name that gap early in the package review.')
+    sub('Evidence from GMP projects')
+    lp('At Novo Nordisk I commissioned CIP/SIP systems, tanks, process piping and instrumentation under GMP, with FAT, SAT and IQ/OQ/PQ, '
+       'and handed over without critical deviations. I coordinated 25 specialists across engineering, procurement and construction, '
+       'and tracked schedule, cost and risk across 37 concurrent CAPEX projects. At Ventek-Air I took 11 construction projects from specification '
+       'to formal handover, and at ELOHVAC I ran installations from call-out to completed installation.')
 
-    sub('HVAC in operation and installation')
-    lp('I have run pumps, HVAC and critical systems in 24/7 operation at Biofos from 2017 to 2022, and I have installed ventilation and climate systems through to handover at ELOHVAC from 2023 to 2026. '
-       'That is about 8.5 years of HVAC work, in operation and installation. I have not held a design-lead title, and I do not hold eight years of detailed design. '
-       'AHUs, air distribution and pressure regimes are not part of my documented experience.')
+    sub('HVAC on both sides of the project')
+    lp('At Biofos I ran pumps, HVAC and critical systems in 24/7 operation from 2017 to 2022. Ventilation and climate installation at ELOHVAC '
+       'from 2023 to 2026 adds to that, so the HVAC work behind me is about 8.5 years in operation and installation. My design work is AutoCAD and '
+       'AI-assisted calculations, which I check before delivery. Eight years of detailed design is not part of my documented experience, and neither are AHU design and pressure regimes. '
+       'On those points I would bring in specialist review early, not late.')
 
-    sub('Communication with engineering and site')
-    lp('Ensure design changes and developments are effectively communicated between engineering and construction teams. '
-       'I write monthly reporting for management and clients and decision papers in Danish and English. '
-       'Strong communication and stakeholder management skills are what I bring to each package. Ability to operate effectively between engineering/design teams and construction/site teams is the part of the role I would start with, '
-       'and I would welcome a conversation about the first package scope and how the interfaces are split.', after=44)
+    sub('The first 90 days')
+    lp('Days 1 to 30: complete the package register and check the interfaces to BMS, CSA, electrical, piping, process and utilities against the drawings. '
+       'Days 31 to 60: run a weekly design-to-site review with the contractors, with walkdowns and an RFI log that is closed against the installation sequence. '
+       'Days 61 to 90: track contractor progress, quality and package milestones, and set up a commissioning and handover checklist for each package.')
+
+    sub('Communication across the project')
+    lp('The posting asks for "Strong communication and stakeholder management skills", and on a package that means one list of open points that every party reads the same way, '
+       'monthly reporting to management and the client, and decision papers in Danish and English. The posting also asks me to "Ensure design changes and developments are effectively communicated between engineering and construction teams", '
+       'which is where most site problems start. "Ability to operate effectively between engineering/design teams and construction/site teams" is the part of the role I would prioritise first.')
+
+    lp('I would welcome a conversation about the scope of the first package and which interfaces are most exposed right now.', after=44)
     lp('Kind regards', after=8)
     lp('Shahram Ajloo', after=8)
 
     # ------------------------------------------------------------ CV, pages 2-3
     m.page_break()
     m.resume_header(NAME, BANNER_RESUME, CONTACT, 'PROFILE')
-    m.para('Licensed electrical master craftsman (LV/MV/HV) with about 8.5 years of HVAC operation and installation at Biofos and ELOHVAC, '
-           'GMP commissioning under FAT, SAT and IQ/OQ/PQ at Novo Nordisk, and 37 concurrent CAPEX projects. '
-           'Interfaces with BMS, CTS/KNX, SCADA, electrical and process piping. Eight years of detailed design and AHU and pressure-regime experience are not documented. '
-           'PRINCE2 certified. Danish and English.', after=32)
+    m.para('Licensed electrical master craftsman (LV/MV/HV). About 8.5 years of HVAC operation and installation at Biofos and ELOHVAC, '
+           'GMP commissioning at Novo Nordisk under FAT, SAT and IQ/OQ/PQ, and 37 concurrent CAPEX projects. '
+           'Works across BMS, CTS/KNX, SCADA, electrical and process piping interfaces. PRINCE2 certified. Danish and English.', after=32)
 
     m.section('TECHNICAL AND PROJECT WORK')
     tasks = [
