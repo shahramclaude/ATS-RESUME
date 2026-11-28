@@ -1,0 +1,10 @@
+# Requirements for Chief Specialist Engineer – electrical system design and grid integration (Ramboll, Odense C), English, verbatim from the posting
+Strong OEM experience, combined with hands-on modelling experience.
+Deep expertise with electrical grid-forming equipment and FACTS, such as (e-)STATCOMs and frequency converters.
+Experience with electrical system design and modelling, including PowerFactory and PSCAD.
+Hands-on experience with grid compliance and grid integration processes for utility-scale installations, such as BESS, renewables and data centres.
+Excellent managerial skills and at least five years of experience leading large and complex electrical packages.
+Strong communication and client management skills.
+Lead electrical system design from feasibility and FEED through design, execution and construction.
+Lead oversight engineering (OE) for large power installations, including employers requirements, tender facilitation, evaluation, contractor oversight, design review, quality assurance, issue handling.
+Lead and facilitate the technical dialogue on TSO and DSO level to pro-actively identify and address requirements through design.
