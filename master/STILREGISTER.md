@@ -537,6 +537,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #458 | ABB — Produktchef, maksimalafbrydere (JR00052245), Ballerup | Valget før salget | DH (tavlerummet: rådgiver og tavlebygger vælger den, længe før køberen) | Kataloget, kunden, kanalen, kvartalet (produktbog → rådgiver/tavlebygger/installatør/grossist → lager vs. katalog → KPI) | Dansk. Kultur 8/8. Genansøgning af 04.11-filen, intet genbrugt. Maksimalafbrydere ja, kommunikation fra afbrydere/relæer ja, kunde-/grossistdialog ja. QA: 15/15+DYBDE, 8/8, 100/100, ATS 64/64, sider 4 (0,82/0,93/0,88/0,84). |
 | #459 | ABB — Associate Project Manager, Medium Voltage Products (JR00053272), Middelfart | Small projects fall on the details | DI (tyve små detaljer: leverance, kabel, kundens mening, faktura) | Mandag, milepæl, månedsslut (uge → milepæl → økonomi → luk) | Engelsk (opslaget er engelsk; dansk/engelsk-blanding forkastet). Kultur 8/8. Tredje ABB, intet genbrugt. MV/HV fra DIS/CREADIS-bekræftelsen. Middelfart: flytning eller pendling, ikke et løfte. QA: 14/14+DYBDE, 8/8, 100/100, ATS 59/59, sider 4 (0,81/0,94/0,90/0,78). |
 | #460 | WSP — Projektleder til indledende forureningsundersøgelser, Aarhus | Fundet før maskinen | E (arkivet: boringen bliver placeret forkert, længe før boret kommer ud af bilen) | Arkivet, grunden, felt, rapporten, økonomien (historik → oplæg → besigtigelse → felt → rapport → økonomi) | Dansk (opslaget er dansk; sprogtjek 0 engelske ord). Kultur 7/7. Forureningsfaget er et ærligt hul; Biofos og feltkoordinering bærer. QA: 13/13+DYBDE, 7/7, 100/100, ATS 57/57, sider 4 (0,72/0,91/0,93/0,79). |
+| #461 | Terma — Test Systems Manager, Space Electronics | The team is the instrument | F (den første fejl testsystemet overser: konsekvensen i en satellit, der ikke kan repareres) | Architecture, verification, non-conformance, people (design → bevis → fejl → team) | Engelsk (opslaget er engelsk). Kultur 7/7. Sikkerhedsgodkendelse nævnt åbent som villighed + dansk permanent opholdstilladelse, ikke som opnået godkendelse. QA: 14/14+DYBDE, 7/7, 100/100, ATS 73/73, sider 4 (0,84/0,94/0,91/0,93). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -1027,3 +1028,23 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   sprogtjek DA (0 engelske ord), 4 sider (0,72/0,91/0,93/0,79).
 - **Mod #459:** register, åbning (E mod DI) og struktur er alle tre nye. style_guard 3/3.
 - **Mod WSP 05.11.2026** (Afdelingschef, Havne og Geoteknik): intet genbrugt — anden by, andet fag, anden rolle.
+
+### #461 — Terma · Test Systems Manager, Space Electronics (29.11.2026)
+
+- **Register:** the team is the instrument. Et testsystem er kun så godt som den første fejl, det overser,
+  og et team er kun så godt som den svageste verifikation, det kan stå inde for.
+- **Åbning:** F, konsekvensen. Fejlen viser sig et helt andet sted og et helt andet tidspunkt: i en
+  satellit, der ikke kan repareres, måneder senere.
+- **Struktur:** architecture, verification, non-conformance, people. Side 1 går fra design til bevis til
+  fejl til team, ikke fra rolle til rolle.
+- **Sprog:** engelsk, fordi opslaget er engelsk.
+- **Sikkerhedsgodkendelsen:** brugeren valgte 29.11.2026 at nævne den åbent. Dokumentet skriver
+  villighed, dansk permanent opholdstilladelse og bopæl/arbejde i Danmark siden 2010, og siger
+  eksplicit, at en godkendelse ikke er opnået endnu. Iransk statsborgerskab er ikke nævnt i brevet
+  (bindende praksis fra Terma QM 26.11.2026), men står i researchnotens tjekpunkter.
+- **Huller:** elektronikingeniøruddannelse, hardware/software-testsystemer i udviklingsmiljø og
+  rumdomænet. Alle tre står faktuelt i kravmatrixen.
+- **QA:** policy 14/14 + DYBDE, kultur 7/7 (100 %), humanisering 100/100, ATS 73/73, sprogtjek EN
+  (0 danske ord), 4 sider (0,84/0,94/0,91/0,93).
+- **Mod #431 Terma QM (samme firma)** og **Terma 05.11.2026**: register, åbning og struktur er alle nye.
+  style_guard 3/3.
