@@ -160,7 +160,7 @@ ROWS = [
      "Documented in a regulated setting, not in clinical care. Zero critical findings at handover on 37 CAPEX projects under GMP/FDA/EMA, with FAT/SAT and IQ/OQ/PQ. The clinical consequence of a design decision would be new to me, and it changes the standard, not the method."),
 
     ("You enjoy finding pragmatic solutions, testing them and iterating until the design holds.",
-     "Documented. Fault diagnosis and repair on industrial electrical and mechanical systems since 2003, root cause with A3, 5 Whys and Ishikawa, then a fix that can be built, tested and handed over. The measure is whether it survives the first week of real use. Documented."),
+     "Documented. Fault diagnosis and repair on industrial electrical and mechanical systems since 2003, root cause with A3, 5 Whys and Ishikawa, then a fix that can be built, tested and handed over. The measure is whether it survives the first week of real use with the operators who run the line."),
 ]
 
 
