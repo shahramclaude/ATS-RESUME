@@ -539,6 +539,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #460 | WSP — Projektleder til indledende forureningsundersøgelser, Aarhus | Fundet før maskinen | E (arkivet: boringen bliver placeret forkert, længe før boret kommer ud af bilen) | Arkivet, grunden, felt, rapporten, økonomien (historik → oplæg → besigtigelse → felt → rapport → økonomi) | Dansk (opslaget er dansk; sprogtjek 0 engelske ord). Kultur 7/7. Forureningsfaget er et ærligt hul; Biofos og feltkoordinering bærer. QA: 13/13+DYBDE, 7/7, 100/100, ATS 57/57, sider 4 (0,72/0,91/0,93/0,79). |
 | #461 | Terma — Test Systems Manager, Space Electronics | The team is the instrument | F (den første fejl testsystemet overser: konsekvensen i en satellit, der ikke kan repareres) | Architecture, verification, non-conformance, people (design → bevis → fejl → team) | Engelsk (opslaget er engelsk). Kultur 7/7. Sikkerhedsgodkendelse nævnt åbent som villighed + dansk permanent opholdstilladelse, ikke som opnået godkendelse. QA: 14/14+DYBDE, 7/7, 100/100, ATS 73/73, sider 4 (0,84/0,94/0,91/0,93). |
 | #462 | PRO\|VENTILATION — Tilbudsberegner, Rødovre | Tilbuddet skal kunne bygges | B (negationen: det er ikke prisen, der vælter tilbuddet, men posten ingen fangede) | Udbud, mængde, pris, byggeplads (læs → tæl → prissæt → byg) | Dansk (opslaget er dansk). Kultur 6/6. Bedste match i serien: ventilation, kalkulation, mængdeudtag, brandkrav og AI er dokumenteret. Fire nye brugerbekræftelser. QA: 15/15+DYBDE, 6/6, 100/100, ATS 66/66, sider 4 (0,77/0,93/0,92/0,65). |
+| #463 | HydraSpecma — Sales Manager Danmark, B2B, Skjern og Silkeborg | Regningen betales af den kunde, ingen har ringet til | G (spørgsmålet kunden stiller på det første møde) | Porteføljen, jagten, forhandlingen, teamet (kend → jag → luk → led) |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -1069,3 +1070,31 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **QA:** policy 15/15 + DYBDE, kultur 6/6 (100 %), humanisering 100/100, ATS 66/66, sprogtjek DA
   (0 engelske ord), 4 sider (0,77/0,93/0,92/0,65).
 - **Mod #461:** register, åbning (B mod F) og struktur er alle tre nye. style_guard 3/3.
+
+### #463 — HydraSpecma · Sales Manager Danmark, B2B (29.11.2026)
+
+- **Register:** regningen betales af den kunde, ingen har ringet til. En salgsorganisation måles
+  ikke på det, den forvalter, men på det den selv fandt, og det er den samme logik som hunter-kravet
+  i opslaget.
+- **Åbning:** G, spørgsmålet kunden stiller. "Kan du levere det her, til den pris, og står der nogen
+  hos jer, der kan svare, når det går galt?" Det korte svar er sælgerens, det lange svar kræver
+  organisationen bag. Åbningen bruger opslagets egen pointe om tekniske kompetencer, men som en
+  kundesituation.
+- **Struktur:** porteføljen, jagten, forhandlingen, teamet. Kend kunden, jag den nye, luk aftalen, led
+  dem der gør det. Brevet følger de fire bevægelser og lægger flytteerklæringen og spørgsmålene til
+  dem til sidst.
+- **Sprog:** dansk, fordi opslaget og virksomheden er danske.
+- **Format:** masterdesign med navy banner, profil, opgaver og løsninger, erfaring, uddannelse,
+  kompetencetabel, kravmatrix på 20 rækker, de første 90 dage og spørgsmål til samtalen.
+- **Tre nye brugerbekræftelser 29.11.2026:** flytning til Jylland hvis jobbet er det rigtige
+  (erklæring, ikke pendling), ledelse af salgs- eller KAM-team (praksis uden arbejdsgiver eller
+  periode), hydraulik og væskesystemer med komponenter, slanger, fittings, ventiler og systemer under
+  tryk (praksis, ikke knyttet til navngivet arbejdsgiver eller projekt).
+- **Rettelse undervejs:** "mere end tyve år" om teknisk B2B-salg blev ændret til "arbejdet teknisk
+  siden 2003 og solgt B2B i Danmark siden 2017", fordi kanon ikke bærer tyve år med begge dele.
+  Samme stramning i profil, brev, kravmatrix og research-note.
+- **Match:** ca. 50-55 % før bekræftelserne, ca. 75-80 % efter. Hullet er hydraulik som branche, seks
+  KAM'ere som dokumenteret teamstørrelse og en adresse i Jylland i dag.
+- **QA:** DYBDE 20/20, kultur 5/5 (100 %), humanisering 100/100, ATS 68 nøgleord og 0 mangler,
+  sprogtjek DA (0 engelske ord), 4 sider (0,73/0,93/0,90/0,90).
+- **Mod #462:** register, åbning (G mod B) og struktur er alle tre nye. style_guard 3/3.
