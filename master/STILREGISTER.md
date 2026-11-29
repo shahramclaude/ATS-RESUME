@@ -536,6 +536,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #457 | Quantum Machines — Mechanical Engineer, R&D, Ballerup (Copenhagen) | Evidence on the bench | DG (rack'et om natten: den mekaniske beslutning blev taget af en, der gættede på servicen) | Board, bench, room (begrænsning → første grove byg → overlevelse → fire værktøjer → leverandører → kvartal) | Engelsk. Kultur 8/8. PLM ja uden systemnavn, 3D-print nej, Icepack nej, CE selv ja, box building nej. QA: 19/19+DYBDE, 8/8, 100/100, ATS 0, sider 4 (0,88/0,95/0,94/0,80). |
 | #458 | ABB — Produktchef, maksimalafbrydere (JR00052245), Ballerup | Valget før salget | DH (tavlerummet: rådgiver og tavlebygger vælger den, længe før køberen) | Kataloget, kunden, kanalen, kvartalet (produktbog → rådgiver/tavlebygger/installatør/grossist → lager vs. katalog → KPI) | Dansk. Kultur 8/8. Genansøgning af 04.11-filen, intet genbrugt. Maksimalafbrydere ja, kommunikation fra afbrydere/relæer ja, kunde-/grossistdialog ja. QA: 15/15+DYBDE, 8/8, 100/100, ATS 64/64, sider 4 (0,82/0,93/0,88/0,84). |
 | #459 | ABB — Associate Project Manager, Medium Voltage Products (JR00053272), Middelfart | Small projects fall on the details | DI (tyve små detaljer: leverance, kabel, kundens mening, faktura) | Mandag, milepæl, månedsslut (uge → milepæl → økonomi → luk) | Engelsk (opslaget er engelsk; dansk/engelsk-blanding forkastet). Kultur 8/8. Tredje ABB, intet genbrugt. MV/HV fra DIS/CREADIS-bekræftelsen. Middelfart: flytning eller pendling, ikke et løfte. QA: 14/14+DYBDE, 8/8, 100/100, ATS 59/59, sider 4 (0,81/0,94/0,90/0,78). |
+| #460 | WSP — Projektleder til indledende forureningsundersøgelser, Aarhus | Fundet før maskinen | E (arkivet: boringen bliver placeret forkert, længe før boret kommer ud af bilen) | Arkivet, grunden, felt, rapporten, økonomien (historik → oplæg → besigtigelse → felt → rapport → økonomi) | Dansk (opslaget er dansk; sprogtjek 0 engelske ord). Kultur 7/7. Forureningsfaget er et ærligt hul; Biofos og feltkoordinering bærer. QA: 13/13+DYBDE, 7/7, 100/100, ATS 57/57, sider 4 (0,72/0,91/0,93/0,79). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -1007,3 +1008,22 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   konsekvenserne er konkrete.
 - **Format:** engelsk masterdesign, 4 sider (brev s.1, CV s.2-3, kravmatrix s.3-4, 90 dage + spørgsmål s.4), 78 % sidste side.
 - **Næste gang:** åbning **DJ**, registre skal være nye mod "Small projects fall on the details".
+
+### #460 — WSP, Projektleder til indledende forureningsundersøgelser (29.11.2026)
+
+- **Register:** fundet før maskinen. Tidsforskydningen: undersøgelsesoplægget afgør, hvor boringen bliver
+  sat, og fejlen viser sig som en ny undersøgelse af den samme grund et halvt år senere.
+- **Åbning:** E, tidsforskydningen. Beslutningen ligger uger eller måneder før konsekvensen, og den
+  ligger i arkivet og i oplægget, ikke i boret.
+- **Struktur:** arkivet, grunden, felt, rapporten, økonomien. Side 1 følger sagen fra historik til
+  afsluttet undersøgelse med økonomien som den faste understrøm.
+- **Sprog:** dansk, fordi opslaget og kunderne er danske. Kulturfraser ordret på dansk.
+- **Hullet:** erfaring med indledende forureningsundersøgelser for regionerne findes ikke i kanon.
+  Brugeren valgte 29.11.2026 at bygge med Biofos (fem år i miljøreguleret drift) og feltkoordinering som
+  bro, med hullet stående faktuelt i kravmatrixen. Geologuddannelse er ikke påstået.
+- **Ny brugerbekræftelse:** har stået i felt med prøvetagning og boringer. Brugt som praksis uden
+  arbejdsgiver, periode eller anlæg.
+- **QA:** policy 13/13 + DYBDE, kultur 7/7 (100 %), humanisering 100/100, ATS 57/57 (0 blokeringer),
+  sprogtjek DA (0 engelske ord), 4 sider (0,72/0,91/0,93/0,79).
+- **Mod #459:** register, åbning (E mod DI) og struktur er alle tre nye. style_guard 3/3.
+- **Mod WSP 05.11.2026** (Afdelingschef, Havne og Geoteknik): intet genbrugt — anden by, andet fag, anden rolle.
