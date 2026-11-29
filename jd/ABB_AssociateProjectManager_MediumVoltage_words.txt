@@ -1,61 +1,59 @@
-projektledelse
-projektleder
+project management
+project manager
 associate project manager
-projektkoordinering
-projekter
-milepæle
-tidsplan
+project coordination
+projects
+milestones
+schedule
 scope
-leverance
-aflevering
-projektøkonomi
-økonomi
-fakturering
-cash flow
-ressourceudnyttelse
-risici
-risikostyring
-ændringer
-eskalering
-korrigerende handlinger
-indkøb
-leverandører
-underentreprenører
-kontrakt
-kontraktlige forpligtelser
-kvalitetskrav
-HSE
-arbejdsmiljø
-dokumentation
+delivery
 close-out
+project economics
+financials
+invoicing
+cash flow
+resource utilization
+risks
+risk management
+changes
+escalation
+corrective action
+procurement
+suppliers
+subcontractors
+contract
+contractual obligations
+quality requirements
+HSE
+documentation
 lessons learned
-kunder
-interessenter
-salg
+customers
+stakeholders
+sales
 engineering
 operations
-mellemspænding
-MV
 medium voltage
-koblingsanlæg
-transformere
-beskyttelsesrelæer
+MV
+cables
+switchgear
+transformers
+protection relays
 RTU
 SCADA
-el-teknisk
-elautoriseret maskinmester
-maskinmester
+electrical
+electrical master craftsman
+PRINCE2
 P&L
 CAPEX
-PRINCE2
 A3
 PDCA
 RACI
 SAP
-engelsk
-dansk
+English
+Danish
 Middelfart
 ABB
 Lean
 FAT/SAT
 IQ/OQ/PQ
+handover

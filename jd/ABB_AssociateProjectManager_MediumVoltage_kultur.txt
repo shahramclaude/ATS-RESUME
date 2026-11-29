@@ -1,4 +1,4 @@
-# Arbejdsgiverens egne udtryk fra opslaget (engelsk, ordret). Skal stå ordret i dokumentet.
+# Employer's own phrases from the posting (English, verbatim). Must appear verbatim in the document.
 take responsibility for smaller projects from planning through delivery and close-out
 keep projects moving according to scope, schedule, quality and financial targets
 Collaboration and team spirit are key words for us
