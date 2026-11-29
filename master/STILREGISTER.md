@@ -532,6 +532,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #452 | HOFOR — Maskinmester, drift af vandværker (Søndersø) | Stille drift, sikker vandforsyning | CB (produktet man ikke ser blive lavet) | Værket, systemerne, forbedringerne | Dansk MOTIVERET CV (intet brev, JD-krav). Kultur 13/13. QA: 22/22+DYBDE, 13/13, 100/100, ATS 0, sider 4 (0.50/1.02/0.74). INTEL §283. |
 | #453 | NIRAS — Erfaren Maskinmester, fjernvarmeprojekter (Allerød) | Dybe dyk, klare valg | CC (valget der rækker frem i tiden) | Analyse, tilstand, beslutning | Dansk standard. Kultur 14/14. Hedge: rådgiver/fjernvarme/kraftværk = 'fordel, ikke krav'. QA: 25/25+DYBDE, 14/14, 100/100, ATS 0, sider 4 (0.65/1.02/0.98). INTEL §284. |
 | #455 | Ambu — Systems Engineer, Req 10714, Ballerup | Verification before confidence | DE (den anden dato: den næste skærmgeneration afgøres af, hvad teamet lærer på den nuværende) | Traceability (behov → krav → interface → trade-off → bevis → gate → 90 dage) | Engelsk. Kultur 10/10. Brugerbekræftet 29.11.2026: IEC 60601-1, IEC 60601-2-18 / ISO 80601-2-18, ISO 13485 design control = direkte erfaring. Ikke påstået: endoskopi-hardware, kamera/optik, EMC, ISO 14971, IEC 62366, SaMD, PACS. QA: 32/32+DYBDE, 10/10, 94/100, ATS 0, sider 5 (0,93/0,94/0,90/0,91/0,48). |
+| #456 | Ambu — Senior Mechanical Engineer, Camera Mechanical Design, Req 10713 (v2) | Hands before drawings | DF (den anden dato, vendt: den dag emnet kommer tilbage fra støberiet) | Proof of concept (koncept → prototype → tre problemer → plast/proces → klinisk spec → tre sites → 90 dage) | Engelsk. Kultur 8/8. v2 afløser v1 efter fuldt opslag. Augsburg accepteret med flytning, tysk ikke talt. QA: 23/23+DYBDE, 8/8, 100/100, ATS 0, sider 4 (0,93/0,95/0,91/0,85). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -959,3 +960,14 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **Format:** engelsk masterdesign, 5 sider (brev s.1, CV s.2-3, kravmatrix starter s.3 og slutter s.5). Intet hårdt sideskift
   før matricen, fordi CV'et ellers efterlod halvanden tom side.
 - **Næste gang:** åbning **DF**, registre skal være nye mod "Verification before confidence".
+
+## #456 — Ambu · Senior Mechanical Engineer, Camera Mechanical Design, Req 10713 — v2 (29.11.2026)
+- **Mod forrige dokument (#455 Ambu Systems Engineer):** 3/3 nye akser — register (Hands before drawings vs. Verification
+  before confidence), åbning DF (den anden dato, vendt: den dato der betyder noget, er den dag emnet kommer tilbage fra
+  støberiet og bliver holdt mod tegningen), struktur (Proof of concept: koncept → prototype → de tre problemer → plast og
+  proces → klinisk spec → tre sites → 90 dage). `style_guard.py`: 3/3, godkendt.
+- **Register:** hænder før tegninger. Materiale, tolerance, delen i hånden. Bruges, når rollen dømmes på, om delen kan
+  bygges og holde, ikke på om planen er pæn.
+- **Format:** engelsk masterdesign, 4 sider (brev s.1, CV s.2-3, kravmatrix s.3-4), 85 % fyldt sidste side.
+- **v2 afløser v1 (PR #489):** hele opslaget kom 29.11 med 8 ansvarslinjer, to baser og større kulturafsnit.
+- **Næste gang:** åbning **DG**, registre skal være nye mod "Hands before drawings".

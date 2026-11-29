@@ -1,0 +1,24 @@
+# Requirements from Ambu · Senior Mechanical Engineer, Req 10713, English, verbatim from the posting
+A degree in Mechanical Engineering or a related technical field.
+Experience in mechanical design ideally for compact or precision-engineered systems.
+A hands-on approach to prototyping, testing, and iterating designs.
+Experience with a range of 3D printing technologies is a plus.
+Experience designing plastic parts and compact assemblies for high-volume manufacturing using processes such as injection molding or overmolding.
+A good understanding of how material properties (e.g. processability, chemical resistance, thermal behavior) impact product function and process choices.
+Familiarity with integrating miniature electronic components or camera modules into complex mechanical encapsulations.
+Strong 3D CAD skills (e.g. Creo, SolidWorks, Inventor, or Catia).
+Strong collaboration and communication skills across technical disciplines.
+Fluency in English, both written and spoken.
+Lead mechanical development from proof of concept to validated designs, ensuring robust, compact, and cost-effective solutions.
+Design miniaturized mechanical systems that integrate tightly with optics, electronics, and high-precision molded plastic parts with complex geometries.
+Select materials and processes based on functional requirements, tolerances, mechanical stress, and compatibility with injection molding, 3D printing, or automated assembly.
+Solve complex engineering problems related to thermal management, alignment of optical and imaging elements, sealing against moisture ingress, and the mechanical packaging of delicate electronics.
+Translate clinical and usability needs into clear, feasible mechanical specifications by collaborating with physicians, designers, and R&D teams.
+Create working prototypes for concept validation and manufacturability testing using methods such as 3D printing, machining, and early tool trials.
+Optimize designs for scalable, high-yield manufacturing, including tolerance stack-up, DFMA, and robust design principles.
+Collaborate across functions and locations, including development teams in Denmark, Germany, and Malaysia, as well as global suppliers and technology partners.
+Own the mechanical design of Ambu's next-generation camera modules and assemblies, from early exploration to full-scale production.
+Take a leading part in developing the miniature mechanical assemblies at the heart of Ambu's endoscope platforms.
+Work with ultra-compact designs, new technologies and materials, smart material choices, and high-volume manufacturing.
+Deliver reliable products used in clinical care around the world.
+You enjoy finding pragmatic solutions, testing them and iterating until the design holds.
