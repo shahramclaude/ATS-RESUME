@@ -534,6 +534,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #455 | Ambu — Systems Engineer, Req 10714, Ballerup | Verification before confidence | DE (den anden dato: den næste skærmgeneration afgøres af, hvad teamet lærer på den nuværende) | Traceability (behov → krav → interface → trade-off → bevis → gate → 90 dage) | Engelsk. Kultur 10/10. Brugerbekræftet 29.11.2026: IEC 60601-1, IEC 60601-2-18 / ISO 80601-2-18, ISO 13485 design control = direkte erfaring. Ikke påstået: endoskopi-hardware, kamera/optik, EMC, ISO 14971, IEC 62366, SaMD, PACS. QA: 32/32+DYBDE, 10/10, 94/100, ATS 0, sider 5 (0,93/0,94/0,90/0,91/0,48). |
 | #456 | Ambu — Senior Mechanical Engineer, Camera Mechanical Design, Req 10713 (v2) | Hands before drawings | DF (den anden dato, vendt: den dag emnet kommer tilbage fra støberiet) | Proof of concept (koncept → prototype → tre problemer → plast/proces → klinisk spec → tre sites → 90 dage) | Engelsk. Kultur 8/8. v2 afløser v1 efter fuldt opslag. Augsburg accepteret med flytning, tysk ikke talt. QA: 23/23+DYBDE, 8/8, 100/100, ATS 0, sider 4 (0,93/0,95/0,91/0,84). |
 | #457 | Quantum Machines — Mechanical Engineer, R&D, Ballerup (Copenhagen) | Evidence on the bench | DG (rack'et om natten: den mekaniske beslutning blev taget af en, der gættede på servicen) | Board, bench, room (begrænsning → første grove byg → overlevelse → fire værktøjer → leverandører → kvartal) | Engelsk. Kultur 8/8. PLM ja uden systemnavn, 3D-print nej, Icepack nej, CE selv ja, box building nej. QA: 19/19+DYBDE, 8/8, 100/100, ATS 0, sider 4 (0,88/0,95/0,94/0,80). |
+| #458 | ABB — Produktchef, maksimalafbrydere (JR00052245), Ballerup | Valget før salget | DH (tavlerummet: rådgiver og tavlebygger vælger den, længe før køberen) | Kataloget, kunden, kanalen, kvartalet (produktbog → rådgiver/tavlebygger/installatør/grossist → lager vs. katalog → KPI) | Dansk. Kultur 8/8. Genansøgning af 04.11-filen, intet genbrugt. Maksimalafbrydere ja, kommunikation fra afbrydere/relæer ja, kunde-/grossistdialog ja. QA: 15/15+DYBDE, 8/8, 100/100, ATS 64/64, sider 4 (0,82/0,93/0,88/0,84). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -984,3 +985,14 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **Brugerbekræftelser 29.11:** PLM/PDM ja uden systemnavn · 3D-print nej · Icepack nej · CE-proces selv ja ·
   box building nej. SolidWorks m.fl. = praksis uden projekt (28.11).
 - **Næste gang:** åbning **DH**, registre skal være nye mod "Evidence on the bench".
+
+## #458 — ABB · Produktchef, maksimalafbrydere og el-infrastruktur, Ballerup (30.11.2026, v2)
+- **Mod forrige dokument (#457 Quantum Machines):** 3/3 nye akser — register (Valget før salget vs. Evidence on the
+  bench), åbning DH (tavlerummet: rådgiveren og tavlebyggeren vælger den, længe før nogen køber den), struktur (Kataloget,
+  kunden, kanalen, kvartalet). `style_guard.py`: 3/3, godkendt.
+- **Register:** valget træffes før salget. Bruges når rollen ejer et produkt, der bliver valgt af en anden end køberen.
+- **Format:** dansk masterdesign, 4 sider (brev s.1, CV s.2-3, kravmatrix + 90-dagesplan s.3-4), 84 % fyldt sidste side.
+- **Genansøgning:** v1 (04.11.2026) bygget til samme JR00052245, aldrig sendt, stod ikke i registret. Intet genbrugt.
+- **Brugerbekræftelser 29.11:** maksimalafbrydere valgt/dimensioneret/indstillet ja · kommunikation fra afbrydere og
+  relæer ja · kunde- og grossistdialog med ansvar ja.
+- **Næste gang:** åbning **DI**, registre skal være nye mod "Valget før salget".
