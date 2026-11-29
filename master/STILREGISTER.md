@@ -539,7 +539,9 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #460 | WSP — Projektleder til indledende forureningsundersøgelser, Aarhus | Fundet før maskinen | E (arkivet: boringen bliver placeret forkert, længe før boret kommer ud af bilen) | Arkivet, grunden, felt, rapporten, økonomien (historik → oplæg → besigtigelse → felt → rapport → økonomi) | Dansk (opslaget er dansk; sprogtjek 0 engelske ord). Kultur 7/7. Forureningsfaget er et ærligt hul; Biofos og feltkoordinering bærer. QA: 13/13+DYBDE, 7/7, 100/100, ATS 57/57, sider 4 (0,72/0,91/0,93/0,79). |
 | #461 | Terma — Test Systems Manager, Space Electronics | The team is the instrument | F (den første fejl testsystemet overser: konsekvensen i en satellit, der ikke kan repareres) | Architecture, verification, non-conformance, people (design → bevis → fejl → team) | Engelsk (opslaget er engelsk). Kultur 7/7. Sikkerhedsgodkendelse nævnt åbent som villighed + dansk permanent opholdstilladelse, ikke som opnået godkendelse. QA: 14/14+DYBDE, 7/7, 100/100, ATS 73/73, sider 4 (0,84/0,94/0,91/0,93). |
 | #462 | PRO\|VENTILATION — Tilbudsberegner, Rødovre | Tilbuddet skal kunne bygges | B (negationen: det er ikke prisen, der vælter tilbuddet, men posten ingen fangede) | Udbud, mængde, pris, byggeplads (læs → tæl → prissæt → byg) | Dansk (opslaget er dansk). Kultur 6/6. Bedste match i serien: ventilation, kalkulation, mængdeudtag, brandkrav og AI er dokumenteret. Fire nye brugerbekræftelser. QA: 15/15+DYBDE, 6/6, 100/100, ATS 66/66, sider 4 (0,77/0,93/0,92/0,65). |
-| #463 | HydraSpecma — Sales Manager Danmark, B2B, Skjern og Silkeborg | Regningen betales af den kunde, ingen har ringet til | G (spørgsmålet kunden stiller på det første møde) | Porteføljen, jagten, forhandlingen, teamet (kend → jag → luk → led) |
+| #463 | HydraSpecma — Sales Manager Danmark, B2B, Skjern og Silkeborg | Regningen betales af den kunde, ingen har ringet til | G (spørgsmålet kunden stiller på det første møde) | Porteføljen, jagten, forhandlingen, teamet (kend → jag → luk → led) | Dansk, fordi opslaget er dansk. Kultur 5/5. Skal ikke gentage salgschef-åbningen fra #462. QA: DYBDE 20/20, 5/5, 100/100, ATS 68/68, sider 4 (0,73/0,93/0,90/0,90). |
+| #464 | ELCON — Serviceleder, E-mobility, Fredericia eller Odense (rekv. 684) | Teknisk-driftsnær: klokken 07.15, udkaldet og ugen | DJ (den første time: kunden ringer og laderen har ikke ladet) | Dagsforløb/ugen (07.15 telefonen · ugen · teamet · de første uger) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: flytning, private kunder, akutte udkald, ladebokse. QA: DYBDE 27/27, 9/9, 100/100, ATS 64/64, sider 4 (0,70/0,86/0,90/0,93). |
+| #465 | DI-Teknik — Account Manager, Køge (Azisto Solutions) | Kontinuitet: kunden skal ikke lære en ny sælger at kende | DK (kontinuiteten i kundeforholdet, ikke KPI'en) | Kontoen, behovet, udbuddet (overtag → afdæk → luk → bliv) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: pendling til Køge, Pipedrive ikke prøvet, udbud/rammeaftaler, salg siden 2017. QA: DYBDE 25/25, 9/9, 100/100, ATS 61/61, sider 4 (0,65/0,91/0,93/0,71). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -1098,3 +1100,51 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **QA:** DYBDE 20/20, kultur 5/5 (100 %), humanisering 100/100, ATS 68 nøgleord og 0 mangler,
   sprogtjek DA (0 engelske ord), 4 sider (0,73/0,93/0,90/0,90).
 - **Mod #462:** register, åbning (G mod B) og struktur er alle tre nye. style_guard 3/3.
+
+### #464 — ELCON · Serviceleder, E-mobility, Fredericia eller Odense (29.11.2026)
+
+- **Register:** teknisk-driftsnær. Kort, konkret og tæt på hverdagen: telefonen klokken 07.15, hvem der
+  er i beredskab, og hvad der bliver flyttet, når der kommer et udkald.
+- **Åbning:** DJ, den første time. Kunden ringer, laderen har ikke ladet i tre dage, og det første
+  kvarter afgøres af, hvordan ugen blev planlagt inden. Der er ikke brugt et spørgsmål eller en
+  negation som i #463 og #462.
+- **Struktur:** dagsforløb og uge. Hvad der sker klokken 07.15, hvordan ugen har en fast rytme, og
+  hvad teamet og de første uger kræver. 90-dages planen følger samme logik.
+- **Sprog:** dansk, fordi opslaget og virksomheden er danske.
+- **Format:** masterdesign med navy banner, profil, opgaver og løsninger, erfaring, uddannelse,
+  kompetencetabel, kravmatrix på 27 rækker, de første 90 dage og spørgsmål til samtalen. Holdt på fire
+  sider, fordi den femte side ellers ville være næsten tom.
+- **Fire nye brugerbekræftelser 29.11.2026:** flytning til Fredericia eller Odense hvis jobbet er det
+  rigtige (erklæring, ikke pendling), private kunder i eget selskab, akutte udkald (ikke formel
+  vagtordning), ladebokse i praksis. Alle som praksis uden arbejdsgiver, periode eller mærke.
+- **Grænser holdt:** ikke uddannet elektriker og ikke elinstallatør, hvilket står ligeud i matrixen;
+  teamstørrelse 5 elektrikere og 3 lærlinge; ingen opfundet servicechef i historikken; E-mobility
+  beskrevet som et område, der stadig læres.
+- **Match:** ca. 65 % før bekræftelserne, ca. 80-85 % efter. Hullet er den formelle servicechefrolle i
+  den skala og en adresse i trekantsområdet i dag.
+- **QA:** DYBDE 27/27, kultur 9/9 (100 %), humanisering 100/100, ATS 64 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,70/0,86/0,90/0,93).
+- **Mod #463:** register, åbning (DJ mod G) og struktur er alle tre nye. style_guard 3/3.
+
+### #465 — DI-Teknik · Account Manager, Køge (29.11.2026)
+
+- **Register:** kontinuitet. Kunden skal ikke lære en ny sælger at kende, og det er hele pointen i den
+  overdragelse, opslaget beskriver.
+- **Åbning:** DK. En kunde, der har købt af den samme sælger i otte år, spørger ikke om prisen først, men
+  om den nye sælger kender anlægget og stadig tager telefonen kl. tre om natten.
+- **Struktur:** kontoen, behovet, udbuddet. Overtag porteføljen, afdæk behovet, luk aftalen, bliv.
+- **Sprog:** dansk, fordi opslaget og virksomheden er danske.
+- **Format:** masterdesign med navy banner, profil, opgaver og løsninger, erfaring, uddannelse,
+  kompetencetabel, kravmatrix på 25 rækker, de første 90 dage og spørgsmål til samtalen. Opslaget bad
+  ikke om en lang ansøgning, men masterdesignet er brugt efter brugerens valg fra Samtank 26.11.2026.
+- **Fire nye brugerbekræftelser 29.11.2026:** Køge er fin pendling fra Måløv, Pipedrive er ikke prøvet
+  (skrevet ærligt), udbud og rammeaftaler er prøvet på leverandørsiden, dansk teknisk salg siden 2017
+  (ikke "tyve år med salg").
+- **Grænser holdt:** ikke elektriker og ikke elinstallatør; fødevarer som sektor er ikke dokumenteret og
+  står som et åbent område; pharma er dokumenteret gennem Novo Nordisk, ikke som ekstern sælger;
+  PLC/SCADA er arbejdsfelt, ikke programmering.
+- **Match:** ca. 70 % før bekræftelserne, ca. 80-85 % efter. Hullet er Pipedrive, fødevarer som sektor og
+  DI-Tekniks egne produkter og kunder.
+- **QA:** DYBDE 25/25, kultur 9/9 (100 %), humanisering 100/100, ATS 61 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,65/0,91/0,93/0,71).
+- **Mod #464:** register, åbning (DK mod DJ) og struktur er alle tre nye. style_guard 3/3.
