@@ -538,6 +538,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #459 | ABB — Associate Project Manager, Medium Voltage Products (JR00053272), Middelfart | Small projects fall on the details | DI (tyve små detaljer: leverance, kabel, kundens mening, faktura) | Mandag, milepæl, månedsslut (uge → milepæl → økonomi → luk) | Engelsk (opslaget er engelsk; dansk/engelsk-blanding forkastet). Kultur 8/8. Tredje ABB, intet genbrugt. MV/HV fra DIS/CREADIS-bekræftelsen. Middelfart: flytning eller pendling, ikke et løfte. QA: 14/14+DYBDE, 8/8, 100/100, ATS 59/59, sider 4 (0,81/0,94/0,90/0,78). |
 | #460 | WSP — Projektleder til indledende forureningsundersøgelser, Aarhus | Fundet før maskinen | E (arkivet: boringen bliver placeret forkert, længe før boret kommer ud af bilen) | Arkivet, grunden, felt, rapporten, økonomien (historik → oplæg → besigtigelse → felt → rapport → økonomi) | Dansk (opslaget er dansk; sprogtjek 0 engelske ord). Kultur 7/7. Forureningsfaget er et ærligt hul; Biofos og feltkoordinering bærer. QA: 13/13+DYBDE, 7/7, 100/100, ATS 57/57, sider 4 (0,72/0,91/0,93/0,79). |
 | #461 | Terma — Test Systems Manager, Space Electronics | The team is the instrument | F (den første fejl testsystemet overser: konsekvensen i en satellit, der ikke kan repareres) | Architecture, verification, non-conformance, people (design → bevis → fejl → team) | Engelsk (opslaget er engelsk). Kultur 7/7. Sikkerhedsgodkendelse nævnt åbent som villighed + dansk permanent opholdstilladelse, ikke som opnået godkendelse. QA: 14/14+DYBDE, 7/7, 100/100, ATS 73/73, sider 4 (0,84/0,94/0,91/0,93). |
+| #462 | PRO\|VENTILATION — Tilbudsberegner, Rødovre | Tilbuddet skal kunne bygges | B (negationen: det er ikke prisen, der vælter tilbuddet, men posten ingen fangede) | Udbud, mængde, pris, byggeplads (læs → tæl → prissæt → byg) | Dansk (opslaget er dansk). Kultur 6/6. Bedste match i serien: ventilation, kalkulation, mængdeudtag, brandkrav og AI er dokumenteret. Fire nye brugerbekræftelser. QA: 15/15+DYBDE, 6/6, 100/100, ATS 66/66, sider 4 (0,77/0,93/0,92/0,65). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -1048,3 +1049,23 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   (0 danske ord), 4 sider (0,84/0,94/0,91/0,93).
 - **Mod #431 Terma QM (samme firma)** og **Terma 05.11.2026**: register, åbning og struktur er alle nye.
   style_guard 3/3.
+
+### #462 — PRO|VENTILATION · Tilbudsberegner, Rødovre (29.11.2026)
+
+- **Register:** tilbuddet skal kunne bygges. En pris er kun et tilbud, hvis posten kan udføres på
+  byggepladsen, og det er den post, der mangler, der bliver dyr.
+- **Åbning:** B, negationen. Det er ikke prisen, der vælter et tilbud, men posten ingen fangede.
+  Åbningen bruger opslagets egne to spørgsmål, så dokumentet svarer direkte på deres overskrift.
+- **Struktur:** udbud, mængde, pris, byggeplads: læs, tæl, prissæt, byg. Side 1 følger tilbuddet
+  gennem kæden fra beskrivelse til færdigt anlæg.
+- **Sprog:** dansk, fordi opslaget og kunden er danske.
+- **Format:** opslaget beder om CV med motiverende tekst i toppen, ikke et brev. Masterdesignet er
+  fulgt, men side 1 er en målrettet motiveret tekst på cirka en side.
+- **Fire nye brugerbekræftelser 29.11.2026:** mængdeudtag og beregning på ventilation, projektering
+  og dimensionering, brandkrav, Rødovre som fin pendling. Brugt som praksis uden arbejdsgiver eller
+  periode, fordi kanon ikke har dem.
+- **Match:** den bedste i serien, ca. 75-80 %. Ventilation, kalkulation, mængdeudtag, brandkrav,
+  entreprise og AI er dokumenteret. Hullet er PRO|VENTILATIONs egne værktøjer og prisdatabase.
+- **QA:** policy 15/15 + DYBDE, kultur 6/6 (100 %), humanisering 100/100, ATS 66/66, sprogtjek DA
+  (0 engelske ord), 4 sider (0,77/0,93/0,92/0,65).
+- **Mod #461:** register, åbning (B mod F) og struktur er alle tre nye. style_guard 3/3.
