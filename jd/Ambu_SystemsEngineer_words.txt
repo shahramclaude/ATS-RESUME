@@ -1,0 +1,69 @@
+systems engineer
+systems engineering
+system requirements
+requirement
+design input
+design output
+design control
+traceability
+verification
+validation
+technical review
+trade-off
+system architecture
+interface
+IEC 60601-1
+IEC 60601-2-18
+ISO 80601-2-18
+ISO 13485
+FDA
+IEC
+ISO
+risk
+medical device
+endoscopy
+display unit
+AI
+AI capabilities
+go-to-market
+cross-functional
+hardware
+electronics
+mechanics
+software
+product development
+concept development
+integration
+market launch
+stakeholder
+user needs
+clinical
+OEM
+contract manufacturer
+supplier
+KOL
+global
+Malaysia
+China
+Mexico
+Ballerup
+English
+Project Manager
+line manager
+reuse
+documentation
+product lifecycle
+R&D
+hybrid
+innovation
+improving patient care
+endoscopic
+bronchoscopy
+display units
+existing portfolio
+systems engineering
+design outputs
+ISO 80601
+IEC 60601
+verification and validation
+technical requirements
