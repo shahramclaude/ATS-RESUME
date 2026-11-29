@@ -535,6 +535,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #456 | Ambu — Senior Mechanical Engineer, Camera Mechanical Design, Req 10713 (v2) | Hands before drawings | DF (den anden dato, vendt: den dag emnet kommer tilbage fra støberiet) | Proof of concept (koncept → prototype → tre problemer → plast/proces → klinisk spec → tre sites → 90 dage) | Engelsk. Kultur 8/8. v2 afløser v1 efter fuldt opslag. Augsburg accepteret med flytning, tysk ikke talt. QA: 23/23+DYBDE, 8/8, 100/100, ATS 0, sider 4 (0,93/0,95/0,91/0,84). |
 | #457 | Quantum Machines — Mechanical Engineer, R&D, Ballerup (Copenhagen) | Evidence on the bench | DG (rack'et om natten: den mekaniske beslutning blev taget af en, der gættede på servicen) | Board, bench, room (begrænsning → første grove byg → overlevelse → fire værktøjer → leverandører → kvartal) | Engelsk. Kultur 8/8. PLM ja uden systemnavn, 3D-print nej, Icepack nej, CE selv ja, box building nej. QA: 19/19+DYBDE, 8/8, 100/100, ATS 0, sider 4 (0,88/0,95/0,94/0,80). |
 | #458 | ABB — Produktchef, maksimalafbrydere (JR00052245), Ballerup | Valget før salget | DH (tavlerummet: rådgiver og tavlebygger vælger den, længe før køberen) | Kataloget, kunden, kanalen, kvartalet (produktbog → rådgiver/tavlebygger/installatør/grossist → lager vs. katalog → KPI) | Dansk. Kultur 8/8. Genansøgning af 04.11-filen, intet genbrugt. Maksimalafbrydere ja, kommunikation fra afbrydere/relæer ja, kunde-/grossistdialog ja. QA: 15/15+DYBDE, 8/8, 100/100, ATS 64/64, sider 4 (0,82/0,93/0,88/0,84). |
+| #459 | ABB — Associate Project Manager, Medium Voltage Products (JR00053272), Middelfart | Små projekter falder på detaljerne | DI (tyve små detaljer: leverance, kabel, kundens mening, faktura) | Mandag, milepæl, månedsslut (uge → milepæl → økonomi → luk) | Dansk. Kultur 8/8. Tredje ABB, intet genbrugt. MV/HV fra DIS/CREADIS-bekræftelsen. Middelfart: flytning eller pendling, ikke et løfte. QA: 14/14+DYBDE, 8/8, 100/100, ATS 61/61, sider 4 (0,81/0,89/0,92/0,70). |
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -996,3 +997,13 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **Brugerbekræftelser 29.11:** maksimalafbrydere valgt/dimensioneret/indstillet ja · kommunikation fra afbrydere og
   relæer ja · kunde- og grossistdialog med ansvar ja.
 - **Næste gang:** åbning **DI**, registre skal være nye mod "Valget før salget".
+
+## #459 — ABB · Associate Project Manager, Medium Voltage Products, Middelfart (30.11.2026)
+- **Sammefirma (tredje ABB):** intet genbrugt fra #458 Produktchef v2 eller Project Manager Automation Service (07.11). 3/3 nye akser.
+- **Mod forrige dokument (#458):** register (Små projekter falder på detaljerne vs. Valget før salget), åbning DI (de tyve små
+  detaljer, der gør et lille projekt svært), struktur (Mandag, milepæl, månedsslut: uge → milepæl → økonomi → luk).
+  `style_guard.py`: 3/3, godkendt.
+- **Register:** små projekter falder på detaljerne. Bruges når rollen er junior/associate og volumenerne er små, men
+  konsekvenserne er konkrete.
+- **Format:** dansk masterdesign, 4 sider (brev s.1, CV s.2-3, kravmatrix s.3-4, 90 dage + spørgsmål s.4), 70 % sidste side.
+- **Næste gang:** åbning **DJ**, registre skal være nye mod "Små projekter falder på detaljerne".
