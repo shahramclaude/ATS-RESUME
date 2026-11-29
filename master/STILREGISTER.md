@@ -969,5 +969,5 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **Register:** hænder før tegninger. Materiale, tolerance, delen i hånden. Bruges, når rollen dømmes på, om delen kan
   bygges og holde, ikke på om planen er pæn.
 - **Format:** engelsk masterdesign, 4 sider (brev s.1, CV s.2-3, kravmatrix s.3-4), 85 % fyldt sidste side.
-- **v2 afløser v1 (PR #489):** hele opslaget kom 29.11 med 8 ansvarslinjer, to baser og større kulturafsnit.
+- **v2 afløser v1 (PR #488):** hele opslaget kom 29.11 med 8 ansvarslinjer, to baser og større kulturafsnit.
 - **Næste gang:** åbning **DG**, registre skal være nye mod "Hands before drawings".

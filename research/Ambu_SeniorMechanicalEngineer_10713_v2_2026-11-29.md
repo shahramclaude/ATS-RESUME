@@ -1,6 +1,6 @@
 # Ambu · Senior Mechanical Engineer, Camera Mechanical Design, Req 10713 — v2
 
-Full posting pasted 29 November 2026 (v1 was built 28.11 from a partial posting). v2 supersedes v1; v1 is left untouched in the repo and in PR #489.
+Full posting pasted 29 November 2026 (v1 was built 28.11 from a partial posting). v2 supersedes v1; v1 is left untouched in the repo and in PR #488.
 
 ## Output
 - `output/Shahram_Ajloo_Ambu_SeniorMechanicalEngineer_v2.docx` — 4 pages: letter page 1, CV pages 2-3, requirement matrix pages 3-4.
