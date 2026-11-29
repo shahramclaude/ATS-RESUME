@@ -269,7 +269,14 @@ def main():
     if 'data power' not in low:
         print("  ! Data Power Consultant ApS mangler — policy 12.11.2026 kræver posten i alle CV'er "
               "som selvstændig, sideløbende post (se master/README.md)")
-    hits = [w for w in BANNED if w in low]
+    # 'intelligent' er også en fagterm ("intelligent trafikstyring", "intelligent
+    # belysning"), så et rent substring-hit er en falsk positiv. Kun ordet brugt om
+    # ansøgeren selv skal blokere.
+    low_nofag = low
+    for fagterm in ('intelligent trafikstyring', 'intelligent belysning',
+                    'intelligente transportsystemer', 'intelligent trafik'):
+        low_nofag = low_nofag.replace(fagterm, ' ')
+    hits = [w for w in BANNED if re.search(r'(?<!\w)' + re.escape(w) + r'(?!\w)', low_nofag)]
     soft = [w for w in SOFT if w in low]
     if hits:
         ok = False

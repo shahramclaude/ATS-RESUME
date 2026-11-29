@@ -542,6 +542,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #463 | HydraSpecma — Sales Manager Danmark, B2B, Skjern og Silkeborg | Regningen betales af den kunde, ingen har ringet til | G (spørgsmålet kunden stiller på det første møde) | Porteføljen, jagten, forhandlingen, teamet (kend → jag → luk → led) | Dansk, fordi opslaget er dansk. Kultur 5/5. Skal ikke gentage salgschef-åbningen fra #462. QA: DYBDE 20/20, 5/5, 100/100, ATS 68/68, sider 4 (0,73/0,93/0,90/0,90). |
 | #464 | ELCON — Serviceleder, E-mobility, Fredericia eller Odense (rekv. 684) | Teknisk-driftsnær: klokken 07.15, udkaldet og ugen | DJ (den første time: kunden ringer og laderen har ikke ladet) | Dagsforløb/ugen (07.15 telefonen · ugen · teamet · de første uger) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: flytning, private kunder, akutte udkald, ladebokse. QA: DYBDE 27/27, 9/9, 100/100, ATS 64/64, sider 4 (0,70/0,86/0,90/0,93). |
 | #465 | DI-Teknik — Account Manager, Køge (Azisto Solutions) | Kontinuitet: kunden skal ikke lære en ny sælger at kende | DK (kontinuiteten i kundeforholdet, ikke KPI'en) | Kontoen, behovet, udbuddet (overtag → afdæk → luk → bliv) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: pendling til Køge, Pipedrive ikke prøvet, udbud/rammeaftaler, salg siden 2017. QA: DYBDE 25/25, 9/9, 100/100, ATS 61/61, sider 4 (0,65/0,91/0,93/0,71). |
+| #466 | Frederiksberg Kommune — Teknisk projektleder, belysning, trafiksignaler og ITS (Trafik & Byrum) | Anlægget, leverandøren, borgeren | DL (borgeren lægger først mærke til anlægget, når det ikke virker) | Drift, udvikling, data | Drift, kontrakt |
+
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
 - **Akse 1 register:** "Forsyningskritisk hverdag" (stabil drift · forsyningssikkerhed · driftsstabilitet · faglighed, ansvar og samarbejde · rådighedsvagt). Åbning **AT**: "En uge på et kraftvarmeværk begynder med en vejrudsigt" (varmebehovet til Hornbæk/Hørsholm og systemydelser som ugens første arbejdsredskab). Hilsen: Kære Frederik Thygaard og René August Bruun.
@@ -1148,3 +1150,30 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **QA:** DYBDE 25/25, kultur 9/9 (100 %), humanisering 100/100, ATS 61 nøgleord og 0 mangler,
   sprogtjek DA, 4 sider (0,65/0,91/0,93/0,71).
 - **Mod #464:** register, åbning (DK mod DJ) og struktur er alle tre nye. style_guard 3/3.
+
+### #466 — Frederiksberg Kommune · Teknisk projektleder, belysning, trafiksignaler og ITS (29.11.2026)
+
+- **Register:** "Anlægget, leverandøren, borgeren". Dokumentet taler om anlægget, der skal køre,
+  kontrakten, der skal følges op, og borgeren, der skal have et svar. Kandidaten er den, der holder
+  de tre sammen, ikke omdrejningspunktet.
+- **Åbning:** DL. Borgeren lægger først mærke til belysningen og signalerne, når de ikke virker: en
+  brandt lampe i en park, et signal der står fast i myldretiden, en lampe der har været mørk i tre
+  uger.
+- **Struktur:** "Drift, udvikling, data". Driften er fundamentet, udviklingen er det, der bygges ovenpå,
+  og data er det, der binder de to sammen. 30/60/90-planen falder i de samme tre afsæt.
+- **Sprog:** dansk, fordi opslaget og kommunen er danske.
+- **Format:** masterdesign med navy banner, profil, 8 rækker i opgaver og løsninger, 6 stillinger,
+  uddannelse, kompetencetabel, kravmatrix på 28 krav, de første 90 dage og spørgsmål til samtalen.
+- **Fire nye brugerbekræftelser 29.11.2026:** udendørs- og gadebelysning er prøvet i praksis (uden
+  arbejdsgiver og periode), trafiksignalanlæg er ikke prøvet, kontrakt- og leverandørstyring er prøvet
+  med formel opfølgning på kvalitet, økonomi og dokumentation, og trafiktællinger, ITS og
+  trafikmodelværktøj er ikke prøvet som fag — kun generelt dataarbejde.
+- **Grænser holdt:** trafiksignalanlæg står som ikke prøvet med tavler, styring og fejlfinding som det
+  overførbare; ITS, trafiktællinger og trafikmodel står som ikke prøvet; kommunal udendørsbelysning er
+  prøvet som anlæg, ikke som kommunalt ansvar; ordet elinstallatør bruges ikke om kandidaten (kun i
+  opslagets egen kravtekst).
+- **Match:** ca. 65 % før bekræftelserne, ca. 80 % efter. Hullet er trafiksignalanlæg, ITS som fag og
+  erfaring fra en politisk ledet organisation.
+- **QA:** DYBDE 28/28, kultur 7/7 (100 %), humanisering 100/100, ATS 64 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,72/0,89/0,91/0,85).
+- **Mod #465:** register, åbning (DL mod DK) og struktur er alle tre nye. style_guard 3/3.
