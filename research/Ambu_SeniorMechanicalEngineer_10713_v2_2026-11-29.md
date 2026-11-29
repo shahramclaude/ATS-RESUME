@@ -25,5 +25,5 @@ Register: hands before drawings. Structure: concept, prototype, the three proble
 
 ## QA
 Policy 23/23 requirements with documentation over 110 characters, culture 8/8, humanisation 100/100, ATS 61/61 keywords, 0 blocking findings.
-Layout: 93 / 95 / 91 / 85 percent fill, no empty page, no heading alone at a page foot. The letter ends on page 1 with the signature.
+Layout: 93 / 95 / 91 / 84 percent fill, no empty page, no heading alone at a page foot. The letter ends on page 1 with the signature.
 Banned-word check: "robust" appears only inside the two verbatim posting requirements in the matrix; "passionate", "innovative solutions", "dynamic" and the rest of the list do not appear at all.
