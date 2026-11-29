@@ -2,7 +2,7 @@
 
 Engelsk opslag, indsat af brugeren 30.11.2026. Frist **10.12.2026**. Kontakt: Product Marketing Director **Morten Hellesøe**, +45 40 27 83 87.
 
-**Dokumentet er dansk** selv om opslaget er engelsk, fordi rollen er dansk marked og de to andre ABB-ansøgninger i serien er danske. Kan bygges om til engelsk, hvis det ønskes.
+**Dokumentet er engelsk**, fordi opslaget er engelsk og kulturfraserne skal citeres ordret. En tidligere version blandede dansk brødtekst med de engelske citater; det blev forkastet og bygget om. Regel herfra: ét sprog pr. dokument, og sproget følger opslaget.
 
 **Tredje ABB-ansøgning** (efter Produktchef maksimalafbrydere v2 #458 og Project Manager Automation Service 07.11.2026). Intet er genbrugt: ny åbning, nyt register, ny struktur, ny kravfil, ny matrix.
 
@@ -25,14 +25,14 @@ Engelsk opslag, indsat af brugeren 30.11.2026. Frist **10.12.2026**. Kontakt: Pr
 - ABB's interne systemer og kvalitetskrav.
 
 ## Stil dette byg
-`style_guard.py --register "Små projekter falder på detaljerne" --opening DI --structure "Mandag, milepæl, månedsslut"` → 3/3 mod #458.
+`style_guard.py --register "Small projects fall on the details" --opening DI --structure "Monday, milestone, month-end"` → 3/3 mod #458.
 Åbning DI: et lille projekt bliver sjældent svært på grund af teknikken, men fordi tyve små ting hver især ser ud som en detalje. Register: små projekter falder på detaljerne. Struktur: uge → milepæl → økonomi → luk.
 
 ## QA (endelig kørsel)
-Policy 14/14 krav med dokumentation over 110 tegn · kultur 8/8 · humanisering 100/100 · ATS 61/61 · 0 blokeringer.
-Layout 81 / 89 / 92 / 70 %, ingen tom side, underskrift s.1.
+Policy 14/14 krav med dokumentation over 110 tegn · kultur 8/8 · humanisering 100/100 · ATS 59/59 · 0 blokeringer.
+Layout 81 / 94 / 90 / 78 %, ingen tom side, underskrift s.1. Sprogtjek: ingen danske funktionsord tilbage.
 
 ## Åbne punkter til brugeren
-- **Dansk eller engelsk?** Bygget på dansk. Kan bygges om på få minutter.
+- ~~Dansk eller engelsk?~~ Afgjort: engelsk, som opslaget. Dokumentet er bygget om og indeholder ingen dansk tekst ud over egenavne.
 - **Middelfart**: skal der stå "jeg flytter", eller skal det blive ved "flytning eller pendling"? Kræver en bekræftelse fra dig.
 - Frist 10.12.2026; ansøgning via ABB's eget system.

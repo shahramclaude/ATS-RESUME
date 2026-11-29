@@ -81,6 +81,13 @@ samme stil resume du lavede igår"*. Derfor:
 
 - **Sproget følger opslaget**: dansk opslag → dansk dokument, engelsk opslag → engelsk.
   Dansk følger dansk ansøgningskonvention.
+- **Ét sprog pr. dokument, uden undtagelser (bruger, 30.11.2026).** Kulturfraser citeres på
+  opslagets sprog, så et dokument på det forkerte sprog bliver en blanding af to sprog i samme
+  sætning. Det er ikke en stildetalje, det er et dokument, der ikke kan sendes. Sproget
+  kontrolleres maskinelt før commit: `scripts/language_check.py <dokument.docx> --lang da|en`
+  tæller danske og engelske funktionsord og blokerer, hvis der er mere end et par enkelte
+  fremmedord (fx egennavne). Blandede dokumenter er sket én gang (ABB JR00053272, 30.11.2026)
+  og skal ikke kunne ske igen.
 - **Aldrig love en ATS-score.** Lever et estimat i procent og listen over manglende nøgleord.
 - **Menneskesprog**: rene, direkte sætninger med varieret længde og rytme. Forbudt:
   *spearheaded, leveraged, passionate, dynamic, results-driven, proven track record,
