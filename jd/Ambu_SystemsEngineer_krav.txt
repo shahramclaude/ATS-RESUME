@@ -1,0 +1,33 @@
+# Requirements from Ambu · Systems Engineer, Req 10714, English, verbatim from the posting
+A degree or professional background in electrical engineering, mechatronics, mechanical engineering, biomedical engineering, or a similar technical field, together with relevant hands-on product development experience.
+Experience developing medical devices, including working with design control and requirements in a regulated environment, or comparable experience from another highly regulated industry.
+Experience in cross-functional product development involving hardware, electronics, mechanics, and software, ideally within medical devices or a related engineering or consultancy environment.
+A strong systems engineering mindset combined with a practical approach to developing robust and reliable product solutions.
+The ability to work independently, take ownership, and remain pragmatic and solution-oriented while actively sharing knowledge and collaborating within a global team.
+Experience working with an OEM, contract manufacturer, or external development partner would be an advantage.
+A solid understanding of relevant standards for medical electrical equipment, such as IEC 60601-1, IEC 60601-2-18, and ISO 80601-2-18.
+Experience translating regulatory and standards requirements into practical product development activities.
+As Ambu is a global company, it is important that you communicate fluently in English.
+Define, plan, document, and technically manage product development activities within the project to ensure the product is delivered in accordance with the defined design objectives and development plan.
+Identify and understand stakeholder and user needs through engagement with key stakeholders and users.
+Analyze and decompose user needs, business needs, and system requirements into clear and actionable product and development requirements.
+Leading technical alignment and discussions with the Project Manager and relevant Line Managers.
+Ensure alignment with product and technology architectures and promote the appropriate reuse of existing design solutions across the R&D organization.
+Investigate and scope new product concepts and solutions within existing or new clinical areas, building on Ambu's technologies and capabilities.
+Establish and maintain the overall technical overview of the product, including system interfaces, dependencies, and trade-offs between technologies and design solutions.
+Ensure development, documentation, verification, and testing activities are performed in accordance with applicable FDA, ISO, IEC, and internal quality requirements.
+Hold the overall technical view of the product and help subject matter experts, project team members, and other stakeholders understand each other and work effectively together.
+Create, facilitate, and review key product development documentation, including requirements, design inputs, design outputs, and technical reviews.
+Navigate technical trade-offs, facilitate decisions, and ensure the product solution remains aligned with user needs, business objectives, regulatory requirements, and the overall system architecture.
+The role covers the whole product development lifecycle, from early scope investigation and concept development through design, integration, verification and validation, and ultimately market launch.
+A go-to-market solution that introduces new product features AI capabilities to our existing portfolio of display units, preparing for the development of our next-generation display unit.
+Support our current portfolio of endoscopy products while laying the foundation for future platforms, capabilities, and product offerings.
+Collaborate across Ambu's global organization, with functions involved throughout product development, and externally with users, knowledge centers, technical partners, and suppliers.
+Production sites are located in Malaysia, China, the USA, and Mexico, and we collaborate with KOLs and development centers across Europe, Asia, and the US.
+Some travel should be expected, approximately 20 days per year.
+We work in a hybrid setup, typically with minimum three days on-site in Ballerup.
+Navigating complex medical device development and bringing different technologies, disciplines, and perspectives together into coherent product solutions.
+A clear focus on fast time-to-market while remaining committed to developing the right products to meet customer and user needs.
+A formal working environment within a global Systems Engineering team of 22 colleagues based across different locations, reporting to the Systems Engineering Team Manager.
+Ensure an appropriate level of documentation and technical rigor.
+Find pragmatic solutions to complex technical challenges in cross-functional project teams.
