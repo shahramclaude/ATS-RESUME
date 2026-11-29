@@ -137,13 +137,13 @@ Gælder **alle fremtidige CV'er og ansøgninger** og hele dokumentet, ikke kun �
 - **Titel: elautoriseret maskinmester** (LV/MV/HV) — *ikke* "autoriseret elinstallatør" / "autoriseret el-installatør". Uddannelsen er B.Tech i Technology Management & Mechanical Engineering (maskinmesterretningen), og elautorisationen er erhvervet oven på den.
 - Når et opslag kræver "maskinmester eller el-installatør", skrives det som opslagets eget krav, og svaret er "elautoriseret maskinmester" — aldrig ved at påtage sig titlen elinstallatør.
 - **Akkord (bruger, 12.11.2026):** han har **selv stået med akkord** — akkordbreve, opmåling, tildeling til sjak og regulering. Det må skrives som dokumenteret erfaring i alle dokumenter, hvor opslaget kræver akkordforståelse.
-- **Sideløbende stilling (bruger, 12.11.2026): medejer af IT-virksomheden Data Power Consultant ApS, København, 2024 – nov. 2026**, hvor han var **CTO / teknisk ansvarlig for AI- og AI coding-afdelingen** (4-10 personer). Afdelingen leverede **både kundeløsninger med LLM/AI og AI-assisteret softwareudvikling**. Selskabet er **ophørt**, han er trådt ud, og i dag driver han **kun ELOHVAC**. De to stillinger kørte **samtidig** — ELOHVAC-forløbet er ikke afbrudt, og Data Power må aldrig fremstilles som et hul i det.
-- Data Power Consultant ApS skal stå som **selvstændig, sideløbende post** i CV'et med periode (2024 – nov. 2026) og rolle — ikke som en bisætning i ELOHVAC-posten, og ikke som "tidligere stilling" uden periode.
+- **Sideløbende stilling (bruger, 12.11.2026 — korrigeret af brugerbekræftelse 23.11.2026): ansættelse i IT-virksomheden Data Power Consultant ApS, København, 2024 – nu**, hvor han er **CTO for AI-afdelingen og elautoriseret maskinmester, ansvarlig for el-teknik og ventilation**. Afdelingen leverer **både kundeløsninger med LLM/AI og AI-assisteret softwareudvikling**. Han er **ikke længere medejer** (23.11.2026) — medejer-titlen må ikke bruges i ansøgninger. Hele pakken fra ELOHVAC følger med: el/service/entreprise med fuldt P&L-ansvar, personaleledelse af 5 elektrikere + 3 lærlinge samt akkord/opmåling. De to stillinger kørte **samtidig** — ELOHVAC-forløbet er ikke afbrudt, og Data Power må aldrig fremstilles som et hul i det.
+- Data Power Consultant ApS skal stå som **selvstændig, sideløbende post** i CV'et med periode (2024 – nu) og rolle — ikke som en bisætning i ELOHVAC-posten, og ikke som "tidligere stilling" uden periode.
 - **AI coding til design (bruger, 12.11.2026):** professionel brug af **AI coding til design af tekniske anlæg og industrielle komponenter** hører til Data Power-posten og til Digital/AI-banken — beskrevet som beregning, dimensionering og designvarianter med faglig validering af output. Det er en kompetence i sig selv, ikke kun et værktøj under ELOHVAC.
 - **Resultater for Data Power (bruger, 12.11.2026):** brugeren har godkendt, at der vælges et par konkrete resultater om **implementering af tekniske og industrielle applikationer** og om **professionel brug af AI i ledelsesarbejde og matrixledelse**. De er formuleret procesnært og dokumenterbart (krav, arkitektur, idriftsættelse, overdragelse, standarder for AI-output, én samlet plan for to sideløbende organisationer) — **uden opdigtede procenter, kundetal eller kroner**. Den eneste målte effekt, der må bruges, er fortsat **over 40 % produktivitetsløft** fra AI-værktøjerne i ELOHVAC-posten.
 - **Ledelses-, personaleledelses- og projektledelsesværktøjer (bruger, 14.11.2026 — gælder ALLE dokumenter):** han har **arbejdet med de fleste** værktøjer inden for ledelse, personaleledelse og projektledelse, heriblandt **PRINCE2**, **LEAN** og **Six Sigma**. Det må skrives som **»arbejdet med« / »anvendt i praksis«** i alle dokumenter, hvor opslaget spørger til metoder eller værktøjer — også når opslaget kalder det et krav eller en bonus. **Skriv aldrig »certificeret i LEAN/Six Sigma«** og aldrig et certifikat, han ikke selv har nævnt: kun **PRINCE2** er et certifikat (bekræftet 14.11.2026). Ved en bonuslinje som »Lean or Six Sigma certification« svarer dokumentet: metoderne er brugt i praksis, certificeringen er der ikke.
 - **Skal IKKE i CV'et (bruger, 12.11.2026):** CVR-nummer og kundenavne. De bruges ikke, heller ikke som pladsholder.
-- **Slutmåned er november 2026 (bruger, 12.11.2026)** — perioden skrives i CV'et som *2024 – nov. 2026*.
+- **Slutmåned er november 2026 (bruger, 12.11.2026)** — ELOHVAC skrives som *maj 2023 – nov. 2026 (lukket)*. Data Power fortsætter og skrives *2024 – nu* (brugerbekræftelse 23.11.2026).
 - Ved tvivl: ret i `master/MASTER_RESUME_SHAHRAM_AJLOO.md`, ikke i det enkelte byggescript.
 
 ## BINDENDE POLICY — PERMANENT INSTRUKS, FORNYET 13.11.2026 (bruger, gælder alle fremtidige dokumenter)
@@ -179,16 +179,16 @@ eneste ansøgning herfra, og den er **maskinelt håndhævet** — nedenstående 
 110-tegnsreglen og åbningsreglen. Skal et ældre dokument genbruges, køres `--allow-thin` for at se
 forskellen — men et dokument, der skal sendes, bygges om efter reglerne ovenfor.
 
-## BINDENDE POLICY — DATA POWER-POSTEN SKAL MED I ALLE CV'ER (bruger, 12.11.2026)
+## BINDENDE POLICY — DATA POWER-POSTEN SKAL MED I ALLE CV'ER (bruger, 12.11.2026 — korrigeret 23.11.2026)
 
 Posten er **obligatorisk i hvert eneste CV**, uanset stillingstype, og den skal stå som **selvstændig,
 sideløbende post** — ikke som en bisætning under ELOHVAC og ikke som et hul i ELOHVAC-forløbet.
 
 **Kanonisk post (brug disse formuleringer eller tættere varianter på dem):**
 
-> **Data Power Consultant ApS · København — Medejer og CTO / teknisk ansvarlig for AI-afdelingen ·
-> 2024 – nov. 2026 (sideløbende med ELOHVAC)**
-> - **Medejer** af IT-virksomheden og ansvarlig for **AI- og AI coding-afdelingen** med **4-10 personer**.
+> **Data Power Consultant ApS · København — CTO for AI-afdelingen og elautoriseret maskinmester,
+> ansvarlig for el-teknik og ventilation · 2024 – nu (sideløbende med ELOHVAC)**
+> - **Ansvarlig for AI- og AI coding-afdelingen** med **4-10 personer**.
 > - **Implementering af tekniske og industrielle applikationer** for kunder: kravafdækning, arkitektur,
 >   datamodel, integration og idriftsættelse, afsluttet med dokumentation og overdragelse.
 > - **Kundeløsninger med LLM-API'er og AI-agenter** fra proceskortlægning til produktionssat løsning.
@@ -200,15 +200,17 @@ sideløbende post** — ikke som en bisætning under ELOHVAC og ikke som et hul 
 >   KPI-analyse med samme struktur hver gang.
 > - **Matrixledelse i praksis**: to sideløbende organisationer med én samlet plan og skriftlige
 >   aftaler om, hvad der går forud.
-> - **Selskabet er ophørt**, stillingen er afsluttet, og i dag drives kun ELOHVAC.
+> - **El, service og entreprise** med fuldt P&L-ansvar, personaleledelse af 5 elektrikere og
+>   3 lærlinge samt akkord og opmåling — hele pakken fra ELOHVAC følger med i selskabet.
+> - Han er **ikke medejer** i selskabet; titlen bruges ikke i ansøgninger.
 
 **Regler for posten:**
 - **Aldrig udelades.** Også i CV'er til ikke-tekniske stillinger — der fremhæves matrixledelse, AI i
   ledelsesarbejdet og kundeleverancer; i tekniske stillinger fremhæves applikationer og AI coding til
   design.
-- **Perioden skrives altid** (2024 – nov. 2026) og ordet **sideløbende**, så læseren ikke tror, at ELOHVAC
+- **Perioden skrives altid** (2024 – nu) og ordet **sideløbende**, så læseren ikke tror, at ELOHVAC
   stoppede.
-- **By: København**, periode **2024 – nov. 2026** (slutmåned bekræftet af brugeren 12.11.2026).
+- **By: København**, periode **2024 – nu**. ELOHVAC står som **maj 2023 – nov. 2026 (lukket)**.
 - **CVR og kundenavne skal ikke i CV'et** — de skrives ikke, og de opfindes ikke.
 - **Ingen nye procenter.** Den eneste målte effekt, der må citeres, er **over 40 % produktivitetsløft**
   fra AI-værktøjerne i ELOHVAC-posten.

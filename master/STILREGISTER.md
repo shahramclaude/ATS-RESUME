@@ -924,3 +924,24 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   modsat HOFOR #452, hvor JD krævede motiveret CV).
 - **Næste gang:** åbning **DD**, registre skal være nye mod "Dybe dyk,
   klare valg".
+---
+## #454 — Rørskou El · Projektleder til større elentrepriser, Stenløse (29.11.2026)
+- **Mod forrige dokument (#453 NIRAS):** 3/3 nye akser — register (Fagligt
+  håndværk, frihed i hverdagen vs. Dybe dyk, klare valg), åbning DD (de to
+  kalendere vs. valget der rækker frem i tiden), struktur (Mandskab,
+  økonomi, aflevering vs. Analyse, tilstand, beslutning).
+- **Åbning DD:** "En elentreprise har to kalendere. Den ene står i kontrakten
+  og har en dato, den anden ligger i hovederne på de montører, der skal stå
+  på pladsen hver morgen." Kontraktens dato og pladsens morgen som to
+  separate ure; opgaven er at holde dem samlet. God til entrepriseleder-
+  og håndværksroller, hvor faget og økonomien skal mødes.
+- **Register:** Fagligt håndværk, frihed i hverdagen — det faglige i
+  samarbejde med det uformelle; brugt, når arbejdspladsen selv fremhæver
+  faglighed og et afslappet miljø.
+- **Struktur:** Mandskab, økonomi, aflevering = 30/60/90-dages planens
+  rækkefølge, som også er brevets struktur.
+- **Format:** dansk masterdesign, 4 sider (brev s.1, CV s.2-3, kravmatrix
+  s.4 med 29 rækker over 30 krav); JD'en beder om "ansøgning og CV" og
+  har løbende optagelse.
+- **Næste gang:** åbning **DE**, registre skal være nye mod "Fagligt
+  håndværk, frihed i hverdagen".

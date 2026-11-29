@@ -759,3 +759,18 @@ opgaver.
 **Struktur (ny):** "Analyse, tilstand, beslutning" (30/60/90).
 **Næste gang:** åbning **DD**, registre skal være nye mod "Dybe dyk,
 klare valg".
+
+### Greb DD — de to kalendere (Rørskou El, Projektleder til større elentrepriser 29.11.2026)
+Åbning på de to kalendere en elentreprise lever på: "En elentreprise har to
+kalendere. Den ene står i kontrakten og har en dato, den anden ligger i
+hovederne på de montører, der skal stå på pladsen hver morgen." Mod BG–CC:
+BV produktets fortsatte liv, BW den grønne hverdag, BX planen bag
+bevægelsen, BY kravet om uafbrudt drift, BZ byen der sover trygt, CA
+løsningen bedømt på tegning og i drift, CB produktet der er færdigt, når
+natningen lægger mærke til det, CC valget der rækker ind i fremtiden, DD de
+to kalendere. God til entreprenør-, projektleder- og afleveringsroller i
+el, VVS og installation.
+**Registre (nyt):** "Fagligt håndværk, frihed i hverdagen".
+**Struktur (ny):** "Mandskab, økonomi, aflevering" (30/60/90).
+**Næste gang:** åbning **DE**, registre skal være nye mod "Fagligt
+håndværk, frihed i hverdagen".

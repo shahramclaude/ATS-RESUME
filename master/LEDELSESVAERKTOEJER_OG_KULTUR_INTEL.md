@@ -8536,3 +8536,92 @@ grundformen i teksten). H11 'fagligt' x5 som åbnere (col1-labels + PROFIL
 + P2-afslutning + col2) -> vendte tre. ATS \b: 'transmission' i
 'fjernvarmetransmissionssystemer' tæller IKKE; sæt ordet frit i teksten.
 CV-side skal > 1.0 for 4-siders design (estimator: 0.98 -> 3 sider).
+
+## §285 — Rørskou El ApS · Projektleder til større elentrepriser, Stenløse (29.11.2026)
+Dansk opslag -> DANSK standard-masterdesign (brev 1, CV 2-3, matrix 4).
+Rolle: erfaren projektleder til større elentrepriser; ansvar fra opstart til
+aflevering; daglig styring af projekter, kunder og medarbejdere; opgaver:
+ledelse og styring af elentrepriser, planlægning og koordinering af
+mandskab og ressourcer, bygge-/projekterings-/planlægningsmoeder,
+oekonomistyring og opfolgning, kvalitetssikring og dokumentation, dialog
+med bygherrer, raadgivere og samarbejdspartnere, fremdrift/kvalitet/
+aflevering til aftalt tid. Profil: projektledelse i elbranchen,
+elinstallationer og standarder, styring af store elentrepriser, akkord og
+produktionsstyring, overblik under travlhed, kommunikation, ansvar,
+beslutninger under pres. Kontakt: **Peter Listed, PL@rorskou.dk**, tlf.
+47 33 40 04 (kontaktside: pl@rorskou.dk, 21 60 22 75) -> 'Kære Peter
+Listed,'. Oprettet 17.11.2026; **ansoegningsfrist: LOEBNDE OPTAGELSE**,
+ansætter naar den rette kandidat er fundet; forventet start **hurtigst
+muligt**. Opslaget: byggerijob.dk/job/projektleder-til-storre-elentrepriser-
+soges-1016320.
+**VIRKSOMHED (kilder):** Rørskou El ApS, Frydensbergvej 26, 3660 Stenløse,
+CVR 39 79 84 76, stiftet 17.08.2018, ApS, NACE 432100 el-installation,
+selskabskapital 50.000 kr., ejet af LISTED HOLDING ApS (CVR 26 68 28 35);
+direktion: **Peter Rørskou Listed** (siden 12.12.2018) og **Linda Grønlund
+Listed** (siden 10.03.2022); stifter Peter Enok Christensen (2018).
+(proff.dk, krak.dk, erhvervplus.dk, lasso.dk). Rørskous egen forside:
+'ca. 70 engagerede medarbejdere herunder 15 laerlinge' - **opslaget siger
+'ca. 90 medarbejdere'**; forskellige opgoerelser i registrene viser 46-56
+ansatte. **Tallet bruges ikke i dokumentet** ( kun kvalitet/faerlighed/
+relationer citeres). Finans (afstemt 29.11.2026 mod proff.dk, krak.dk,
+lasso.dk og virkdata.dk): bruttofortjeneste 26,579 mio. kr. (2025) og
+28,628 mio. kr. (2026); resultat foer skat 4,951 mio. kr. (2025); aarsresultat
+3,86 mio. kr. (2025) og 5,63 mio. kr. (2026); egenkapital 12,66 mio. kr.
+(2025); afkastningsgrad 18,8 % (2025) og 23,14 % (2026); ansatte 46 (proff,
+hovedselskab) / 56 (lasso, krak); to filialer i Østjylland og
+Nordsjaelland. Revision: BAKER TILLY DENMARK. **Ingen af tallene bruges i
+dokumentet** - kun internt til at vaerte virksomhedens robusthed.
+**KULTUR (egen sprog, rorskou.dk):** 'Vi er medlem af Tekniq,
+brancheforeningen for elinstallationsvirksomheder og dermed er vi ogsaa
+omfattet af ankenævnet for elinstallationer'; 'Vi er certificeret ABA
+installatør gennem DBI, Dansk brandteknisk institut'; 'Firmaet er beliggende
+i Stenloese, men vores arbejdsomraade er paa det meste af Sjaelland, vi har
+doegnvagt, saa vi har mulighed for at rykke ud paa alle tidspunkter af
+doegnet'; 'Vi er klar til at hjaelpe dig med din naeste opgave som din
+samarbejdspartner'; 'Vi udfoerer servicearbejde for private, erhverv, stat
+og kommuner'; 'Vi udfoerer smaa og store entrepriseopgaver for vores faste
+samarbejdspartnere'; opslaget: 'Vi udfoerer alt fra serviceopgaver til
+stoerre entrepriseprojekter og saetter en aere i at levere loesninger af
+hoej kvalitet til vores kunder'; opslaget: 'moderne elinstallationsvirksomhed',
+'fokus paa kvalitet, faeglighed og gode relationer', 'uformel tone og et
+afslappet arbejdsmiljoe', 'frie forhold og stor indflydelse paa din
+hverdag', 'spaendende og varierede projekter', 'dygtige og hjaelpsomme
+kollegaer'. Kontaktside: **Martin Soager** og **Thomas Mikkelsen**
+(projektledere), **Thomas Nielsen** (overmontor), Linda Listed (bogholderi),
+Peter Listed (installator) -> den nye projektleder gaar ind i en
+eksisterende ledelsesstruktur, ikke til en tom organisation.
+**DRIFT OG OMVARDE:** smaa og store entrepriseopgaver for tomrermestre,
+murermestre, entreprenoerer, boligselskaber, stat og kommuner -
+familiehuse, lejlighedskomplekser, ungdoms- og kollegieboliger, skoler,
+boerneinstitutioner, idraetshaller, kontor- og lagerbygninger; i nogle
+sager hele eltekniske del (bygningsinstallationer, maskininstallationer,
+datainstallationer, sikringsinstallationer), i andre kun traditionelt
+elarbejde. Service: stikkontakter, gruppetavler, LED-armaturer,
+fordelingstavler, renovering, fejlfinding, data og fiber med egne
+instrumenter, styretavler til spildevandsanlaeg og pumpestationer.
+**KIT:** Elautoriseret maskinmester (LV/MV/HV) = rigtig Titel (aldrig
+'elinstallator'). Elentreprise fra opstart til aflevering, akkord/opmaaling,
+KS, dokumentation, P&L, bygge- og projekteringsmoeder, 11 parallelle
+anlaegsprojekter med 14 montorer (Ventek-Air 2022), 37 CAPEX (Novo
+Nordisk 2022-2024), ELOHVAC (2023-2026) = SELVSIKKERT. AB 18 / ABT 18 /
+DS-HD 60364 / SB-vejledning / KS / opmaaling / akkord = nogleordsbank.
+Teknisk foraelse: 'elinstallationsvirksomhed' vs Rorskous eget sprog
+'serviceopgaver'/'entrepriseopgaver' -> brug begge, naar det passer.
+Lokation **Stenloese = commute_ok** (~20 min fra Maaloev, ca. 30 km).
+**FÆLDER:** opslagets 'ca. 90 medarbejdere' vs sitens 'ca. 70' -> intet
+medarbejdertal i dokumentet. H1: 'en mulighed for at' er i CLICHES-listen
+-> kulturlinjer med 'mulighed for at' maa omskrives. H4: 'dygtige og
+hjaelpsomme kollegaer' er deres eget ord (citeres ordret, ikke roes).
+ATS: 'akkord', 'opmaaling', 'produktionsstyring', 'byggemoeder',
+'projekteringsmoeder', 'oekonomistyring' skal staa frit i teksten (ikke
+kun som del af et sammensat ord). Matrix-rækker >= antal krav (30 krav ->
+30+ raekker).
+**LEVERET 29.11.2026:** 29 kravraekker (Løn + firmabil/telefon/arbejdsredskaber
+i én række) dækker 30 krav; hver dokumentation 110-185 tegn, saa rækken er
+to linjer og matricen holder paa én side. 'den rette kandidat' (fra JD'ens
+"ansætter, naar den rette kandidat er fundet") ligger i policy_check's
+BANNED-liste -> hele sætningen maa ikke staa i dokumentet; kulturlinjen er
+derfor forkortet til 'Vi afholder samtaler løbende'. 'dygtige og
+hjaelpsomme kollegaer' er et BANNED-frø fra ro-ordlisten, men det er deres
+eget ord fra tilbuddet -> det staar ordret i matricen (advarsel, ikke
+blokering).
