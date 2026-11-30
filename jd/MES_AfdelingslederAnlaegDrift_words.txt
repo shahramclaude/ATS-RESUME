@@ -1,0 +1,70 @@
+Afdelingsleder
+anlægs- og driftsafdeling
+anlægsopgaver
+driftsopgaver
+vedligeholdsopgaver
+0,4 kV
+10 kV
+forsyningsnet
+net-området
+netområde
+sikkerhed
+forsyningssikkerhed
+opgaveløsning
+planlægning
+prioritering
+myndigheder
+tilladelser
+koblingsopgaver
+kontrolrum
+koblingsanlæg
+effektivisering
+optimering
+leverandørstyring
+samarbejdspartnere
+tekniske standarder
+kvalitetssikring
+personaleansvar
+trivsel
+udvikling
+forsyningsoperatører
+elektrikere
+entreprenørhold
+lager
+pladsmand
+faglig autoritet
+teknisk indsigt
+dokumentation
+arbejdsprocedurer
+beslutningskraft
+el-teknisk
+maskinmester
+ingeniør
+MV
+HV
+mellemspænding
+højspænding
+transformere
+beskyttelsesrelæer
+RTU
+SCADA
+jording
+potentialudligning
+overspændingsbeskyttelse
+lynbeskyttelse
+IEC 61936
+EN 50522
+DS/HD 60364
+SB-vejledning
+Installationsbekendtgørelsen
+LOTO
+APV
+sikkerhedsprocedurer
+CMMS
+MTBF
+MTTR
+OEE
+Brande
+Willcan
+kørekort B
+flytning
