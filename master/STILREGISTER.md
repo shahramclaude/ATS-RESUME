@@ -551,6 +551,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #472 | McBride — Teamleder for Vedligehold, Hammel | Der skal være plads til at komme til | DS (plads til hånden og værktøjet, ellers bliver vedligeholdelse til brandslukning) | Pladsen, adgangen og udstyret | Vedligehold, skiftehold, personaleledelse |
 | #473 | ISS Facility Services — Datacenter Critical Environment Technician, København | Det, der ikke kan vente til i morgen | ST (klokken er tre om natten, alarmen går, og der er ingen at spørge) | Vagten, anlægget og det, der ikke må falde | Kritisk drift, datacenter, skiftehold |
 | #474 | MES a.m.b.a. — Afdelingsleder, anlægs- og driftsafdeling, Brande | Forsyningen stopper ikke, fordi det er weekend | DR (forsyningen har ikke åbningstider; ansvaret kan ikke skubbes til mandag) | Nettet, opgaverne og de 15 | 0,4/10 kV net, anlægsdrift, personaleledelse |
+| #475 | COWI — High Voltage Specialist, req. 62070, Aalborg/Aarhus/Lyngby/Vejle (CV-only, EN) | The primary component (primærudstyr · specifikation · leverandørdata · grænseflade · dokumentation · standard) | DU (en specifikation er kun så god som den, der har skullet levere på den) | The standard, the documentation and the interfaces | **CV-only, intet brev.** 17 krav, 3 sider (0,59), fyldning. Flytning ikke antaget (fire kontorer) |
 
 
 
@@ -1411,3 +1412,27 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   Kulturfraser blev brudt tre gange af mine egne grammatik-rettelser ("Opslaget kalder jobbet at
   skabe struktur" → "handler om at skabe struktur"). "perfekt" blev flagget som selvros af
   policyens personbeskrivelses-filter.
+
+### #475 — COWI · High Voltage Specialist, req. 62070, Aalborg/Aarhus/Lyngby/Vejle (29.11.2026)
+
+- **Format:** **CV-only, engelsk.** Opslaget siger udtrykkeligt: *"All you need to include in your
+  application is your CV – no photo or application letter."* Derfor intet brev, ingen
+  30-60-90-dagesplan, intet foto. Sekundært CV med profil, løst-opgaver, erfaring, uddannelse,
+  kompetencer, sprog og 17-rækkers kravmatrix. **Tre sider**, fyldning 0,59.
+- **Register:** "The primary component" (primary equipment · specification · supplier data ·
+  interface · documentation · standard).
+- **Åbning:** DU — en specifikation er kun så god som den, der har skullet levere på den.
+- **Struktur:** "The standard, the documentation and the interfaces".
+- **Sprog:** engelsk, fordi opslaget er engelsk og de to tidligere COWI-ansøgninger (61798, 61899)
+  også blev bygget på engelsk. **Dansk er stadig i dokumentet** som dokumenteret sprogkrav.
+- **Erfaring og grænser:** primærudstyr og HV-anlæg er bekræftet i generelle termer uden navngivne
+  anlæg; AIS/GIS/offshore/turnkey kun "some of the types"; luftledninger ikke dokumenteret;
+  PowerFactory/ETAP/PSCAD/Primtech ikke anvendt og nævnt som ikke anvendt; rådgivende rolle er
+  ikke en tidligere ansættelse og står som et skift; lokation er fire kontorer, og flytning er
+  **ikke** antaget.
+- **QA:** MATRIX 18 rækker (17 krav), DYBDE 17/17, kultur 15/15 (100 %), humanisering 100/100 uden
+  advarsler, ATS 60 nøgleord og 0 mangler, sprogtjek EN, 3 sider (0,59), style_guard 3/3 mod #474.
+- **Noter:** "chartered maskinmester" er misvisende på engelsk og blev "authorised maskinmester" +
+  den danske autorisation. "Maaloev" blev rettet til Måløv, som går gennem EN-gaten. Em dash i en
+  tabelcelle tæller som H2-overtrædelse. **En forkortet kulturfrase ser rigtig ud og tæller nul** —
+  gaten kræver frasen fuldt og ordret.
