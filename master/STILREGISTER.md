@@ -548,6 +548,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #469 | Netto (Salling Group) — Serviceleder, Allerød | Skiftet før dørene åbner | DP (klokken otte står butikken klar, og det er ikke tilfældigt) | Gulvet, vagten og menneskene | Butik, bemanding |
 | #470 | Energinet — OT-ingeniør til kritisk infrastruktur, Gastransmission, Ballerup | Fejlen der ikke når ud til anlægget | DQ (en CVE lander som en meddelelse på en liste; den ændrer sig ikke, fordi nogen læser den) | Fra liste til beslutning | OT, sårbarhed, dokumentation |
 | #471 | Odense Maritime Technology (OMT) — Electrical Engineer, Odense/København | Det, der ikke kan repareres fra land | DR (en tegning er færdig, længe før noget bliver bygget; den skal holde, når der ikke er nogen til at rette den) | Tegningen, tavlen og netværket | El-design, installation, netværk |
+| #472 | McBride — Teamleder for Vedligehold, Hammel | Der skal være plads til at komme til | DS (plads til hånden og værktøjet, ellers bliver vedligeholdelse til brandslukning) | Pladsen, adgangen og udstyret | Vedligehold, skiftehold, personaleledelse |
+
 
 
 
@@ -1323,3 +1325,30 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   eldisciplinen" samtidig er en H1-kliché. Det er første gang en JD-frase er droppet for at bestå en
   anden gate — de to krav kan kollidere. H6-tærsklen er 3, ikke 4. Matrixen kunne ikke klemmes ind på
   side 3 trods smallere kolonner og kortere svar.
+
+### #472 — McBride · Teamleder for Vedligehold, Hammel (29.11.2026)
+
+- **Register:** "Der skal være plads til at komme til". Den bedste vedligeholdelse er den, der ikke
+  behøver at blive akut: plads til hånden, til værktøjet og til den, der skal skifte delene klokken
+  tre om natten.
+- **Åbning:** DS. Der skal være plads til at komme til; ellers bliver vedligeholdelse til
+  brandslukning.
+- **Struktur:** "Pladsen, adgangen og udstyret" — plads og adgang, udstyret og fejlen, menneskene
+  og skiftene.
+- **Sprog:** dansk.
+- **Format:** masterdesign med profil, 7 rækker i "hvad jeg har løst", 6 stillinger, uddannelse,
+  kompetencetabel og kravmatrix på 17 krav. **Tre sider**, 97 % fyldning på den sidste.
+- **Stærkeste kort:** elautoriseret maskinmester er opslagets første uddannelsesvalg, og
+  LOTO/APV/arbejdstilladelser var fast ramme om alt arbejde på Lynetten — McBride giver eksplicit
+  ejerskabet for "Permission to Work".
+- **Grænser holdt:** 16 teknikere er flere, end han har haft direkte ansvar for; Biofos er
+  forsyningsvirksomhed og ikke fabrik; McBrides ordning for Permission to Work kendes ikke; Hammel er
+  ikke bekræftet som daglig pendling og står som et åbent spørgsmål i brevet.
+- **QA:** MATRIX 18 rækker (17 krav), DYBDE 17/17, kultur 15/15 (100 %), humanisering 100/100
+  uden advarsler, ATS 59 nøgleord og 0 mangler, sprogtjek DA, **3 sider** (fyldning 0,97),
+  style_guard 3/3 mod #471.
+- **Noter:** KULTUR startede på 3/15, fordi arbejdsgiverens fraser var parafraseret. Klichéen
+  "er ikke kun" opstod også **på tværs af en sætningsgrænse** ("ikke kunne betale sig. At skabe...")
+  — regex-scanning af undertekst fanger ikke det. Fire sider blev klemt til tre ved at fjerne
+  `page_break()` før UDDANNELSE og forkorte matrixlabels; for korte labels kan dog udløse "tynd
+  dokumentation", så to måtte gøres længere igen.
