@@ -48,6 +48,12 @@ EN_WORDS = {
 NEUTRAL = {"at", "de", "en", "et", "i", "a", "an", "to", "in", "is", "of",
            "for", "over", "have", "by", "so"}
 
+# Forkortelser, der skrives ens på dansk og engelsk, og som ellers rammer
+# EN_WORDS som almindelige engelske ord. "its" (engelsk pronomen) er den danske
+# forkortelse ITS (intelligente transportsystemer) i store bogstaver; tjekket
+# kigger på lowercase-tokens og kan ikke skelne dem.
+ACRONYMS = {"its"}
+
 
 def document_text(path):
     d = docx.Document(path)
@@ -91,7 +97,7 @@ def main():
     right_set = DA_WORDS if args.lang == "da" else EN_WORDS
     wrong_name = "engelsk" if args.lang == "da" else "dansk"
 
-    wrong = [w for w in toks if w in wrong_set and w not in NEUTRAL]
+    wrong = [w for w in toks if w in wrong_set and w not in NEUTRAL and w not in ACRONYMS]
     right = [w for w in toks if w in right_set and w not in NEUTRAL]
 
     print(f"Dokument  : {args.docx_path}")
