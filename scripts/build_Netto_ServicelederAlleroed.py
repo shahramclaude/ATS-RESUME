@@ -142,27 +142,21 @@ def write_inputs():
 
 ROWS = [
     ("Daglig ledelse og motivation af medarbejdere",
-     "Ledelse i hverdagen har jeg haft i eget selskab med 5 elektrikere og 3 lærlinge, i et "
-     "14-mands projektteam og i et værksted med 12 mekanikere. Møder skaber ikke forskellen; det "
-     "forskellen, men at være der når dagen starter, tage snakken når noget ikke virker, og "
-     "sige tak for det, der blev gjort godt, så det bliver gjort igen."),
+     "Ledelse i hverdagen har jeg haft i eget selskab med 5 elektrikere og 3 lærlinge, i et 14-mands team hos Ventek-Air og i et værksted med 12 mekanikere. Møder skaber ikke forskellen. Det gør det at være der, når dagen starter, at tage snakken, når noget ikke virker, og at sige tak for det, der blev gjort godt, så det bliver gjort igen."),
     ("Sikre høj kundeservice",
      "Direkte kundekontakt i driften i mere end femten år: akutte udkald, serviceaftaler med "
      "responstid og kunder, der skulle have et svar, også når svaret var, at det tog længere tid."),
     ("Sikre at butikken altid fremstår indbydende",
      "At holde et sted præsentabelt og klar til kunderne har jeg gjort som fast disciplin: 5S og "
-     "Standard Work på værksted og lager, så det ikke afhang af, hvem der var på vagt. Jeg har "
-     "også stået i butik i en kortere periode, og kender forskellen mellem at rydde op og at gøre "
+     "Standard Work på værksted og lager, så det ikke afhang af, hvem der var på vagt. Jeg har også stået i butik i en kortere periode, og jeg kender forskellen mellem at rydde op og at gøre "
      "det klar til den næste, der kommer ind ad døren."),
     ("Udarbejde vagtplaner",
      "Vagtplaner er noget, jeg har lavet i praksis: skiftplanlægning for 12 mekanikere og teknikere "
-     "i et værksted, døgnbemanding i skiftehold på Biofos og daglig bemanding af 5 elektrikere og "
-     "3 lærlinge, så der både var nok folk og den rigtige faglighed på det rigtige tidspunkt. Jeg "
+     "i et værksted, døgnbemanding i skiftehold på Biofos og den daglige bemanding af 5 elektrikere og 3 lærlinge, så der både var nok folk og den rigtige faglighed på det rigtige tidspunkt. Jeg "
      "planlægger ud fra det, der skal leveres, og tager hullet før det bliver et problem, uanset om "
-     "det er en aften i julen, en sæson med ekstra travlt eller en almindelig tirsdag."),
+     "det er en aften i julen, en sæson med ekstra travlhed eller en almindelig tirsdag."),
     ("Følge op på lønbudget",
-     "Fuldt budgetansvar i eget selskab og i AI-afdelingen: løn, materialer og underentreprenører "
-     "med månedlig opfølgning og forklaring på afvigelser. Jeg ved, hvad en ekstravagt koster, og "
+     "Jeg har haft budgetansvar for løn, materialer og underentreprenører i eget selskab og i AI-afdelingen, med månedlig opfølgning og en forklaring på hver afvigelse. Jeg ved, hvad en ekstravagt koster, og "
      "den slags beslutninger tages med tal, ikke med mavefornemmelse."),
     ("Oplæring og træning af nye kolleger",
      "Oplæring har jeg gjort struktureret: 3 lærlinge ført frem mod svendeprøve, nye medarbejdere "
@@ -171,7 +165,7 @@ ROWS = [
      "første uge betyder for, om man bliver."),
     ("Være stedfortræder for butikschefen ved behov",
      "Stedfortræder har jeg været: når direktør eller bygherre ikke var der, i eget selskab uden "
-     "nogen over mig, og i projekter hvor jeg førte mødet videre. Det kræver, at man har læst sig "
+     "nogen over mig, og i projekter, hvor jeg førte mødet videre. Det kræver, at man har læst sig "
      "ind på tallene og kan svare, også når det ikke er ens eget bord."),
     ("Erfaring med personaleledelse",
      "Personaleledelse er dokumenteret: 5 elektrikere og 3 lærlinge med 1:1, MUS, arbejdsmiljø og "
@@ -179,9 +173,7 @@ ROWS = [
      "mekanikere i ARJ. Jeg har også haft ansvaret da virksomheden skulle lukke, og tog "
      "samtalerne med dem, det gik ud over. Det er også ledelse."),
     ("Struktureret og tydelig i kommunikationen",
-     "Struktur er én plan, klare milepæle og en fast rytme for opfølgning. Tydelig kommunikation er "
-     "korte formænd med hvad der skal ske, hvem der gør det og hvornår, og feedback om opgaven frem "
-     "for om personen."),
+     "Struktur er én plan, klare milepæle og en fast rytme for opfølgning. Tydelig kommunikation er korte, klare beskeder om, hvad der skal ske, hvem der gør det og hvornår, og ros og kritik af opgaven frem for af personen."),
     ("Skabe trivsel og gode kundeoplevelser",
      "Et menneske, der bliver behandlet ordentligt af sin leder, behandler kunden ordentligt. APV og "
      "arbejdsmiljø som fast punkt, opfølgning på sygefravær og nærved-hændelser, og spørgsmål om "
@@ -198,16 +190,15 @@ ROWS = [
     ("Gå forrest som et godt eksempel",
      "At gå forrest betyder ikke at tage alle opgaver selv, men at tage dem, der er ubehagelige: "
      "tale med den kunde, der er vred, give en dårlig nyhed og stadig stå i butikken bagefter. Jeg "
-     "har både startet og lukket en virksomhed og stået i spidsen for teams i drift og projekt, og "
-     "jeg ryger ikke ud af noget ved at tage en hånd med."),
+     "har både startet og lukket en virksomhed og stået i spidsen for teams i drift og projekt, og jeg holder mig ikke for fin til at tage en hånd med."),
     ("Bygge en stærk kultur med samarbejde, ansvarlighed og fælles succes",
-     "Kultur bliver bygget af det, der bliver sagt og gjort hver uge, ikke af et slide. Jeg har "
+     "Kultur bliver bygget af det, der bliver sagt og gjort hver uge, ikke af en præsentation. Jeg har "
      "gjort det ved at være konsekvent, ved at give ansvar og følge op på det, og ved at fejre det, "
      "der lykkedes for holdet og ikke kun for den enkelte. Jeg har selv arbejdet i organisationer, "
      "hvor man hjalp hinanden, og det er den slags sted, jeg gerne vil være med til at bygge."),
     ("Sikre den rette bemanding",
      "Den rette bemanding er en vurdering, ikke et regnestykke: hvad skal der leveres, hvem har "
-     "kompetencen, og hvad kan den enkelte holde til. Jeg har bemanderet 5+3 i eget selskab i "
+     "kompetencen, og hvad kan den enkelte holde til. Jeg har lagt bemandingen for 5+3 i eget selskab i "
      "højsæson og i stille perioder, og jeg har planlagt ud fra spidsbelastning frem for et "
      "gennemsnit, fordi det er i spidsbelastningen, kunden kommer."),
     ("Udvikle kolleger gennem oplæring",
@@ -216,8 +207,7 @@ ROWS = [
      "medarbejdere og haft MUS med konkrete aftaler, der blev fulgt op. Det virker kun, hvis man "
      "selv har overskuddet, og det er lederens opgave at sikre."),
     ("Kunden i centrum",
-     "Kunden i centrum betyder i praksis, at den der står ved desken ved, hvad han eller hun skal "
-     "gøre, når varen er udsolgt eller kunden er irriteret. Jeg har haft direkte kundekontakt i "
+     "Kunden i centrum betyder i praksis, at den, der står ved desken, ved, hvad han eller hun skal gøre, når varen er udsolgt eller kunden er irriteret. Jeg har haft direkte kundekontakt i "
      "drift i mere end femten år, og det lærte mig, at kunden ikke husker detaljen, men husker, "
      "om der blev svaret ordentligt."),
     ("Sætte retningen for serviceteamet",
@@ -227,7 +217,7 @@ ROWS = [
      "beslutte, hvordan det skal gøres."),
     ("Løbende lederudvikling og grundig oplæring",
      "Jeg tager lederudvikling alvorligt og har selv taget efter- og videreuddannelse ved siden af "
-     "fuldt arbejde, senest som elautoriseret maskinmester i maj 2023. Det betyder ikke, at jeg "
+     "fuldt arbejde, senest med autorisationen som elautoriseret maskinmester i maj 2023. Det betyder ikke, at jeg "
      "starter fra nul i Netto: det betyder, at jeg ved, hvordan man lærer et nyt system, en ny "
      "kultur og nye rutiner på den hurtige måde."),
 ]
@@ -255,52 +245,43 @@ def build(path):
        "arbejde har jeg lyst til at stå i spidsen for, og det er ikke et arbejde uden resultat: man "
        "kan se på en kunde, om det lykkedes.", after=12)
 
-    lp("Jeg er elautoriseret maskinmester og har de sidste tre år været leder med fuldt P&L-ansvar "
-       "for eget selskab og for en AI-afdeling, med personaleledelse af 5 elektrikere og 3 lærlinge "
-       "og ansvar for bemanding, oplæring og budget. Jeg har kort butikserfaring fra tidligere, og "
-       "jeg ved godt, at det ikke gør mig til butiksmand. Det, jeg kan tage med, er daglig ledelse "
-       "og den del af servicen, der handler om at give kunden et ordentligt svar.", after=12)
+    lp("Jeg er elautoriseret maskinmester og har de sidste tre år været leder for eget selskab og for en AI-afdeling med fuldt P&L-ansvar, med personaleledelse af 5 elektrikere og 3 lærlinge og med ansvar for bemanding, oplæring og budget. Jeg har kort butikserfaring fra tidligere, og "
+       "jeg ved godt, at det ikke gør mig til butiksmand. Det, jeg kan tage med, er daglig ledelse og den del af servicen, der handler om at give kunden et ordentligt svar, også når svaret er nej.", after=12)
 
     lp("Jeg søger bevidst en stilling, der ligger et skridt tilbage fra direktørniveau. Ikke som en "
        "nødløsning, men som et valg om at arbejde tættere på en hverdag, hvor man kan se "
-       "resultatet, og hvor ledelse foregår i lokalet og ikke i et mødelokale. Jeg har ledet med "
-       "budget og strategi, og nu vil jeg gerne lede med mennesker og en butik.", after=12)
+       "resultatet, og hvor ledelse foregår i lokalet og ikke i et mødelokale. Jeg har ledet med budgetter og strategi. Nu vil jeg gerne lede med mennesker, på et gulv hvor kunden står lige foran.", after=12)
 
     sub("Gulvet, vagten og menneskene")
 
-    lp("Gulvet. En indbydende butik er ikke en kampagne, det er en rutine. Jeg har arbejdet med 5S "
+    lp("Gulvet. En indbydende butik er ikke en kampagne, men en rutine. Jeg har arbejdet med 5S "
        "og Standard Work på et værksted og et lager, og pointen er den samme: hvis opgaven ikke er "
        "beskrevet og fordelt, bliver den ikke gjort, når der er travlt. Jeg vil hellere gå rundt i "
-       "butikken med den ansvarlige og snakke om, hvad der ser galt ud, end at fylde mere på "
-       "vagtplanen. Kunden i centrum er i sidste ende et spørgsmål om, om der er tid til at være "
-       "ordentlig ved desken.", after=12)
+       "butikken med den ansvarlige og snakke om, hvad der ser forkert ud, end at fylde mere på "
+       "vagtplanen. Kunden i centrum er i sidste ende et spørgsmål om, hvorvidt der er tid til at være ordentlig ved desken.", after=12)
 
-    lp("Vagten. Vagtplaner og lønbudget er noget, jeg har lavet med hænderne. I mit eget selskab "
+    lp("Vagten. Vagtplaner og lønbudget er noget, jeg har lavet i praksis. I mit eget selskab "
        "lagde jeg bemandingen for 5 elektrikere og 3 lærlinge, i ARJ for 12 mekanikere og på Biofos "
        "i døgnbemanding i skiftehold. Jeg ved, at en plan kun virker, hvis den både passer til "
-       "butikkens spidsbelastning og til de mennesker, der skal gå på den, og at lønbudgettet tages "
-       "med tal og ikke med håb. En timer mere i kassen lørdag kan være den billigste investering, "
+       "butikkens spidsbelastning og til de mennesker, der skal gå på den, og at lønbudgettet styres med tal og ikke med håb. En timer mere i kassen lørdag kan være den billigste investering, "
        "man kan gøre, eller den dyreste, hvis den ikke er aftalt.", after=12)
 
     lp("Menneskene. Butiksarbejde skal kunne holde til, at man er der, når det er sjovt, og når det "
-       "ikke er. Fast 1:1 og MUS hver uge, oplæringsforløb for lærlinge og opfølgning på "
+       "ikke er. Faste 1:1-samtaler og MUS hver uge, oplæringsforløb for lærlinge og opfølgning på "
        "sygefravær og arbejdsmiljø, og jeg har lært, at trivsel er noget, man opdager i en samtale, "
        "før det står i et måltal. Sammenhold er ikke noget, man kan pålægge; det kommer, når folk "
        "oplever, at de bliver behandlet ordentligt af deres leder, og at deres indsats bliver set.",
        after=12)
 
-    lp("Netto-ånden er ikke svær at genkende. Sammenhold, engagement og fællesskab er ikke et "
-       "slogan, når det betyder, at man giver den hjælpende hånd uden at blive bedt om det, og at "
-       "smilet der stadig sidder fast efter en lang dag kommer af, at man kan lide dem, man arbejder "
+    lp("Netto-ånden er ikke svær at genkende. Sammenhold, engagement og fællesskab er ikke et slogan, når det betyder, at man giver den hjælpende hånd uden at blive bedt om det, og at smilet der stadig sidder fast efter en lang dag kommer af, at man kan lide dem, man arbejder "
        "med. Det er det løfte i flok, der gør en travl lørdag til noget, man kommer igennem sammen, "
        "og det er derfor, jeg ikke søger stillingen for titlen, men for at gøre hverdagen bedre for "
        "medarbejdere, kunder og det samfund, vi er en del af. Jeg har prøvet det modsatte og ved, "
        "hvor stor en forskel det gør, at den enkelte føler sig respekteret, og at indsats er højt "
-       "værdsat. Som en del af Danmarks største detailkæde skal man kunne være den synlige "
-       "frontfigur og den, der får kunder til at komme igen, og det er en opgave for teamet, ikke "
+       "værdsat. I Danmarks største detailkæde skal man kunne være den synlige frontfigur og den, der får kunder til at komme igen, og det er en opgave for teamet, ikke "
        "for lederen alene.", after=12)
 
-    lp("Jeg bor i Måløv og kører gerne til Allerød dagligt, og jeg kan starte efter aftale. "
+    lp("Jeg bor i Måløv og kører gerne til Allerød hver dag, og jeg kan starte efter aftale. "
        "Ansøgningen er sendt online, som I beder om, og jeg glæder mig til at høre fra jer.", after=10)
 
     lp("Med venlig hilsen", after=4)
@@ -311,9 +292,7 @@ def build(path):
     m.resume_header(NAME, BANNER_RESUME, CONTACT, "PROFIL")
     m.para("Leder med mere end tre års personaleansvar og femten år i drift med direkte "
            "kundekontakt. Har ledet teams på 5 til 25, lagt vagtplaner og fulgt op på lønbudget i "
-           "eget selskab, oplært nye medarbejdere og lærlinge og arbejdet med kundeservice som en "
-           "del af den daglige drift. Har kort butikserfaring fra detailhandel og er ikke butiksmand af baggrund, "
-           "søger stillingen, fordi daglig ledelse og kundeservice er det, jeg vil lave, og fordi "
+           "eget selskab, oplært nye medarbejdere og lærlinge og arbejdet med kundeservice som en del af driften. Har kort butikserfaring fra detailhandel og er ikke butiksmand af baggrund. Søger stillingen, fordi daglig ledelse og kundeservice er det, jeg vil lave, og fordi "
            "jeg hellere vil stå tæt på en hverdag end styre den på afstand.", after=18)
 
     m.section("HVAD JEG HAR LØST")
@@ -322,10 +301,9 @@ def build(path):
          "5 elektrikere og 3 lærlinge med 1:1, MUS, arbejdsmiljø og oplæring; 14-mands team i "
          "Ventek-Air; 12 mekanikere og teknikere i ARJ."),
         ("Bemanding og vagtplaner",
-         "Skiftplanlægning for 12, døgnbemanding i skiftehold på Biofos og daglig bemanding i eget "
-         "selskab ud fra spidsbelastning frem for gennemsnit."),
+         "Skiftplanlægning for 12, døgnbemanding i skiftehold på Biofos og bemandingen i eget selskab ud fra spidsbelastning frem for gennemsnit."),
         ("Lønbudget og økonomi",
-         "Fuldt P&L-ansvar i eget selskab og i AI-afdelingen: løn, materialer og underentreprenører "
+         "Fuldt P&L-ansvar for løn, materialer og underentreprenører i eget selskab og i AI-afdelingen, "
          "med månedlig opfølgning og forklaring på afvigelser."),
         ("Kundeservice i drift",
          "Direkte kundekontakt i mere end femten år: akutte udkald, serviceaftaler med responstid, "
@@ -337,8 +315,7 @@ def build(path):
          "5S, Standard Work og PDCA, så butikkens eller værkstedets stand ikke afhænger af, hvem "
          "der er på vagt; nul kritiske afvigelser ved aflevering."),
         ("Ledelse i pres",
-         "Lukkede eget selskab og tog samtalerne med dem, det gik ud over; har ledet gennem "
-         "nedlukning uden at miste folk undervejs."),
+         "Lukkede eget selskab og tog samtalerne med dem, det gik ud over. Fik folkene med over i Data Power, så teamet fortsatte."),
     ]
     for label, body in priorities:
         m.bullet(label, body, after=5, line=186)
@@ -361,7 +338,7 @@ def build(path):
                "ledelse af 25 specialister.")]),
         ("Projekt- og værkstedsleder",
          "Ventek-Air · København · januar 2022 til november 2022",
-         [("", "Daglig ledelse af et 14-mands team, daglige tavlemøder og kapacitetsstyring.")]),
+         [("", "Daglig ledelse af et 14-mands team, tavlemøder hver morgen og kapacitetsstyring.")]),
         ("Vedligeholdelses- og driftsleder",
          "Biofos (Lynetten) · København · august 2017 til januar 2022",
          [("", "Kritisk drift i skift hele døgnet, 5S og Standard Work, LOTO og arbejdsmiljø.")]),
@@ -390,9 +367,9 @@ def build(path):
                         "SAP og Excel"),
         ("Kultur", "Sammenhold, anerkendelse, ansvarlighed, fælles succes, tavlemøder og 5S; "
                     "Netto er en del af Salling Group"),
-        ("Sprog og praktisk", "Dansk, engelsk og persisk; kørekort B med bil, Måløv til Allerød"),
+        ("Sprog og kørekort", "Dansk, engelsk og persisk; kørekort B med bil, Måløv til Allerød"),
     ], widths=(2000, 8546), compact=True)
-    m.para("Kontakt: +45 93 99 95 14 · ajlooshahram@gmail.com · Måløv. Allerød nås dagligt i bil, "
+    m.para("Kontakt: +45 93 99 95 14 · ajlooshahram@gmail.com · Måløv. Allerød nås hver dag i bil, "
            "og jeg kan starte efter aftale.", after=12)
 
     # --------------------------------------------------------------- kravmatrix
@@ -404,14 +381,13 @@ def build(path):
     m.para("Dag 30: gået på vagt i alle dele af åbningstiden, lært kasse, vareopfyldning og butikkens "
            "rutiner, og mødt hver kollega i en samtale om, hvad der driller. Dag 60: vagtplanen "
            "gennemgået mod spidsbelastning og lønbudget, og en fast rytme for opfølgning med "
-           "butikschef og driftsleder. Dag 90: to forbedringer gennemført og dokumenteret, og en "
-           "oplæringsplan for nye kolleger, som alle tre ledere i huset kan bruge.", after=12)
+           "butikschef og driftsleder. Dag 90: to forbedringer gennemført og dokumenteret, og en oplæringsplan for nye kolleger, som butikschef, driftsleder og serviceleder kan bruge.", after=12)
 
     m.para("Det vil jeg gerne vide: hvordan ser spidsbelastningen ud i Allerød i løbet af ugen, og "
            "hvor stramt er lønbudgettet sat i forhold til den? Hvordan arbejder I med oplæring af "
            "nye kolleger i dag, og hvem tager den første uge? Og hvad skal der ske i butikken de "
            "næste seks måneder, som en serviceleder kan gøre en forskel for? Jeg bor i Måløv, kører "
-           "gerne til Allerød dagligt og kan starte efter aftale.", after=10)
+           "gerne til Allerød hver dag og kan starte efter aftale. Jeg glæder mig til samtalen.", after=10)
 
     m.save(path, title="Serviceleder - Netto Allerød",
            subject="Ansøgning Serviceleder, Netto Allerød")

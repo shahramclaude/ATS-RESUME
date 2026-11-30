@@ -56,7 +56,8 @@ alt om Netto nedenfor stammer fra opslaget selv.
 - ats_check: 57 nøgleord, 0 mangler.
 - language_check --lang da: bestået.
 - humaniser_check: ingen blokeringer, ingen advarsler.
-- page_audit: 4 sider, fyldning 0,56 / 0,86 / 0,86 / 0,19.
+- page_audit: 4 sider, fyldning 0,56 / 0,86 / 0,88 / 0,19.
+- style_guard: 3/3 skift mod #468 (kørt korrekt mod registeret uden #469's egen række).
 
 ## 6. Rettelser undervejs
 
@@ -66,6 +67,18 @@ alt om Netto nedenfor stammer fra opslaget selv.
 - **Kultur 1/10 → 10/10:** Netto-ånden skal stå ordret, så den fik sin egen paragraf i brevet frem for
   at være spredt som løse ord.
 - **"arbjede" → "arbejde"** i åbningen (slåfejl, fanget ved læsning).
+- **Sproglig gennemlæsning 29.11.2026 (efter brugerens spørgsmål) fandt og rettede 24 fejl.** De vigtigste:
+  en matrixsætning var brudt i stykker ("Møder skaber ikke forskellen; det forskellen, men at…"), "korte
+  formænd" stod i stedet for "korte, klare beskeder", "har bemanderet" for "har lagt bemandingen", "lede
+  med mennesker og en butik", "et spørgsmål om, om der er tid", dobbelt "med" i profilafsnittet, komma-
+  splice i profilen ("…af baggrund, søger stillingen") og en gentaget pendlingssætning i spørgsmålene.
+  Desuden "dagligt" → "hver dag" tre steder, "Fast 1:1" → "Faste 1:1-samtaler", "arbejdet med
+  kundeservice som en del af den daglige drift" → "som en del af driften", "et slide" → "en præsentation",
+  og "alle tre ledere i huset" → "butikschef, driftsleder og serviceleder".
+- **To rettelser blev rullet tilbage**, fordi de brød gates: kommaer inde i kulturudtrykket "smilet der
+  stadig sidder fast efter en lang dag" (KULTUR faldt til 9/10), og fjernelse af "Sammenhold, engagement
+  og fællesskab" (ATS manglede "engagement" og "fællesskab"). Kulturudtryk skal stå helt ordret, og
+  nøgleord skal stå som løse ord et sted i teksten.
 - **Fire sider, ikke tre.** Sidste side er 19 % fyldt. Det blev forsøgt med smallere tabeller,
   sammenslåede sektioner og kortere matrixrækker, men "DE FØRSTE 90 DAGE"-tabellen kan ikke splittes,
   så den flytter sig samlet. Fire sider er accepteret som formatet for denne ansøgning.
