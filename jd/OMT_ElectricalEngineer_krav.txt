@@ -1,0 +1,18 @@
+# Krav fra opslaget: OMT, Electrical Engineer, Odense/København
+Udvikling af koncept-, basis- og detaljeret design af el-systemer
+Integration af nye teknologier som batterisystemer og brændselsceller
+Udarbejdelse af elbalance og elanalyse
+Spændingsfaldsberegninger
+Fejl- og risikoanalyser (FMEA)
+Elinstallation i eksplosionsfarlige områder (Ex, ATEX)
+Specifikation, beregning og et-stregsdiagrammer til energiforsyning og distribution
+El- og interfacedesign til skibssystemer, automatik, navigation og kommunikation
+Sikkerhed fysisk, IT og OT-cybersikkerhed
+Netværksteknologi: standarder, design og topologi
+Tekniske kontrakt-, design- og byggespecifikationer
+Baggrund som ingeniør eller maskinmester
+Erfaring med udvikling og specifikation af komplekse elsystemer, netværk eller cybersikkerhed
+Erfaring fra maritim industri, systemleverandør eller rådgiverbranche
+Kendskab til myndighedskrav og industristandarder
+Engelsk som forretningssprog
+Begrænset rejseaktivitet

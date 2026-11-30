@@ -547,6 +547,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #468 | Milestone Systems — Manager, EMEA Order Management, Copenhagen/Sofia | The order is a promise | DO (an order in a queue is a promise already late) | The queue, the team, the cadence | Operations, people, English |
 | #469 | Netto (Salling Group) — Serviceleder, Allerød | Skiftet før dørene åbner | DP (klokken otte står butikken klar, og det er ikke tilfældigt) | Gulvet, vagten og menneskene | Butik, bemanding |
 | #470 | Energinet — OT-ingeniør til kritisk infrastruktur, Gastransmission, Ballerup | Fejlen der ikke når ud til anlægget | DQ (en CVE lander som en meddelelse på en liste; den ændrer sig ikke, fordi nogen læser den) | Fra liste til beslutning | OT, sårbarhed, dokumentation |
+| #471 | Odense Maritime Technology (OMT) — Electrical Engineer, Odense/København | Det, der ikke kan repareres fra land | DR (en tegning er færdig, længe før noget bliver bygget; den skal holde, når der ikke er nogen til at rette den) | Tegningen, tavlen og netværket | El-design, installation, netværk |
+
 
 
 
@@ -1296,3 +1298,28 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   tiltaleform ("fører dine opgaver til dørs") eller fik et ord indskudt. Kulturfraser er ordrette
   strenge. Dobbelt "om" i åbningen blev fanget ved gennemlæsning. `m.save()` manglede i første
   version, så scriptet rapporterede succes uden at skrive filen.
+
+### #471 — OMT · Electrical Engineer, Odense/København (29.11.2026)
+
+- **Register:** "Det, der ikke kan repareres fra land". En fejl på et skib kan ikke køres hjem i en
+  varevogn: den nærmeste reservedel er en uge væk, og hjælpen er den, man selv har om bord.
+- **Åbning:** DR. En tegning er færdig, længe før noget bliver bygget, og den skal holde, når der
+  ikke er nogen til at rette den.
+- **Struktur:** "Tegningen, tavlen og netværket" — design og dokumentation, installationen, og
+  netværk/OT-sikkerhed.
+- **Sprog:** dansk, fordi opslaget er dansk, selv om engelsk er forretningssprog i branchen.
+- **Format:** masterdesign med profil, 7 rækker i "hvad jeg har løst", 6 stillinger, uddannelse
+  (inkl. STCW), kompetencetabel og kravmatrix på 17 krav. Fire sider.
+- **Fire nye brugerbekræftelser 29.11.2026:** København er det realistiske arbejdssted (Odense er
+  ikke daglig pendling); Ex/ATEX arbejdet i praksis; både batterisystemer og brændselsceller;
+  netværk er designet, ikke kun brugt. **Autonomi er ikke bekræftet** og står som åbent hul.
+- **Grænser holdt:** skibsdesign er ny disciplin, ingen maritim industri-erfaring, autonomi ikke
+  dokumenteret, FMEA arbejdet med men ikke certificeret, og Odense er ikke en mulig pendling.
+- **Match:** ca. 65 %. El-design, beregninger, Ex/ATEX, netværk og OT-sikkerhed er dokumenteret;
+  skibsdesign og maritim industri er det ikke.
+- **QA:** DYBDE 17/17, kultur 14/14 (100 %), humanisering 100/100, ATS 49 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,74/0,90/0,94/0,13), style_guard 3/3 mod #470.
+- **Noter:** kulturlisten gik fra 15 til 14 fraser, fordi "en bred vifte af opgaver inden for
+  eldisciplinen" samtidig er en H1-kliché. Det er første gang en JD-frase er droppet for at bestå en
+  anden gate — de to krav kan kollidere. H6-tærsklen er 3, ikke 4. Matrixen kunne ikke klemmes ind på
+  side 3 trods smallere kolonner og kortere svar.
