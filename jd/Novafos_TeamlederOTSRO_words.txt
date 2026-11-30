@@ -1,0 +1,57 @@
+teamleder
+ledelse
+personaleledelse
+medarbejderudvikling
+trivsel
+MUS
+feedback
+anerkendelse
+delegering
+OT/SRO
+SRO
+SCADA
+PLC
+automation
+IT/OT
+eltavler
+styring
+instrumentering
+procesanlæg
+vandværk
+vandværker
+renseanlæg
+pumpestationer
+pumper
+forsyning
+drikkevand
+spildevand
+kritisk infrastruktur
+leverandørstyring
+underleverandører
+kontraktstyring
+kvalitetssikring
+projektledelse
+portefølje
+fremdrift
+dokumentation
+processer
+instrukser
+drift og vedligehold
+fejlfinding
+idriftsættelse
+KPI
+SAP
+PRINCE2
+LOTO
+APV
+risikovurdering
+forbedring
+kørekort B
+dansk
+Birkerød
+Novafos
+IT & Automation
+hverdagsmestre
+frihed under ansvar
+samarbejde
+eksisterende anlæg
