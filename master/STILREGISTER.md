@@ -545,6 +545,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #466 | Frederiksberg Kommune — Teknisk projektleder, belysning, trafiksignaler og ITS (Trafik & Byrum) | Anlægget, leverandøren, borgeren | DL (borgeren lægger først mærke til anlægget, når det ikke virker) | Drift, udvikling, data | Drift, kontrakt |
 | #467 | Novafos — Teamleder til OT/SRO, IT & Automation, Birkerød | Ledelseshåndværket i en forsyning | DN (PLC og eltavler skal skiftes, mens driften kører; menneskene kommer før teknikken) | Den faste samtale, selv eller ude, retningen | Ledelse, OT/SRO |
 | #468 | Milestone Systems — Manager, EMEA Order Management, Copenhagen/Sofia | The order is a promise | DO (an order in a queue is a promise already late) | The queue, the team, the cadence | Operations, people, English |
+| #469 | Netto (Salling Group) — Serviceleder, Allerød | Skiftet før dørene åbner | DP (klokken otte står butikken klar, og det er ikke tilfældigt) | Gulvet, vagten og menneskene | Butik, bemanding |
+
 
 
 
@@ -1240,3 +1242,29 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **Gate-erfaring:** H5 kan blokere på en tabelheader der gentager banneret; H11 tæller alle
   forekomster af ordet, ikke kun sætningsåbnere; policy kræver én matrixrække pr. krav, så rækker
   må ikke slettes for at spare plads.
+
+### #469 — Netto · Serviceleder, Allerød (29.11.2026)
+
+- **Register:** "Skiftet før dørene åbner". Det konkrete arbejde der ligger før kunden kommer ind:
+  vagtplanen, oprydningen, kollegaen der har kørt hele ugen. Konkret og hverdagsnært, ikke
+  ledelsesfilosofisk.
+- **Åbning:** DP. Klokken otte står butikken klar, og det er ikke tilfældigt.
+- **Struktur:** "Gulvet, vagten og menneskene" — butikken og kunden, bemanding og lønbudget, ledelse
+  og trivsel.
+- **Sprog:** dansk, fordi opslaget er dansk og Netto er en dansk kæde.
+- **Format:** masterdesign med profil, 7 rækker i "hvad jeg har løst", 6 stillinger, uddannelse,
+  kompetencetabel, kravmatrix på 19 krav, og de første 90 dage sammenlagt med spørgsmålene.
+- **Fire nye brugerbekræftelser 29.11.2026:** kort butikserfaring fra tidligere (uden arbejdsgiver og
+  periode); vagtplaner og lønbudget er fast arbejde; kundeservice er direkte kundekontakt i drift;
+  stillingen søges bevidst, selv om den ligger et skridt tilbage fra direktørniveau.
+- **Grænser holdt:** butikserfaringen er kort og står som kort; kasse, vareopfyldning og
+  butiksøkonomi i Netto-skala er ikke dokumenteret; lønbudget er fulgt op i eget selskab, ikke i en
+  butik; niveauet er nævnt som et valg, ikke som en hemmelighed.
+- **Match:** ca. 40 % før bekræftelserne, ca. 65 % efter. Ledelse, bemanding, kundeservice og budget
+  er dokumenteret; detailhandel og butiksdrift er det ikke.
+- **QA:** DYBDE 19/19, kultur 10/10 (100 %), humanisering 100/100, ATS 57 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,56/0,86/0,86/0,19).
+- **Mod #468:** register, åbning (DP mod DO) og struktur er alle tre nye. style_guard 3/3.
+- **Noter:** fire em dashes blokerede i første build (H2) og blev erstattet af komma; "Det er ikke" x3
+  og "Daglig" x4 blev omskrevet (H6/H11). Sidste side er tynd (19 %), fordi 90-dage-tabellen ikke kan
+  splittes — accepteret frem for at fjerne indhold.
