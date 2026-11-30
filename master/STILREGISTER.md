@@ -550,6 +550,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #471 | Odense Maritime Technology (OMT) — Electrical Engineer, Odense/København | Det, der ikke kan repareres fra land | DR (en tegning er færdig, længe før noget bliver bygget; den skal holde, når der ikke er nogen til at rette den) | Tegningen, tavlen og netværket | El-design, installation, netværk |
 | #472 | McBride — Teamleder for Vedligehold, Hammel | Der skal være plads til at komme til | DS (plads til hånden og værktøjet, ellers bliver vedligeholdelse til brandslukning) | Pladsen, adgangen og udstyret | Vedligehold, skiftehold, personaleledelse |
 | #473 | ISS Facility Services — Datacenter Critical Environment Technician, København | Det, der ikke kan vente til i morgen | ST (klokken er tre om natten, alarmen går, og der er ingen at spørge) | Vagten, anlægget og det, der ikke må falde | Kritisk drift, datacenter, skiftehold |
+| #474 | MES a.m.b.a. — Afdelingsleder, anlægs- og driftsafdeling, Brande | Forsyningen stopper ikke, fordi det er weekend | DR (forsyningen har ikke åbningstider; ansvaret kan ikke skubbes til mandag) | Nettet, opgaverne og de 15 | 0,4/10 kV net, anlægsdrift, personaleledelse |
+
 
 
 
@@ -1382,3 +1384,30 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   — seks job-meta-linjer med "2024 – nu" udløste "en dash brugt som tankestreg". Manuel korrektur
   fangede tre ting, ingen gate ser: dobbelt "har har", en trunceret åbningssætning, og et "der" der
   pegede på intet.
+
+### #474 — MES · Afdelingsleder, anlægs- og driftsafdeling, Brande (29.11.2026)
+
+- **Register:** "Forsyningen stopper ikke, fordi det er weekend". Nettet har ikke åbningstider, og en
+  afdelingsleder i netområdet skal kunne holde hovedet koldt, når opgaven ikke kan vente til mandag.
+- **Åbning:** DR. Forsyningen har ikke åbningstider; det er den slags ansvar, der ikke skubbes.
+- **Struktur:** "Nettet, opgaverne og de 15" — nettet og sikkerheden, opgaverne og leverandørerne,
+  de 15 mennesker.
+- **Sprog:** dansk.
+- **Format:** masterdesign med profil, 7 rækker i "hvad jeg har løst", 6 stillinger, uddannelse,
+  kompetencetabel og kravmatrix på 17 krav. **Tre sider**, 99 % fyldning på den sidste.
+- **UFRAVIGELIGT:** opslaget nævner "el-installatør" som én af flere baggrunde. Den form **må ikke
+  skrives** om kandidaten, og dokumentet nævner den derfor slet ikke — heller ikke som citat.
+  Løsningen er maskinmestervejen, som opslaget selv nævner. Verificeret med tekst-scanning: `False`.
+- **Tre nye brugerbekræftelser 29.11.2026:** kan flytte til Brande (skrives som plan, i modsætning
+  til McBride/Hammel); koblings**anlæg** men IKKE kobling i nettet eller kontrolrum (ægte hul, står
+  ligeud); reel erfaring fra 0,4/10 kV forsyningsnet (dokumentets stærkeste kort).
+- **Grænser holdt:** koblinger i nettet ikke udført; 15 medarbejdere er flere end de 10 og 12, han
+  har haft; myndighedskoordinering bekræftet kun som generel erfaring.
+- **QA:** MATRIX 18 rækker (17 krav), DYBDE 17/17, kultur 15/15 (100 %), humanisering 100/100
+  uden advarsler, ATS 71 nøgleord og 0 mangler, sprogtjek DA, **3 sider** (fyldning 0,99),
+  style_guard 3/3 mod #473.
+- **Noter:** Korte matrix-labels kollapser matchningen — forkortede labels gav "krav uden tilsvarende
+  række i matricen" (0,4-lighed), og tre måtte gøres længere igen. **Kort er ikke gratis.**
+  Kulturfraser blev brudt tre gange af mine egne grammatik-rettelser ("Opslaget kalder jobbet at
+  skabe struktur" → "handler om at skabe struktur"). "perfekt" blev flagget som selvros af
+  policyens personbeskrivelses-filter.
