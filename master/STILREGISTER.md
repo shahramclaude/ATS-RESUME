@@ -546,6 +546,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #467 | Novafos — Teamleder til OT/SRO, IT & Automation, Birkerød | Ledelseshåndværket i en forsyning | DN (PLC og eltavler skal skiftes, mens driften kører; menneskene kommer før teknikken) | Den faste samtale, selv eller ude, retningen | Ledelse, OT/SRO |
 | #468 | Milestone Systems — Manager, EMEA Order Management, Copenhagen/Sofia | The order is a promise | DO (an order in a queue is a promise already late) | The queue, the team, the cadence | Operations, people, English |
 | #469 | Netto (Salling Group) — Serviceleder, Allerød | Skiftet før dørene åbner | DP (klokken otte står butikken klar, og det er ikke tilfældigt) | Gulvet, vagten og menneskene | Butik, bemanding |
+| #470 | Energinet — OT-ingeniør til kritisk infrastruktur, Gastransmission, Ballerup | Fejlen der ikke når ud til anlægget | DQ (en CVE lander som en meddelelse på en liste; den ændrer sig ikke, fordi nogen læser den) | Fra liste til beslutning | OT, sårbarhed, dokumentation |
+
 
 
 
@@ -1268,3 +1270,29 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **Noter:** fire em dashes blokerede i første build (H2) og blev erstattet af komma; "Det er ikke" x3
   og "Daglig" x4 blev omskrevet (H6/H11). Sidste side er tynd (19 %), fordi 90-dage-tabellen ikke kan
   splittes — accepteret frem for at fjerne indhold.
+
+### #470 — Energinet · OT-ingeniør, Gastransmission, Ballerup (29.11.2026)
+
+- **Register:** "Fejlen der ikke når ud til anlægget". Den tavse fejl i et kontrolsystem: det, der
+  ikke bliver opdaget, fordi ingen kigger på listen, meddelelsen eller komponenten. Teknisk og
+  præcist, ikke ledelsesfilosofisk.
+- **Åbning:** DQ. En CVE lander som en meddelelse på en liste. Den ændrer sig ikke, fordi nogen
+  læser den, og den forsvinder ikke, fordi nogen udsætter svaret.
+- **Struktur:** "Fra liste til beslutning" — assetlisten, sårbarheden, beslutningen, og projektvejen
+  fra krav til drift.
+- **Sprog:** dansk, fordi opslaget er dansk og Energinet er en dansk, myndighedsnær virksomhed.
+- **Format:** masterdesign med profil, 7 rækker i "hvad jeg har løst", 6 stillinger, uddannelse,
+  kompetencetabel og kravmatrix på 18 krav. Fire sider.
+- **Fire nye brugerbekræftelser 29.11.2026:** CVE/patch/asset-arbejde gjort i praksis; IEC 62443,
+  NIS2 og CER arbejdet med (ikke kun læst); sikkerhedsgodkendelse og baggrundstjek intet problem;
+  specialistrollen søges som bevidst fagligt valg under direktørniveau.
+- **Grænser holdt:** ingen formel OT-sikkerhedscertificering, gastransmission er nyt, patch management
+  i mindre skala end Energinets, og niveauet er nævnt som et valg.
+- **Match:** ca. 70 %. OT-drift, CVE-arbejde, FAT/SAT og dokumentation er dokumenteret; gasdomænet og
+  certifikatet er det ikke.
+- **QA:** DYBDE 18/18, kultur 15/15 (100 %), humanisering 100/100, ATS 48 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,76/0,89/0,37/0,73), style_guard 3/3 mod #469.
+- **Noter:** tre gange brød en sproglig rettelse kultur-gaten, fordi en frase blev bøjet, mistede sin
+  tiltaleform ("fører dine opgaver til dørs") eller fik et ord indskudt. Kulturfraser er ordrette
+  strenge. Dobbelt "om" i åbningen blev fanget ved gennemlæsning. `m.save()` manglede i første
+  version, så scriptet rapporterede succes uden at skrive filen.

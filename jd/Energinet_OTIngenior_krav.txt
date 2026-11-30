@@ -1,0 +1,19 @@
+# Krav fra opslaget: Energinet, OT-ingeniør, Gastransmission, Ballerup
+Vedligeholde asset- og komponentfortegnelser for OT-hardware og -software
+Identificere og følge CVE'er, leverandørmeddelelser og sårbarhedsoplysninger
+Vurdere sårbarheders tekniske og driftsmæssige betydning og udarbejde anbefalinger
+Dokumentere beslutninger og følge op på aftalte handlinger
+Bidrage til kravspecifikationer, design reviews og teknisk leverandørdialog
+Deltage i FAT, SAT, idriftsættelse og overdragelse til drift
+Understøtte ændringer og vedligehold i den efterfølgende driftsfase
+Forståelse for industrielt OT-udstyr, kontrolsystemer og netværkskomponenter
+Struktureret arbejde med assetdata, dokumentation og opfølgning
+Sætte sig ind i sårbarheds- og leverandørinformation og vurdere den teknisk
+Arbejde på tværs af projektforløb fra krav og design til FAT/SAT og drift
+Interesse for IEC 62443, NIS2/CER, CVE-håndtering og patch management
+Relevant teknisk uddannelse som el-ingeniør, maskinmester eller elinstallatør
+Erfaring fra energi og forsyning, procesindustri, automation eller SCADA/ICS
+Analytisk og systematisk arbejdsform, følger opgaver til dørs
+Kørekort B
+Kommunikere sikkert på dansk og anvende teknisk engelsk
+Sikkerhedsgodkendelse og årligt baggrundstjek
