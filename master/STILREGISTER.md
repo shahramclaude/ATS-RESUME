@@ -549,6 +549,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #470 | Energinet — OT-ingeniør til kritisk infrastruktur, Gastransmission, Ballerup | Fejlen der ikke når ud til anlægget | DQ (en CVE lander som en meddelelse på en liste; den ændrer sig ikke, fordi nogen læser den) | Fra liste til beslutning | OT, sårbarhed, dokumentation |
 | #471 | Odense Maritime Technology (OMT) — Electrical Engineer, Odense/København | Det, der ikke kan repareres fra land | DR (en tegning er færdig, længe før noget bliver bygget; den skal holde, når der ikke er nogen til at rette den) | Tegningen, tavlen og netværket | El-design, installation, netværk |
 | #472 | McBride — Teamleder for Vedligehold, Hammel | Der skal være plads til at komme til | DS (plads til hånden og værktøjet, ellers bliver vedligeholdelse til brandslukning) | Pladsen, adgangen og udstyret | Vedligehold, skiftehold, personaleledelse |
+| #473 | ISS Facility Services — Datacenter Critical Environment Technician, København | Det, der ikke kan vente til i morgen | ST (klokken er tre om natten, alarmen går, og der er ingen at spørge) | Vagten, anlægget og det, der ikke må falde | Kritisk drift, datacenter, skiftehold |
+
 
 
 
@@ -1352,3 +1354,31 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   — regex-scanning af undertekst fanger ikke det. Fire sider blev klemt til tre ved at fjerne
   `page_break()` før UDDANNELSE og forkorte matrixlabels; for korte labels kan dog udløse "tynd
   dokumentation", så to måtte gøres længere igen.
+
+### #473 — ISS · Datacenter Critical Environment Technician, København (29.11.2026)
+
+- **Register:** "Det, der ikke kan vente til i morgen". Arbejdet er at sørge for, at det aldrig
+  bliver akut, og at kunne svare, når det bliver det.
+- **Åbning:** ST (situation) — klokken er tre om natten, alarmen går, og der er ingen at spørge.
+  **DS var opbrugt** (#472 brugte det), så grebet måtte skiftes.
+- **Struktur:** "Vagten, anlægget og det, der ikke må falde" — vagten og overleveringen, anlæggene
+  og overvågningen, kunden og dokumentationen.
+- **Sprog:** dansk.
+- **Format:** masterdesign med profil, 7 rækker i "hvad jeg har løst", 6 stillinger, uddannelse,
+  kompetencetabel og kravmatrix på 17 krav. **Tre sider**, 98 % fyldning på den sidste.
+- **Tre nye brugerbekræftelser 29.11.2026:** ABA/ABV er reel erfaring (rettelsen 26.11 afkraftet
+  for dette område), periodiske eftersyn på UPS/no-break er udført, og turnussen én uge på/to uger
+  fri passer.
+- **Grænser holdt:** datacenter-erfaringen er bekræftet men uden navngiven arbejdsgiver;
+  videoovervågning/CCTV er ikke bekræftet og nævnes ikke; antallet af kvartalseftersyn er ukendt og
+  opfindes ikke.
+- **QA:** MATRIX 18 rækker (17 krav), DYBDE 17/17, kultur 15/15 (100 %), humanisering 100/100
+  uden advarsler, ATS 67 nøgleord og 0 mangler, sprogtjek DA, **3 sider** (fyldning 0,98),
+  style_guard 3/3 mod #472.
+- **Noter:** Kulturfilen havde selv en slåfejl ("lever" for "levere") — retter man i dokumentet i
+  stedet, fejler gate'en uden at sige hvorfor. Fraser blev ødelagt af små indskud ("man skal
+  **søge**" hvor der kræves "søger"; "man skal **tør du** gå forrest"); løsningen er at indsætte
+  frasen som en citat-agtig sætning frem for at bøje den. **En-dash i datoperioder tælles som H2**
+  — seks job-meta-linjer med "2024 – nu" udløste "en dash brugt som tankestreg". Manuel korrektur
+  fangede tre ting, ingen gate ser: dobbelt "har har", en trunceret åbningssætning, og et "der" der
+  pegede på intet.
