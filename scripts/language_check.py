@@ -52,7 +52,9 @@ NEUTRAL = {"at", "de", "en", "et", "i", "a", "an", "to", "in", "is", "of",
 # EN_WORDS som almindelige engelske ord. "its" (engelsk pronomen) er den danske
 # forkortelse ITS (intelligente transportsystemer) i store bogstaver; tjekket
 # kigger på lowercase-tokens og kan ikke skelne dem.
-ACRONYMS = {"its"}
+# "it" er det engelske pronomen, men også den danske forkortelse IT (informationsteknologi),
+# som bl.a. står i afdelingsnavnet "IT & Automation". Også her kan lowercase-token ikke skelne.
+ACRONYMS = {"its", "it"}
 
 
 def document_text(path):

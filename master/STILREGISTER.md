@@ -543,6 +543,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #464 | ELCON — Serviceleder, E-mobility, Fredericia eller Odense (rekv. 684) | Teknisk-driftsnær: klokken 07.15, udkaldet og ugen | DJ (den første time: kunden ringer og laderen har ikke ladet) | Dagsforløb/ugen (07.15 telefonen · ugen · teamet · de første uger) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: flytning, private kunder, akutte udkald, ladebokse. QA: DYBDE 27/27, 9/9, 100/100, ATS 64/64, sider 4 (0,70/0,86/0,90/0,93). |
 | #465 | DI-Teknik — Account Manager, Køge (Azisto Solutions) | Kontinuitet: kunden skal ikke lære en ny sælger at kende | DK (kontinuiteten i kundeforholdet, ikke KPI'en) | Kontoen, behovet, udbuddet (overtag → afdæk → luk → bliv) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: pendling til Køge, Pipedrive ikke prøvet, udbud/rammeaftaler, salg siden 2017. QA: DYBDE 25/25, 9/9, 100/100, ATS 61/61, sider 4 (0,65/0,91/0,93/0,71). |
 | #466 | Frederiksberg Kommune — Teknisk projektleder, belysning, trafiksignaler og ITS (Trafik & Byrum) | Anlægget, leverandøren, borgeren | DL (borgeren lægger først mærke til anlægget, når det ikke virker) | Drift, udvikling, data | Drift, kontrakt |
+| #467 | Novafos — Teamleder til OT/SRO, IT & Automation, Birkerød | Ledelseshåndværket i en forsyning | DN (PLC og eltavler skal skiftes, mens driften kører; menneskene kommer før teknikken) | Den faste samtale, selv eller ude, retningen | Ledelse, OT/SRO |
+
 
 
 ## #419 — Forsyning Helsingør · Driftsmester til Helsingør Kraftvarmeværk (25.11.2026)
@@ -1177,3 +1179,33 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 - **QA:** DYBDE 28/28, kultur 7/7 (100 %), humanisering 100/100, ATS 64 nøgleord og 0 mangler,
   sprogtjek DA, 4 sider (0,72/0,89/0,91/0,85).
 - **Mod #465:** register, åbning (DL mod DK) og struktur er alle tre nye. style_guard 3/3.
+
+### #467 — Novafos · Teamleder til OT/SRO, Birkerød (29.11.2026)
+
+- **Register:** "Ledelseshåndværket i en forsyning". Ledelse som noget, der gøres hver uge: den
+  faste samtale, beslutningen om selv eller ude, og måden at holde retning på. Det er et andet
+  register end #466, som talte om anlægget, leverandøren og borgeren.
+- **Åbning:** DN. PLC'erne og eltavlerne skal skiftes, mens 16 vandværker, 18 renseanlæg og over
+  1300 pumpestationer fortsætter med at levere vand. Det er ikke perspektivet, der fik ansøgeren til
+  at læse opslaget, men de otte medarbejdere i teamet.
+- **Struktur:** "Den faste samtale, selv eller ude, retningen". Tre ledelseshandlinger i rækkefølge:
+  den ugentlige samtale om trivsel og faglighed, beslutningen om at løse selv eller købe ude, og
+  måden retningen bliver holdt fast på. Anlæggene er med som stof, ikke som struktur.
+- **Sprog:** dansk, fordi opslaget og virksomheden er danske.
+- **Format:** masterdesign med navy banner, profil, 8 rækker i opgaver og løsninger, 6 stillinger,
+  uddannelse, kompetencetabel, kravmatrix på 26 krav, de første 90 dage og spørgsmål til samtalen.
+- **Fire nye brugerbekræftelser 29.11.2026:** PLC er alt undtagen kodeskrivning (valg, projektering,
+  drift, fejlfinding, ledelse); SRO/SCADA er drift, fejlfinding, opbygning og idriftsættelse; der er
+  ledet håndværkere, lærlinge, specialister, ingeniører og en teamleder; Måløv til Birkerød i bil
+  fungerer dagligt. Sidstnævnte er også sagen: Måløv ligger i Ballerup Kommune, en af Novafos' ni
+  forsyningskommuner.
+- **Grænser holdt:** PLC-programmering er ikke udført og står som den ene del, der ikke er; de 25
+  specialister på Novo var faglig ledelse, ikke personaleansvar; skalaen med 16 vandværker og 1300+
+  pumpestationer er større end Biofos og skal læres gennem teamet; ikke elektriker og ikke
+  elinstallatør.
+- **Match:** ca. 60 % før bekræftelserne, ca. 85 % efter. Hullet er den formelle personaleledelse af
+  netop et specialistteam og skalaen i forsyningen; ledelseserfaring, OT/SRO og PLC er dokumenteret.
+- **QA:** DYBDE 26/26, kultur 12/12 (100 %), humanisering 100/100, ATS 57 nøgleord og 0 mangler,
+  sprogtjek DA, 4 sider (0,66/0,90/0,91/0,94).
+- **Mod #466:** register, åbning (DN mod DL) og struktur er alle tre nye. style_guard 3/3.
+- **Gate-rettelse:** language_check fik `it` ind i ACRONYMS, fordi "IT & Automation" er dansk.
