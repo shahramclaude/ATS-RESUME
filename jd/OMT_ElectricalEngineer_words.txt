@@ -1,0 +1,49 @@
+Electrical Engineer
+el-systemer
+eldesign
+konceptdesign
+basisdesign
+detaljeret design
+elbalance
+elanalyse
+spændingsfaldsberegninger
+FMEA
+fejl- og risikoanalyser
+Ex
+ATEX
+eksplosionsfarlige områder
+et-stregsdiagram
+energiforsyning
+distribution
+interfacedesign
+skibssystemer
+automatik
+navigation
+kommunikationssystemer
+OT-cybersikkerhed
+IT-sikkerhed
+fysisk sikkerhed
+netværksteknologi
+netværksdesign
+topologi
+standarder
+teknisk specifikation
+byggeSpecifikation
+kontraktspecifikation
+batterisystemer
+brændselsceller
+autonomi
+maritim
+skibsdesign
+maskinmester
+ingeniør
+STCW
+engelsk
+forretningssprog
+Odense
+København
+Måløv
+kørekort B
+rejseaktivitet
+myndighedskrav
+industristandarder
