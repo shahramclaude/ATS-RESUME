@@ -544,6 +544,8 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #465 | DI-Teknik — Account Manager, Køge (Azisto Solutions) | Kontinuitet: kunden skal ikke lære en ny sælger at kende | DK (kontinuiteten i kundeforholdet, ikke KPI'en) | Kontoen, behovet, udbuddet (overtag → afdæk → luk → bliv) | Dansk, fordi opslaget er dansk. Kultur 9/9. Fire nye brugerbekræftelser: pendling til Køge, Pipedrive ikke prøvet, udbud/rammeaftaler, salg siden 2017. QA: DYBDE 25/25, 9/9, 100/100, ATS 61/61, sider 4 (0,65/0,91/0,93/0,71). |
 | #466 | Frederiksberg Kommune — Teknisk projektleder, belysning, trafiksignaler og ITS (Trafik & Byrum) | Anlægget, leverandøren, borgeren | DL (borgeren lægger først mærke til anlægget, når det ikke virker) | Drift, udvikling, data | Drift, kontrakt |
 | #467 | Novafos — Teamleder til OT/SRO, IT & Automation, Birkerød | Ledelseshåndværket i en forsyning | DN (PLC og eltavler skal skiftes, mens driften kører; menneskene kommer før teknikken) | Den faste samtale, selv eller ude, retningen | Ledelse, OT/SRO |
+| #468 | Milestone Systems — Manager, EMEA Order Management, Copenhagen/Sofia | The order is a promise | DO (an order in a queue is a promise already late) | The queue, the team, the cadence | Operations, people, English |
+
 
 
 
@@ -1209,3 +1211,32 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   sprogtjek DA, 4 sider (0,66/0,90/0,91/0,94).
 - **Mod #466:** register, åbning (DN mod DL) og struktur er alle tre nye. style_guard 3/3.
 - **Gate-rettelse:** language_check fik `it` ind i ACRONYMS, fordi "IT & Automation" er dansk.
+
+### #468 — Milestone Systems · Manager, EMEA Order Management, Copenhagen/Sofia (29.11.2026)
+
+- **Register:** "The order is a promise". The document is about the promise, the queue and the
+  person who has to keep it. Service and commitment lead, not the candidate's profile.
+- **Åbning:** DO. An order sitting in a queue is a promise already late; whether the customer is a
+  partner in Italy or a sales manager in Copenhagen who needs a date does not change that.
+- **Struktur:** "The queue, the team, the cadence" — the three things an order operation is made
+  of, in the order they fail.
+- **Sprog:** engelsk hele vejen (brev, CV, matrix), fordi opslaget er engelsk, rollen er EMEA/global,
+  og opslaget udtrykkeligt beder om CV i engelsk. Brugerens valg 29.11.2026.
+- **Format:** masterdesign med navy banner, profil, 6 rækker i "what I have delivered",
+  6 stillinger, kompetencetabel, kravmatrix på 26 krav, og de første 90 dage sammenlagt med
+  spørgsmålene i én afsluttende sektion (pladshensyn).
+- **Fire nye brugerbekræftelser 29.11.2026:** ordre, fakturering, kreditnotaer og backlog er
+  arbejdet med "i alle de områder" (skrevet som proces, ikke som titel); ledelse er prøvet, men ikke
+  af et team der hedder salg eller ordre; engelsk hele vejen; Salesforce er ikke prøvet, men
+  kandidaten skriver selv kode og er AI-professionel bruger (Python, Claude API, SAP, Power BI).
+- **Grænser holdt:** Salesforce Revenue Cloud er ikke brugt og står direkte; ingen SaaS-vendor-
+  baggrund; to-lande-team (København/Sofia) er ikke prøvet; ingen tidligere titel som
+  ordrechef; channel-salg kun på det niveau kanon understøtter (forhandlere/anbefalere).
+- **Match:** ca. 45 % før bekræftelserne, ca. 70 % efter. Hullet er domænet (ordre/SaaS) og
+  Salesforce; ledelse, drift, backlog-disciplin, KPI'er og proces er dokumenteret.
+- **QA:** DYBDE 26/26, kultur 12/12 (100 %), humanisering 100/100, ATS 60 nøgleord og 0 mangler,
+  sprogtjek EN, 4 sider (0,81/0,94/0,94/0,88).
+- **Mod #467:** register, åbning (DO mod DN) og struktur er alle tre nye. style_guard 3/3.
+- **Gate-erfaring:** H5 kan blokere på en tabelheader der gentager banneret; H11 tæller alle
+  forekomster af ordet, ikke kun sætningsåbnere; policy kræver én matrixrække pr. krav, så rækker
+  må ikke slettes for at spare plads.
