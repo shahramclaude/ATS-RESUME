@@ -1,0 +1,48 @@
+OT-ingeniør
+kritisk infrastruktur
+gastransmission
+Energinet
+Asset Engineering
+OT-sikkerhed
+OT-udstyr
+kontrolsystemer
+SCADA
+PLC
+ICS
+CVE
+patch management
+sårbarheder
+leverandørmeddelelser
+asset
+komponentfortegnelser
+assetdata
+IEC 62443
+NIS2
+CER
+risikovurdering
+kompenserende kontroller
+kravspecifikation
+design review
+leverandørdialog
+FAT
+SAT
+idriftsættelse
+overdragelse til drift
+driftsfase
+dokumentation
+opfølgning
+netværkskomponenter
+energi og forsyning
+procesindustri
+automation
+døgndrift
+responstid
+maskinmester
+elautoriseret
+kørekort B
+dansk
+teknisk engelsk
+Ballerup
+Måløv
+sikkerhedsgodkendelse
+baggrundstjek
