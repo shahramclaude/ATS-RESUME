@@ -57,8 +57,8 @@ def build(path):
     lp('Et datacenter har ingen tilladelse til nedetid. Ikke mens anlægget bygges, ikke '
        'mens det idriftsættes, og aldrig når det først kører. At drive projekter inden '
        'for kritisk infrastruktur og fremtidens datacentre er derfor en opgave hvor '
-       'driftssikkerheden følger med hver beslutning. Ansvar for teknisk '
-       'komplekse og forretningskritiske projekter er det jeg søger, som el-faglig '
+       'driftssikkerheden følger med hver beslutning. Ansvar for teknisk komplekse og '
+       'forretningskritiske projekter er netop det, jeg søger, som el-faglig '
        'projektleder i Albertslund.')
 
     lp('Kemp & Lauritzen er Danmarks førende digitale og grønne teknikpartner med 3.000 '
@@ -68,21 +68,21 @@ def build(path):
        'el-, UPS-, generator- og fiber-installationer. I leverer totalentrepriser som '
        'design & build og arbejder på tværs af brand, sikring, HVAC og Engineering. At '
        'Kemp & Lauritzen Fonden ejer virksomheden og investerer i medarbejdere og '
-       'samfundet, passer til en arbejdsplads med samarbejde, høj faglighed og '
+       'samfundet, peger mod en arbejdsplads med samarbejde, høj faglighed og '
        'ordentlighed. Et stærkt fagligt miljø med erfarne specialister er præcis sådan '
        'jeg helst arbejder.')
 
-    lp('Rollens opgaver er præcis de faser jeg kender: komplekse projekter fra start til '
-       'slut, i kæden design, tilbud, planlægning og implementering, og moderne '
-       'datacenterløsninger hvor driftssikkerhed, kvalitet og tværfagligt samarbejde er '
-       'afgørende for succes. Jeg har gået den vej før: 37 CAPEX-projekter med '
+    lp('Arbejdet i stillingen er præcis de faser, jeg kender: komplekse projekter fra '
+       'start til slut, i kæden design, tilbud, planlægning og implementering, og '
+       'moderne datacenterløsninger hvor driftssikkerhed, kvalitet og tværfagligt '
+       'samarbejde er afgørende for succes. Jeg har gået den vej før: 37 CAPEX-projekter med '
        'commissioning, test og idriftsættelse hos Novo Nordisk, el-installationer og '
        'UPS-opgaver i el-faget, og kritiske anlæg i døgndrift hos Biofos. Samarbejdet '
        'mellem kunder, rådgivere, entreprenører og tekniske specialister er ikke nyt for '
        'mig; det er hverdagen i en totalentreprise.')
 
-    lp('Regnestykkerne hører med: effekt og belastningsberegninger har jeg lavet siden '
-       'el-teknik-uddannelsen og i ventilationens energiberegninger, og kortslutningsberegninger'
+    lp('Regnestykkerne hører med: effekt og belastningsberegninger har jeg arbejdet med siden '
+       'el-teknikuddannelsen og i energiberegningerne til ventilation, og kortslutningsberegninger '
        'og selektivitetsstudier ved jeg hvor jeg får hjælp, når Engineering '
        'er inde over. Installationsbekendtgørelsen og relevante standarder, DS/HD 60364 '
        'og SB-vejledningerne, er mit daglige sprog som elautoriseret maskinmester '
@@ -92,9 +92,9 @@ def build(path):
        'fra praksis; kalkulation og tilbudsberegning har jeg lavet siden 2017 i SAP og '
        'Excel.')
 
-    lp('Ledelsesansvar og planlægningsansvar for teknikere følger med opgaven, og den '
-       'del har jeg stået i siden 2003, fra 12 mekanikere til 25 specialister på tværs af '
-       'engineering, indkøb og drift. At skabe struktur, koordinere opgaver og få '
+    lp('Ledelsesansvar og planlægningsansvar for teknikere følger med opgaven, og jeg har '
+       'haft ansvar for teknikere siden 2003, fra 12 mekanikere til 25 specialister på '
+       'tværs af engineering, indkøb og drift. At skabe struktur, koordinere opgaver og få '
        'projekterne gennemført effektivt og med en høj kundetilfredshed er kernen i '
        'arbejdet, og stillingen giver stor indflydelse på både projekternes gennemførsel '
        'og udviklingen af langvarige kunderelationer. Løbende rapportering på '
@@ -104,8 +104,8 @@ def build(path):
     lp("Bliv en af 'Kemperne', skriver I, og det tiltaler mig: en hverdag fyldt "
        'med udfordringer, indflydelse og gode muligheder for at udvikle både faglige og '
        'personlige kompetencer, og en linje som tager ansvar i alt vi gør, og '
-       'plads til forskellighed. Bosat i Måløv, en kort køretur fra kontoret i '
-       'Albertslund, og vant til opgaver i bred geografisk placering med kørekort B '
+       'plads til forskellighed. Jeg bor i Måløv, cirka en halv times kørsel fra kontoret i '
+       'Albertslund, og er vant til opgaver i bred geografisk placering med kørekort B '
        '(manuelt gear). Jeg tager gerne den fortrolige samtale med dig, Martin, før '
        'ansøgningen sendes formelt, og ellers ser jeg frem til de løbende samtaler.',
        after=44)
@@ -128,10 +128,10 @@ def build(path):
          'Data Power Consultant ApS · København · 2024 – nu (fra nov. 2026 også ELOHVACs '
          'el-tekniske aktiviteter)',
          'AI-afdeling 4-10 personer · el-service og entreprise · 5 elektrikere + 3 lærlinge',
-         [('Datacenter og leverancer', 'Datacenter-infrastruktur en del af det daglige '
-           'arbejde, og leverancer styret fra tilbud og planlægning til idriftsættelse '
-           'med 4-10 specialister på opgaverne. Microsoft Project som planlægnings-'
-           'værktøj.')]),
+         [('Datacenter og leverancer', 'Datacenter-infrastruktur er en del af det '
+           'daglige arbejde, og leverancerne styres fra tilbud og planlægning til '
+           'idriftsættelse med 4-10 specialister på opgaverne. Microsoft Project som '
+           'planlægningsværktøj.')]),
         ('Ejer / teknisk direktør / elautoriseret maskinmester',
          'ELOHVAC ApS · København · maj 2023 – nov. 2026 (virksomheden lukket)',
          'Erhvervskunder · el, ventilation og klima · entreprise · fuldt P&L · serviceaftaler',
@@ -196,7 +196,7 @@ def build(path):
              'som en del af leverancen.', after=10)
     m.bullet('Kunder og relationer', 'Kundeansvar, tilbudsgivning og langsigtede '
              'relationer: serviceaftaler med KPI-mål, fornyelser på leveret kvalitet og '
-             'kunder der ringer direkte.', after=10)
+             'kunder, der ringer direkte.', after=10)
     m.bullet('Beregninger', 'Effekt og belastningsberegninger, energiberegninger og '
              'kalkulation. Kortslutningsberegninger og selektivitetsstudier i samspil med '
              'Engineering.', after=10)
