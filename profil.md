@@ -32,6 +32,24 @@ Kandidaten har to videregående uddannelser:
 - Øvrige: HF (matematik/fysik), VUC, 2012–2017; Køleteknik & klimaanlæg (AMU), Mercantec, 2021.
 - Ingen separat tredje master-eksamen (EQF7) registreret; begge uddannelser er EQF6.
 
+## Bekræftede kompetencer og afgrænsninger (tilføjet 01.12.2026)
+Alle punkter nedenfor er bekræftet uden tilknytning til en bestemt arbejdsgiver, periode eller opdigtede tal — de placeres i profil/kompetencer og må ikke tilskrives en navngiven arbejdsgiver uden yderligere afklaring:
+
+**Energianalyse, risiko og elmarkedet:**
+- Bekræftet praktisk erfaring med **Monte Carlo-simulering** samt **kvantitativ risikomodellering / sandsynlighedsbetragtninger**.
+- Bekræftet arbejdserfaring med **elmarkedet** (elpriser, elhandel eller systemydelser).
+- **Afgrænsning:** Ingen praktisk erfaring med **Balmorel** eller **GAMS** (oplyses ærligt som oplæringsområde).
+
+**Forsyning, regn-/spildevandsprojekter, governance og rådgivere:**
+- Bekræftet direkte erfaring med **regn-, spildevands- og klimatilpasnings-/skybrudsprojekter** (ud over 4,5 års 24/7 spildevandsdrift hos Biofos/Lynetten).
+- Bekræftet erfaring med **miljøvurderinger (VVM/miljøtilladelser)** og **politiske beslutningsprocesser**.
+- Bekræftet erfaring med **styring af eksterne rådgivere (fx ABR 18)**, **ledelse og udvikling af projektledere** samt selvstændigt **formandskab/ledelse af styregrupper**.
+- **Afgrænsninger:** Ikke selvstændig erfaring med **offentlige EU-udbud / forsyningsvirksomhedsdirektivet**, ikke direkte samarbejde med **ejendoms-/byudviklere**, og samlet forsyningstid fremstilles ærligt som 4,5 år i Biofos + 20+ års samlet anlægs-, teknik- og projektledelse (ikke 10+ år udelukkende i forsyningsprojekter).
+
+**Pumper, sprinkler, trykforøger og feltservice:**
+- Bekræftet praktisk service- og vedligeholdelseserfaring med **tøropstillede centrifugalpumper**, **tandhjulspumper**, **sprinkleranlæg** og **trykforøgeranlæg** (ud over dokumenterede dykpumper, industripumper, elmotorer, ventiler og trykbærende udstyr).
+- Bekræftet villighed til **fleksible arbejdstider** og **service/reparation på anlæg i drift** i kritisk infrastruktur (stillespecifikt ved DESMI Hvidovre, 01.12.2026).
+
 ## Afklares
 - Hvor og hvornår der er arbejdet med damp, og i hvilken rolle (hvis relevant for et konkret opslag).
 - Modstrid: Power BI (verificeret i praksis eller kun interesse?) og ABA/ABV (reel erfaring eller ej?).
