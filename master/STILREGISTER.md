@@ -552,6 +552,7 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
 | #473 | ISS Facility Services — Datacenter Critical Environment Technician, København | Det, der ikke kan vente til i morgen | ST (klokken er tre om natten, alarmen går, og der er ingen at spørge) | Vagten, anlægget og det, der ikke må falde | Kritisk drift, datacenter, skiftehold |
 | #474 | MES a.m.b.a. — Afdelingsleder, anlægs- og driftsafdeling, Brande | Forsyningen stopper ikke, fordi det er weekend | DR (forsyningen har ikke åbningstider; ansvaret kan ikke skubbes til mandag) | Nettet, opgaverne og de 15 | 0,4/10 kV net, anlægsdrift, personaleledelse |
 | #475 | COWI — High Voltage Specialist, req. 62070, Aalborg/Aarhus/Lyngby/Vejle (CV-only, EN) | The primary component (primærudstyr · specifikation · leverandørdata · grænseflade · dokumentation · standard) | DU (en specifikation er kun så god som den, der har skullet levere på den) | The standard, the documentation and the interfaces | **CV-only, intet brev.** 17 krav, 3 sider (0,59), fyldning. Flytning ikke antaget (fire kontorer) |
+| #476 | HOFOR — Specialist til energianalyser, Forsyningsstrategi/Energianalyse (motiveret CV, DA) | Usikkerheden i tabellen (grundlag · usikkerhed · beslutning · økonomi · formidling) | DV (en analyse bliver først til noget, når nogen tør skrive usikkerheden ind i tabellen) | Fra grundlag til beslutning | **Motiveret CV, intet brev.** Modelleringshullet ligeud: ingen Balmorel/GAMS/Monte Carlo |
 
 
 
@@ -1436,3 +1437,33 @@ Engelsk masterstil, fyldigere site-/HSE-/kvalitetsprofil og erfaring, foreslåed
   den danske autorisation. "Maaloev" blev rettet til Måløv, som går gennem EN-gaten. Em dash i en
   tabelcelle tæller som H2-overtrædelse. **En forkortet kulturfrase ser rigtig ud og tæller nul** —
   gaten kræver frasen fuldt og ordret.
+
+### #476 — HOFOR · Specialist til energianalyser, Forsyningsstrategi/Energianalyse (29.11.2026)
+
+- **Format:** **motiveret CV, intet brev.** HOFOR siger udtrykkeligt: *"du skal ikke skrive en
+  ansøgning, men blot sende dit CV, hvor du sætter nogle ord på din motivation"*. Samme format som
+  de tidligere HOFOR-dokumenter (Risikoanalytiker, Maskinmester Vandværker). **Tre sider**, fyldning
+  0,28.
+- **Register:** "Usikkerheden i tabellen" (grundlag · usikkerhed · beslutning · økonomi ·
+  formidling).
+- **Åbning:** DV — en analyse bliver først til noget, når nogen tør skrive usikkerheden ind i
+  tabellen.
+- **Struktur:** "Fra grundlag til beslutning".
+- **Sprog:** dansk.
+- **DEN SVÆRESTE MATCH I SERIEN.** Opslagets kerne er kvantitativ analyse: Balmorel (GAMS), Monte
+  Carlo, risikomodellering, usikkerhedsberegninger, elmarkedet, scenarieudvikling.
+  **Brugerbekræftelse 29.11.2026: "Nej, intet af det."** Tilgang efter brugerens valg: **ærlig
+  kandidat i omstilling** — modelleringshullet skrevet ligeud i motivationen, i et eget afsnit
+  ("HVAD JEG IKKE HAR PRØVET, OG HVORDAN JEG VIL LÆRE DET") og i matrixen. Det må ikke antydes, at
+  han har modelleret.
+- **Stærkt og dokumenteret:** risikobaserede beslutningsoplæg i drifts- og projektregi, business
+  cases med fuldt P&L, databehandling i Python og KPI-dashboards, systemforståelse, formidling på
+  dansk, PRINCE2, 37 CAPEX-projekter, −40 % energiforbrug.
+- **Også et hul:** B.Tech EQF6 er en professionsrettet ingeniøruddannelse på bachelorniveau, **ikke**
+  en universitetsingeniørgrad eller en økonomuddannelse. Står ligeud.
+- **QA:** MATRIX 14 rækker (13 krav), DYBDE 13/13, kultur 15/15 (100 %), humanisering 100/100 uden
+  advarsler, ATS 65 nøgleord og 0 mangler, sprogtjek DA, 3 sider (0,28), style_guard 3/3 mod #475.
+- **Noter:** "jeg er god til" er en H1-sabelonmarkør og blev flagget. Kulturfraser brød **igen** ved
+  omskrivning ("Samme vane skal bære den skal bære…"), og denne gang fangede **ingen gate** den
+  dublerede sætning — kun manuel læsning. "HOFOR kalder jobbet…" var en påstand om HOFORs ord, som
+  opslaget ikke siger præcist; rettet til "Opslaget beskriver jobbet som…".
