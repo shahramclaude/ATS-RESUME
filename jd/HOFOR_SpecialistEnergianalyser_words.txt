@@ -1,0 +1,65 @@
+energianalyse
+energisystem
+energisystemer
+fjernvarme
+elektrificering
+el- og fjernvarmesystem
+robusthed
+usikkerhed
+usikkerheder
+risikobaseret
+beslutningsoplæg
+beslutningsgrundlag
+business case
+business cases
+investeringsbeslutning
+investeringsbeslutninger
+analyse
+analyser
+strategi
+strategier
+scenarie
+scenarieudvikling
+model
+modeller
+simulering
+Monte Carlo
+risikomodellering
+Balmorel
+GAMS
+elmarkedet
+data
+databehandling
+indsamling
+systematisering
+håndtering af data
+KPI
+Python
+Excel
+projektorganiseret
+projektledelse
+PRINCE2
+samarbejde
+formidling
+dansk
+engelsk
+CAPEX
+P&L
+dækningsgrad
+økonomi
+budget
+risikovurdering
+APV
+LOTO
+nærved-hændelser
+A3
+5xHvorfor
+Ishikawa
+PDCA
+energiforbrug
+drift
+anlæg
+forsyning
+HOFOR
+København
+hjemmearbejde
