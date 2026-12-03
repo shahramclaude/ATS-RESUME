@@ -8692,3 +8692,22 @@ blokering).
 
 **Begrænsning:** Søborg-specifikke tal, LCA-metode hos MT Højgaard og teamets værktøjer er ikke fundet. mth.dk/baeredygtighed kunne ikke hentes.
 
+---
+
+## MT Højgaard Danmark — Entrepriseleder til ventilation, UNICEF Campus 4, Nordhavn, hentet 03.12.2026
+
+**Kilder:**
+- Stillingsopslaget (indsat af brugeren 03.12.2026). Ordrette udtryk står i `jd/MTHojgaard_EntrepriselederVentilation_kultur.txt`.
+- Projektet: UNICEF Campus 4 i Nordhavn, bygget i totalentreprise for By & Havn (opslaget). Ingen uafhængig kilde er hentet.
+
+1. **Mission/formål:** styring af ventilationsentreprisen fra projektering til mangelafhjælpning, med tværgående teknikhold (opslaget).
+2. **Værdier og ledelse:** "vi vægter det tværgående samarbejde højt"; "Det er din faglighed, der er vigtig. Ikke din titel."; flad hierarki; "tager ejerskab for din entreprise"; "følger aftaler til dørs".
+3. **Sprogtone:** dansk, direkte, med "du" til ansøgeren og "vi" om virksomheden.
+4. **Egne begreber:** teknikhold, grænseflader, bygbarhed, installationsrækkefølge, mangelafhjælpning.
+5. **Team og kontakt:** projektdirektør Carina Dahl Philipsen, +45 2270 3551 (opslaget). Opslaget nævner projektets tekniske fag: el, VVS, CTS/BMS og brand.
+6. **Frist:** 5. december 2026. Samtaler indkaldes løbende (opslaget).
+
+**Konsekvens for dokumentet:** Følgebrevet handler om fire ord fra opslaget og om ventilationens grænseflader. Det siger ærligt, at ventilation er dokumenteret som service og ansvar, ikke som entreprise, og at VVS-uddannelse mangler. Der citeres intet, der ikke står i opslaget.
+
+**Begrænsning:** Der er ikke hentet en MT Højgaard-side for projektet, og byggeriets tidsplan og øvrige entreprenører er ukendte.
+
