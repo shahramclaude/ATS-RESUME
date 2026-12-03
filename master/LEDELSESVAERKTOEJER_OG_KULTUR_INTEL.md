@@ -8625,3 +8625,21 @@ derfor forkortet til 'Vi afholder samtaler løbende'. 'dygtige og
 hjaelpsomme kollegaer' er et BANNED-frø fra ro-ordlisten, men det er deres
 eget ord fra tilbuddet -> det staar ordret i matricen (advarsel, ikke
 blokering).
+
+---
+
+## Ørsted Wind Power A/S — Head of Project Controls Excellence (m/f/d), hentet 01.12.2026
+
+**Kilder (hentet 01.12.2026):** https://orsted.com/en/about-us og https://orsted.com/en/careers (side 1 af 2). Stillingens egne vilkår står i `jd/Orsted_HeadOfProjectControlsExcellence_kultur.txt`.
+
+1. **Mission/formål:** Ørsted kalder sig "the global leader in developing, constructing, and operating offshore wind farms", har over 30 års erfaring og har bygget verdens første havvindmøllepark. Installeret offshore-kapacitet 11,8 GW og 6,5 GW under opførelse (about-us).
+2. **Værdier og ledelse:** Careers-siden siger, at medarbejderne "deliver results every day while growing their skills as part of a team built on trust and respect". Ingen navngivne ledelsesprincipper fundet på de to sider; ikke påstået.
+3. **Sprogtone:** Formel og faktuel engelsk, kort. Ingen tone om fejl fundet.
+4. **Egne begreber (verificeret ordret):** "end-to-end expertise"; "from the drawing board to commercial operation" (Engineering and construction); "a team built on trust and respect"; "decarbonisation, biodiversity, and community impact" (sustainability); "Help drive down costs and ensure profitability in the offshore wind business" (Finance and controlling); "Establish and maintain high standards of quality, health, safety, and environment" (QHSE).
+5. **Stolt over/presset på:** Markedsledelse i offshore-vind som strategisk ambition ("maintain our market-leading position"). Byggeportefølje: 6,5 GW under opførelse.
+6. **KPI-sprog:** "drive down costs", "profitability". Stillingens konkrete KPI'er står i JD'en (krav-filen).
+7. **Ledelsessignaler:** "inclusive environment" står i stillingens egen tekst (krav 4), ikke som verificeret virksomhedsudsagn. Ingen DEIB-påstande ud over det.
+
+**Konsekvens for dokumentet:** Brevet åbner med opgaven (beslutninger på projektniveau, før porteføljen ser dem) og bruger punkt 4 ordret. Ingen påstand om offshore-vind-erfaring; det står markeret som delvist. Dekarbonisering, biodiversitet og community impact nævnes som kontrolkrav, ikke som erfaring.
+
+**Begrænsning:** Stillingens fulde karriereside og ledelsesprincipper er ikke hentet. Ledelseskultur er derfor kun delvist undersøgt.
