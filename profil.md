@@ -3,6 +3,8 @@
 Kun bekræftede oplysninger fra brugeren. Har forrang over master-CV'et, hvis den er nyere og modstrider.
 Master-CV'et (`master/MASTER_RESUME_SHAHRAM_AJLOO.md`) er ikke ændret.
 
+**Permanent regel (bruger, 03.12.2026):** Alle bekræftede punkter i denne fil skal bruges i nye CV'er og ansøgninger, hvor de er relevante for opslaget. Afgrænsningerne må aldrig påstås. Punkterne må ikke knyttes til en navngiven arbejdsgiver eller periode uden ny bekræftelse.
+
 ## Kontakt (bekræftet 28.11.2026)
 - Telefon: +45 93 99 95 14
 - E-mail: ajlooshahram@gmail.com
