@@ -8688,5 +8688,7 @@ blokering).
 
 **Konsekvens for dokumentet:** Følgebrevet åbner med stedet og tilbudsgrundlaget, bruger tre konkrete problemer med løsninger og nævner opslagets egne udtryk. LCA, CSRD og ESG er markeret som ikke dokumenteret. Gruppemålene nævnes ikke som påstand om Søborg.
 
+**Version 2 af opslaget (03.12.2026):** længere tekst med tre tilføjelser: "Vi ser gerne at du er autoriseret DGNB-certificeringsleder (tidl. auditor)", rollen som DGNB-certificeringsleder på projekterne, og "udvikle afdelingen og virksomheden". Version 2 indeholder også "Derfor vil du opleve, at vi ikke har sektioner med egne mål eller pengekasser". Tunneler, vandbygning og energi står kun i version 1; begge versioners krav er medtaget i kravfilen.
+
 **Begrænsning:** Søborg-specifikke tal, LCA-metode hos MT Højgaard og teamets værktøjer er ikke fundet. mth.dk/baeredygtighed kunne ikke hentes.
 
