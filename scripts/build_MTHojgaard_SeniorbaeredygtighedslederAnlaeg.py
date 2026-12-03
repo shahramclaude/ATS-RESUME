@@ -14,7 +14,7 @@ from xml.sax.saxutils import escape
 TEMPLATE = 'output/Shahram_Ajloo_MTHojgaard_OmraadechefKMAOgBaeredygtighed_v4.docx'
 OUT = 'output/Shahram_Ajloo_MTHojgaard_SeniorbaeredygtighedslederAnlaeg.docx'
 KRAV = [l.strip() for l in open('jd/MTHojgaard_SeniorbaeredygtighedslederAnlaeg_krav.txt', encoding='utf-8') if l.strip()]
-assert len(KRAV) == 17, len(KRAV)
+assert len(KRAV) == 20, len(KRAV)
 
 BUL_RPR = '<w:sz w:val="20"/><w:szCs w:val="20"/>'
 
@@ -101,7 +101,8 @@ cover_paras = [
     "**Kravene kommer for sent.** Når bæredygtighed først ses efter tilbuddet, er beton, jord og stål allerede prissat. Løsningen er en screening i tilbudsfasen, bygget på mængderne i udbuddet, så man kan udfordre de konventionelle løsninger i tidligt samarbejde med bygherrer, før materialevalgene låses.",
     "**Dokumentationen ligger spredt.** Krav til affald, materialer og produktdokumentation ender i forskellige mapper uden ejer. Løsningen er ét register fra kontrakt til aflevering, med en navngiven ejer pr. krav og en fast ugentlig gennemgang med pladsledelsen.",
     "**Beregningerne skal kunne forsvares.** LCA-tal uden sporbare mængder og leverandørdata skaber tvivl hos bygherren. LCA-beregningen bør laves af specialister med InfraLCA- eller Carbon Baseline-erfaring. Der er ingen dokumenteret LCA-erfaring på anlæg eller infrastruktur i min baggrund, og det bør stå klart fra start. Bidraget kan være datagrundlaget, antagelserne og koblingen til tilbud og plads.",
-    "I jeres ord skal bæredygtighed og entreprenørfaglighed til at gå hånd i hånd, og det rammer rollens kerne. \"Hos os står projekterne øverst\", skriver I, og \"Silotankegang, hvor enhver kun har fokus på eget område, er ikke vejen frem hos os\". De første tre måneder bør derfor gå til at gennemgå de igangværende tilbud og projekter sammen med projektlederne, vælge to pilotprojekter med klare krav og etablere ét fælles register og en tilbudscheckliste. Som I også skriver: \"vores vigtigste mål er at skabe gode projekter, og det gør vi som én samlet virksomhed\".",
+    "**Certificeringen kræver en DGNB-certificeringsleder.** Opslaget gør den rolle til en del af stillingen på projekterne, og den autorisation mangler i min baggrund. Auditerfaringen kommer fra ISO-systemer, ikke fra DGNB.",
+    "I jeres ord skal bæredygtighed og entreprenørfaglighed til at gå hånd i hånd, og det rammer rollens kerne. \"Hos os står projekterne øverst\", skriver I, og \"Silotankegang, hvor enhver kun har fokus på eget område, er ikke vejen frem hos os\". De første tre måneder bør derfor gå til at gennemgå de igangværende tilbud og projekter sammen med projektlederne, vælge to pilotprojekter med klare krav og etablere ét fælles register og en tilbudscheckliste. Som I også skriver: \"vores vigtigste mål er at skabe gode projekter, og det gør vi som én samlet virksomhed\". \"Derfor vil du opleve, at vi ikke har sektioner med egne mål eller pengekasser\", og et fælles register med én ejer pr. krav er den praktiske konsekvens.",
     "Den praktiske erfaring ligger i projekt- og entrepriseledelse. Novo Nordisk gav 37 samtidige CAPEX-projekter (DKK 2–10 mio. pr. stk.) med månedsrapportering til ledelse og bygherre i 2022–2024, og Ventek-Air 11 anlægsprojekter fra specifikation til formel aflevering i 2022. Et PDCA-energiprogram gav 40 % reduktion af energiomkostninger. Energi og forsyning kommer fra kommunalt ejet Biofos (2017–2022); tunneler og vandanlæg er et område, der skal opbygges. Det er ikke erfaring som bæredygtighedsleder.",
     "Hvilket projekt i jeres pipeline ville I vælge som første pilot?",
 ]
@@ -117,14 +118,17 @@ cover_text = ' '.join(cover_paras)
 EVID = [
     "Bachelor-niveau (EQF6): B.Tech, teknologiledelse og maskinteknik, 2017-2022; el- og maskinteknisk design, 1999-2003. Elautoriseret maskinmester (LV/MV/HV), 2023.",
     "Delvist. Projekt-, drifts- og entreprisearbejde siden 2017, ca. 9 år. Bæredygtighedsspecifik erfaring er kortere: energiprogram hos Novo Nordisk (2022-2024), ISO 14001 og ISO 45001 i praksis.",
+    "DGNB-autorisation mangler, og der er ingen DGNB-certificeringsledererfaring. Nærmeste erfaring er audit af projekter og processer i ISO 9001-baserede systemer, ikke DGNB.",
     "Ikke dokumenteret: ingen LCA-beregninger på anlæg eller infrastruktur og ingen InfraLCA- eller Carbon Baseline-erfaring. Beregningen skal laves sammen med LCA-specialister.",
     "Belæg: ELOHVAC (2023-2026) på skiftende byggepladser med entreprise, akkord og opmåling; Ventek-Air (2022) med 11 anlægsprojekter og 14 medarbejdere; Novo Nordisk (2022-2024) med 37 CAPEX-projekter.",
     "Delvist. Titlen bæredygtighedsleder er ikke brugt endnu. Hos Novo Nordisk gav et PDCA-program 40 % reduktion af energiomkostninger, og A3 og 5xHvorfor bruges i fejlfinding.",
     "Delvist. Projektledelse fra tidlig involvering til aflevering: 37 CAPEX-projekter (Novo Nordisk) og 11 projekter fra specifikation til formel aflevering (Ventek-Air). Sustainability-lederrollen er ikke besat.",
+    "Rollen som DGNB-certificeringsleder på projekter er ikke dokumenteret. Nærmeste grundlag er dokumentation af krav på byggeplads og afleveringspakker (Ventek-Air).",
     "Delvist. Afleveringspakker og sikkerhedsdokumentation (Ventek-Air); nul kritiske afvigelser ved aflevering (Novo Nordisk). Bæredygtighedskrav er ikke dokumenteret.",
     "Tilbud og beregning hos ELOHVAC (2023-2026), udbud og tilbud hos Ventek-Air (2022), AI-værktøjer med over 40 % produktivitetsløft. Bæredygtighed i tilbud er ikke dokumenteret endnu.",
     "Egne Python- og SQL-værktøjer, KPI-dashboards og AI-værktøjer til tilbud, tidsplaner og KS-tjeklister (ELOHVAC, Data Power). ISO 14001- og ISO 45001-praksis.",
     "Delvist. PDCA-program hos Novo Nordisk med 40 % lavere energiomkostninger. Klima- og miljøstrategi er ikke ejet endnu; ingen CSRD-erfaring.",
+    "Delvist. Ansvar for at udvikle en afdeling som CTO for AI-afdelingen (4-10 personer, Data Power 2024-). Ingen klima- og miljøafdeling eller -strategi er udviklet endnu.",
     "Delvist. 1:1, MUS og oplæring af lærlinge (ELOHVAC); månedsrapportering til ledelse og bygherre (Novo Nordisk). Pressearbejde og strategisk kommunikation er ikke erfaret.",
     "Delvist. 25 specialister i tværfaglig ledelse (Novo Nordisk) og 5 elektrikere og 3 lærlinge (ELOHVAC). Faglig udvikling af et sustainability-team er endnu ikke erfaret.",
     "Delvist. Samarbejde på tværs af el, ventilation, procesanlæg og energi (ELOHVAC, Novo Nordisk). Energi og forsyning fra kommunalt ejet Biofos (2017-2022). Tunneler og vandbygning mangler.",
@@ -133,7 +137,7 @@ EVID = [
     "Delvist. Lærer nyt: PRINCE2, AI-værktøjer i Python og Claude API, Lean-metoder i praksis (DMAIC, 5S, PDCA, A3). Certificering i LCA eller CSRD mangler endnu.",
     "Projekterne står øverst i praksis: nul kritiske afvigelser ved aflevering (Novo Nordisk) og serviceaftaler uden kritiske afvigelser (ELOHVAC). Matrixledelse med én fælles plan (2024-).",
 ]
-assert len(EVID) == 17
+assert len(EVID) == 20
 for i, e in enumerate(EVID, 1):
     assert len(e) >= 110, (i, len(e))
 
