@@ -555,3 +555,6 @@ Brugeren om atNorth-dokumentet: *"Ser godt ud, men det er meget meget tydeligt a
 
 ### Tillæg til AI-tæller-reglen (25.11.2026, Alstom-CV)
 CV'er dømmes efter samme regel som breve. Nye tæller at slå ihjel i CV'er: (1) **kloge bullet-labels** ("What the handover had to show", "Getting 37 things through") på hvert punkt — brug kedelige funktionelle labels eller ingen; (2) **aforismer** i bullets og sektioner ("Fixing it is half the job. Checking it again is the other half"); (3) **"The X"-lister** som sektionsindhold (The defect · The rework · The sign-off). Et rigtigt CV lyder kedeligt og konkret: "Led 5 elektrikere og 3 lærlinge. Daglig planlægning, 1:1, oplæring."
+
+## Permanent regel: bekræftede profiltilføjelser
+Alle bekræftede punkter i `profil.md` skal bruges i nye CV'er og ansøgninger, hvor de er relevante for opslaget (bruger, 03.12.2026). Afgrænsningerne i `profil.md` må aldrig påstås, og punkterne må ikke knyttes til en navngiven arbejdsgiver eller periode uden ny bekræftelse.

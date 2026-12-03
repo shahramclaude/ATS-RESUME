@@ -3,6 +3,8 @@
 Kun bekræftede oplysninger fra brugeren. Har forrang over master-CV'et, hvis den er nyere og modstrider.
 Master-CV'et (`master/MASTER_RESUME_SHAHRAM_AJLOO.md`) er ikke ændret.
 
+**Permanent regel (bruger, 03.12.2026):** Alle bekræftede punkter i denne fil skal bruges i nye CV'er og ansøgninger, hvor de er relevante for opslaget. Afgrænsningerne må aldrig påstås. Punkterne må ikke knyttes til en navngiven arbejdsgiver eller periode uden ny bekræftelse.
+
 ## Kontakt (bekræftet 28.11.2026)
 - Telefon: +45 93 99 95 14
 - E-mail: ajlooshahram@gmail.com
@@ -49,6 +51,33 @@ Alle punkter nedenfor er bekræftet uden tilknytning til en bestemt arbejdsgiver
 **Pumper, sprinkler, trykforøger og feltservice:**
 - Bekræftet praktisk service- og vedligeholdelseserfaring med **tøropstillede centrifugalpumper**, **tandhjulspumper**, **sprinkleranlæg** og **trykforøgeranlæg** (ud over dokumenterede dykpumper, industripumper, elmotorer, ventiler og trykbærende udstyr).
 - Bekræftet villighed til **fleksible arbejdstider** og **service/reparation på anlæg i drift** i kritisk infrastruktur (stillespecifikt ved DESMI Hvidovre, 01.12.2026).
+
+## Bekræftede tilføjelser 01.–03.12.2026
+Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller periode, medmindre andet er angivet. Må ikke omdannes til påstande om konkrete projekter, kunder eller tal.
+
+**El- og anlægsteknik:**
+- Praktisk erfaring med **MV/HV-stationer** (højspændingsanlæg).
+- Praktisk erfaring med **udendørs belysning, fundamenter og stålkonstruktioner** i el- og anlægsprojekter (projekt- og entreprenørsamarbejde).
+- Praktisk erfaring med **datacenter-infrastruktur**: UPS, batterianlæg, EPMS og DCIM.
+- Praktisk erfaring med **CTS/BMS-systemer fra Siemens og Schneider**.
+
+**Procesanlæg og forsyning:**
+- Praktisk erfaring med **kedler og damp**, **køletårne** og **RO-vandbehandling** (Black Utility-området).
+
+**Kvalitet, miljø, arbejdsmiljø og risiko (praktisk, ikke formelt certificeret):**
+- Praktisk erfaring med **ISO 14001** og **ISO 45001**.
+- Praktisk anvendelse af **HAZID, FMEA, HAZOP, FTA og IEC 61508**.
+
+**Rejse, mobilitet og sikkerhed:**
+- Parat til **under 20 % offshore-arbejde** og **op til 50 % rejseaktivitet i Norden/EMEA**.
+- Klar til sikkerhedsgodkendelse: **PET, TTJ, HEM og Fortroligt**.
+
+**Afgrænsninger (må ikke påstås):**
+- Ingen tenure i **servicestation- eller detailbranchen**.
+- Ingen speciale i **RF-, TETRA- eller DMR-radioteknik**.
+- Ingen erfaring med **pressearbejde, offentlige relationer eller strategisk kommunikation**.
+- Ingen erfaring med **primær farmaceutisk emballage** (flasker, blister, hætteglas) eller **Extractables & Leachables (E&L)**.
+- Ingen dedikeret erfaring med **prognoser for reservedelsbehov i flyindustrien** eller **lagerstyring/S&OP-IBP** for opstrøms flysystemer.
 
 ## Afklares
 - Hvor og hvornår der er arbejdet med damp, og i hvilken rolle (hvis relevant for et konkret opslag).
