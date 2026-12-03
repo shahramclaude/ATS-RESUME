@@ -383,7 +383,7 @@ Tre forhold bekræftet af kandidaten (25.11.2026):
 - Skifteholdsdrift med sikkerhedsdisciplin: LOTO, risikovurdering, APV, nærved-hændelser.
 
 ### ARJ Engineering · Teheran — Elektromekaniker / produktionsteamleder · dec. 2003 – mar. 2010
-- Ledelse af 12 mekanikere og teknikere i maskinværksted: vagtplanlægning, materialestyring, målstyring.
+- Ledelse af 12 teknikere, montører og ingeniører i maskinværksted: vagtplanlægning, materialestyring, målstyring.
 - Fejldiagnose og reparation af industrielle el- og mekaniske anlæg; rodårsagsanalyse og korrigerende handlinger.
 - **Produktportefølje (kandidatbekræftelse 03.11.2026):** havde produkt-/porteføljeansvar i ARJ for en produktionslinje med elektromotorer, pumper og dykpumper. Kandidaten bekræfter ansvar på tværs af produktets livscyklus, herunder roadmap/forretningscases, udvikling og lancering samt pris-/margin- og investeringsbeslutninger; ingen konkrete produktnavne, prisdata, marginer eller lanceringsresultater er oplyst, så mål og kommercielle resultater må ikke opfindes. Direkte personaleledelse var af det tekniske/produktionsmæssige hold, ikke produktchefer.
 
@@ -393,7 +393,7 @@ Tre forhold bekræftet af kandidaten (25.11.2026):
 
 - Dansk elautorisation LV/MV/HV som **elautoriseret maskinmester** — Sikkerhedsstyrelsen, maj 2023 (ikke elinstallatør).
 - B.Tech (EQF6), teknologiledelse & maskinteknik — Copenhagen School of Marine Engineering & Technology Management, 2017–2022 · GPA 7,6/12.
-- El- og maskinteknisk design, elteknik (EQF6) — Tehran Technical University, 2000–2003.
+- El- og maskinteknisk design, elteknik (EQF6) — Tehran Technical University, jan. 1999 – dec. 2003.
 - HF (matematik/fysik) — VUC, 2012–2017.
 - Køleteknik & klimaanlæg (AMU) — Mercantec, 2021.
 - STCW: vagt i maskinrummet (A-III/1), udpegede sikkerhedsopgaver (VI/6), skibssikkerhedsofficer (VI/5), sikkerhedsbevidsthed (VI/6-1), tankskib (V/1-1, V/1-2) — Søfartsstyrelsen, 2021–2023.
