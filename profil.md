@@ -25,7 +25,7 @@ Kandidaten har to videregående uddannelser:
 1. **Maskinmester** — B.Tech (EQF6), Technology Management and Mechanical Engineering, Copenhagen School of Marine Engineering & Technology Management, 2017–2022 (GPA 7,6/12).
 2. **Elektromekanisk ingeniør (EQF6), el- og maskinteknisk anlægsdesign** (fast standardnavn bekræftet 01.12.2026)
    - Engelsk standardnavn: **Electromechanical Engineering (EQF6), Electrical & Mechanical Plant Design**
-   - Institution og periode: Tehran Technical University, 2000–2003.
+   - Institution og periode: Tehran Technical University, jan. 1999 – dec. 2003.
    - Fokus (DA): Design, dimensionering, optimering og tekniske undersøgelser af elektriske og mekaniske industrianlæg samt pumpe- og maskinsystemer.
    - Fokus (EN): Design, dimensioning, optimization, and technical studies of industrial electrical and mechanical systems, installations, and pumping equipment.
 - Elautoriseret maskinmester (LV/MV/HV), Sikkerhedsstyrelsen, maj 2023. Autorisation, ikke uddannelse.
