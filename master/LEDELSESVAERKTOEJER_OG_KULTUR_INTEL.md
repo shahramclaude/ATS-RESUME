@@ -8643,3 +8643,25 @@ blokering).
 **Konsekvens for dokumentet:** Brevet åbner med opgaven (beslutninger på projektniveau, før porteføljen ser dem) og bruger punkt 4 ordret. Ingen påstand om offshore-vind-erfaring; det står markeret som delvist. Dekarbonisering, biodiversitet og community impact nævnes som kontrolkrav, ikke som erfaring.
 
 **Begrænsning:** Stillingens fulde karriereside og ledelsesprincipper er ikke hentet. Ledelseskultur er derfor kun delvist undersøgt.
+
+---
+
+## atNorth — Heat Reuse Manager (flere lokationer, onsite), hentet 03.12.2026
+
+**Kilder:**
+- Stillingsopslaget (indsat af brugeren 03.12.2026). Stillingens egne vilkår står i `jd/atNorth_HeatReuseManager_kultur.txt`.
+- https://www.atnorth.com/sustainability/sustainability-in-action/ (hentet 03.12.2026): bæredygtighedsstrategi, varmegenbrug og partnerskaber.
+- https://www.atnorth.com/news/denmark-data-center-to-supply-heat-to-danish-homes/ (nyhed, november 2025): DEN01-aftalen med Vestforbrænding.
+- Ikke hentet: https://www.atnorth.com/about-us (fejlede) og https://www.atnorth.com/careers/ (fejlede). Ledelsesprincipper og karrieresidens tone er derfor ikke undersøgt.
+
+1. **Mission/formål:** "to provide cost-effective, scalable high-density colocation" og "sustainable digital infrastructure" (opslaget). Sustainability-siden: "sustainable and regenerative". Opslaget siger: "help shape the future of sustainable digital infrastructure".
+2. **Værdier og ledelse:** opslaget beskriver "a people-first culture built on collaboration, ownership, and trust", "an open, transparent, and inclusive culture", ugentlige fællesmøder og månedlige trivselsundersøgelser. Ingen navngivne ledelsesprincipper fundet.
+3. **Sprogtone:** engelsk, direkte og varm. Opslaget bruger "we" og "you" om teamet. Ingen tone om fejl fundet.
+4. **Egne begreber (ordret):** "heat reuse" (kerneordet); "the standard design enables heat reuse"; "reused locally, where possible, supporting the local communities"; "co-create initiatives that deliver local value and meaningful impact"; "turning excess data center heat into a valuable resource for local communities"; "sustainable success starts with the wellbeing of our people".
+5. **Stolt over/presset på:** DEN01 i Ballerup (22,5 MW metro-site) med varme til Vestforbrænding; "over 8000 homes" fra 2028 (nyheden). Partnerskaber i Stockholm (SWE01, Exergi), Finland (FIN02, Kesko) og Danmark (DEN01, Vestforbrænding). Yderligere partnerskaber under udvikling i Island.
+6. **KPI-sprog:** "heat reuse", "portfolio", "business cases", "investment decisions". Konkrete KPI'er står ikke i opslaget.
+7. **Ledelsessignaler:** trivsel og fællesskab i praksis (ugentlige morgenmøder, månedlige undersøgelser, 1:1-samtaler). Ingen DEIB-påstande ud over det.
+
+**Konsekvens for dokumentet:** Brevet åbner med det spørgsmål, rollen skal besvare (hvem køber varmen, og hvornår). Det bruger atNorths egne udtryk ordret. Fjernvarme er markeret som interesse, ikke erfaring. Partnerskaberne nævnes som offentlig information, ikke som kandidatens arbejde.
+
+**Begrænsning:** Karrieresiden og about-siden kunne ikke hentes. Ledelseskultur er kun undersøgt via opslaget og bæredygtighedssiden.
