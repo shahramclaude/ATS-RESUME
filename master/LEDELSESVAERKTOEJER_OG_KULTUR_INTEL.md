@@ -8665,3 +8665,28 @@ blokering).
 **Konsekvens for dokumentet:** Brevet åbner med det spørgsmål, rollen skal besvare (hvem køber varmen, og hvornår). Det bruger atNorths egne udtryk ordret. Fjernvarme er markeret som interesse, ikke erfaring. Partnerskaberne nævnes som offentlig information, ikke som kandidatens arbejde.
 
 **Begrænsning:** Karrieresiden og about-siden kunne ikke hentes. Ledelseskultur er kun undersøgt via opslaget og bæredygtighedssiden.
+
+---
+
+## MT Højgaard Danmark — Seniorbæredygtighedsleder til anlæg og infrastruktur, Søborg, hentet 03.12.2026
+
+**Kilder:**
+- Stillingsopslaget (indsat af brugeren 03.12.2026). Stillingens egne udtryk står i `jd/MTHojgaard_SeniorbaeredygtighedslederAnlaeg_kultur.txt` og er ordret.
+- https://mth.dk/job-detaljer (hentet 03.12.2026): generisk virksomhedstekst om balance mellem faglighed og trivsel; ingen stillingsspecifik information.
+- https://mth.dk/baeredygtighed (fejlede 03.12.2026). Ikke hentet.
+- https://mthh.dk/en/sustainability/sustainability-strategy/ (kun søgeresultat, ikke hentet fuldt ud): gruppemål mod 2023. Scope 1–2 −12,2 % i 2028 og −25 % i 2030. Scope 3 −12,8 % i 2028 og −25 % i 2030. Genbrug 80 % i 2028. Gruppeniveau, ikke Søborg-specifikt.
+- https://www.sbst.dk/byggeri/baeredygtigt-byggeri/national-strategi-for-baeredygtigt-byggeri/klimakrav-lca-i-bygningsreglementet (søgeresultat): LCA-krav på nye bygninger fra 1. jan. 2023; grænse 12 kg CO2e/m²/år for bygninger over 1.000 m².
+- Ikke brugt: en offentlig LinkedIn-post fra en person i samme projektmiljø (sekundær kilde, ikke verificeret). Byggepladsemissioner i BR fra 1. juni 2025 er ikke verificeret og bruges ikke.
+
+1. **Mission/formål:** opgaven, ordret: "realisere bæredygtighedsambitionerne på fremtidens banebrydende anlægsprojekter"; "Tag styring på projekternes bæredygtighedsleverancer, og skab konkrete resultater" (opslaget).
+2. **Værdier og ledelse:** "Hos os står projekterne øverst"; "Silotankegang, hvor enhver kun har fokus på eget område, er ikke vejen frem hos os"; "vores vigtigste mål er at skabe gode projekter, og det gør vi som én samlet virksomhed"; "bæredygtighed og entreprenørfaglighed til at gå hånd i hånd".
+3. **Sprogtone:** dansk, direkte, med "I"/"vi" om teamet. Ingen tone om fejl fundet.
+4. **Egne begreber (ordret):** "udførende kompetencecenter"; "udfordre de konventionelle løsninger".
+5. **Team og struktur:** rapporterer til Chef for Bæredygtighed og Miljø Aleksander Probst Otovic. Teamet har 5 bæredygtighedsledere og 2 seniorbæredygtighedsledere i København og Aarhus (opslaget).
+6. **KPI-sprog:** opslaget nævner ikke KPI'er. Gruppens mål (scope 1–3, genbrug) er offentlige og bruges kun som kontekst.
+7. **Ledelsessignaler:** ingen navngivne ledelsesprincipper fundet. Ansøgninger behandles løbende (opslaget).
+
+**Konsekvens for dokumentet:** Følgebrevet åbner med stedet og tilbudsgrundlaget, bruger tre konkrete problemer med løsninger og nævner opslagets egne udtryk. LCA, CSRD og ESG er markeret som ikke dokumenteret. Gruppemålene nævnes ikke som påstand om Søborg.
+
+**Begrænsning:** Søborg-specifikke tal, LCA-metode hos MT Højgaard og teamets værktøjer er ikke fundet. mth.dk/baeredygtighed kunne ikke hentes.
+
