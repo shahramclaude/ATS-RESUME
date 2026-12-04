@@ -8711,3 +8711,20 @@ blokering).
 
 **Begrænsning:** Der er ikke hentet en MT Højgaard-side for projektet, og byggeriets tidsplan og øvrige entreprenører er ukendte.
 
+
+## Thermo Fisher Scientific — Operations Supervisor – Aftenhold, Roskilde (Job ID R-01370235), hentet 04.12.2026
+
+**Kilder:**
+- Stillingsopslaget indsat af brugeren i chatten (samme tekst to gange). Ordrette udtryk står i `jd/ThermoFisher_OperationsSupervisorAftenhold_kultur.txt`. Ingen uafhængig kilde er hentet.
+
+1. **Mission/formål:** lede og understøtte produktionsteams på aftenhold, så planer, sikkerhed, kvalitet og levering holder, og bidrage til løbende forbedringer (opslaget).
+2. **Værdier og ledelse:** "gøre det muligt for vores kunder at skabe en sundere, renere og sikrere verden"; "præget af ansvarlighed og samarbejde"; "tæt samarbejde mellem lederkolleger"; "Et godt sammenrystet team, der er gode til at hjælpe hinanden".
+3. **Sprogtone:** dansk, sagligt; "vi" om virksomheden, "du" til ansøgeren.
+4. **Egne begreber:** aftenhold, produktionsplaner, GMP-krav, myndighedskrav, driftsresultater, Lean-aktiviteter, procesoptimering.
+5. **Team og kontakt:** ingen navngiven kontaktperson i opslaget. Samarbejde med Quality, Engineering, Planning og Maintenance.
+6. **Frist:** ikke angivet i opslaget.
+
+**Konsekvens for dokumentet:** Følgebrevet tager udgangspunkt i aftenholdets dagsforløb (overtagelse kl. 14.24, midt på aftenen, efter kl. 20 uden funktionerne, overlevering kl. 22) og stiller ét spørgsmål til lederteamet. Det siger ærligt, at renrum, Word/PowerPoint og en Quality-funktion ikke er dokumenteret, og at aftenholdets tider afklares i samtalen. Skifteholdserfaring står kun for Biofos 2017–2022.
+
+**Begrænsning:** Opslaget er ikke hentet fra Thermo Fishers egen side. Der er ingen kontaktperson, ingen frist og ingen tal i opslaget.
+
