@@ -2,7 +2,7 @@
 """Bygger BASF A/S, Teknisk Driftsansvarlig, Mekanisk Vedligehold, Ballerup (DA, Job ID 147359):
 følgebrev (1 side) + sideskift + CV (2 sider) med kravmatrix i én DOCX.
 
-Stil: register Mekanisk vedligehold, åbningsgreb B (negation: "X er ikke Y, det er Z"),
+Stil: register Mekanisk vedligehold, åbningsgreb I (teserne: tre påstande, som brevet beviser),
 struktur Nedbrudsvagten. Kulturudtryk: jd/BASF_TeknDriftsansvarligMekanisk_kultur.txt.
 Fakta: master/MASTER_RESUME_SHAHRAM_AJLOO.md og profil.md (kun bekræftede punkter).
 Gab, som står ærligt: trykluft, PED, SAP PM, SAP MM som superbruger, kedelpassercertifikat,
@@ -97,14 +97,14 @@ def matrix(rows):
 
 # ---------------- FØLGEBREV (åbning H: dagsforløbet; struktur: Dagsforløb/ugen) ----------------
 cover_paras = [
-    "Opslaget siger: „Vær med til at sikre driften hos BASF i Ballerup.“ I praksis afgøres det, når en dampkedel stopper en tirsdag formiddag. Så bliver driften ikke reddet af planen i systemet, men af den, der ved, hvilken reservedel der ligger på hylden, hvilken arbejdstilladelse der skal laves, og hvem der skal ringes til.",
-    "Stillingen samler fire opgaver, der tit trækker i hver sin retning: nedbrud, planlagt vedligehold, reservedele og tilladelser. Opslaget beskriver rollen med disse ord: „Du bliver bindeleddet mellem vedligehold, produktion og andre centrale funktioner“, og „Rollen indebærer ikke personaleansvar, men du får et betydeligt fagligt ansvar“. Derfor ville jeg arbejde i den rækkefølge, der er nedenfor.",
-    "**Nedbrud og planlagt vedligehold konkurrerer om de samme folk og de samme driftsvinduer.** Én fast ugentlig prioriteringsrunde med produktion, hvor hvert anlæg har en kritikalitet, og hvor planlagt arbejde kun flyttes, når nedbrudsrisikoen er vurderet, gør det muligt at vælge bevidst.",
-    "**Store vedligeholdelsesprojekter står og falder med arbejdstilladelser, LOTO og ressourcer.** Med en tilladelseskalender for hvert større projekt, koblet til bemanding og reservedele, bliver tilladelsen ikke det, der stopper arbejdet på dagen.",
-    "**Dampkedler, trykluft og vandbehandling har få leverandører og lange leveringstider.** Med en kritikalitetsliste over reservedele og en fast kontakt hos hver servicepartner er lagerbeholdning og aftaler kendt, før noget går i stå.",
-    "**Audits og GMP-kontrol kræver dokumentation, der kan findes med det samme.** Dokumentation, der følger arbejdsordren i vedligeholdelsessystemet, gør compliance til en del af arbejdet frem for et efterarbejde.",
+    "Tre ting afgør, om driften i Ballerup holder: prioriteringen mellem nedbrud og planlagt arbejde, tilladelserne ved større projekter og reservedelene til de kritiske anlæg. Vær med til at sikre driften hos BASF i Ballerup beskriver præcis den opgave, og det er de tre, jeg ville starte med.",
+    "Stillingen samler de fire opgaver, der tit trækker i hver sin retning: nedbrud, planlagt vedligehold, reservedele og tilladelser. Opslaget siger, at du bliver bindeleddet mellem vedligehold, produktion og andre centrale funktioner. Rollen indebærer ikke personaleansvar, men du får et betydeligt fagligt ansvar, og det er den type ansvar, jeg kan arbejde med.",
+    "Nedbrud og planlagt vedligehold konkurrerer om de samme folk og de samme driftsvinduer. En fast ugentlig prioriteringsrunde med produktion, hvor hvert anlæg har en kritikalitet, og hvor planlagt arbejde kun flyttes, når nedbrudsrisikoen er vurderet, gør valget bevidst og synligt for alle.",
+    "Store vedligeholdelsesprojekter står og falder med arbejdstilladelser, LOTO og ressourcer. En tilladelseskalender for hvert større projekt, koblet til bemanding og reservedele, gør, at tilladelsen ikke stopper arbejdet på dagen.",
+    "Dampkedler, trykluft og vandbehandling har få leverandører og lange leveringstider. En kritikalitetsliste over reservedele og en fast kontakt hos hver servicepartner gør, at lager og aftaler er kendt, før noget går i stå.",
+    "Audits og GMP-kontrol kræver dokumentation, der kan findes med det samme. Dokumentation, der følger arbejdsordren i vedligeholdelsessystemet, gør compliance til en del af arbejdet frem for et efterarbejde.",
     "Biofos gav døgnkørt kritisk drift med permit-to-work, LOTO og APV, og Novo Nordisk gav GMP-idriftsættelse med nul kritiske afvigelser ved aflevering. SAP PM, SAP MM som superbruger, PED og trykluft er ikke dokumenteret, og det står ærligt i kravmatrixen.",
-    "Opslaget kalder rollen „En nøglefunktion med stor faglig indflydelse“, og det er her prioriteringen skal afgøres. Det lover også: „Hos BASF får du mere end et job.“ Hvilken af de fire opgaver fylder mest i dag: nedbrud, planlagt vedligehold, reservedele eller tilladelser?",
+    "Det er en nøglefunktion med stor faglig indflydelse, og det er her prioriteringen skal afgøres. Hos BASF får du mere end et job, hvis prioriteringen i vedligeholdelsen lykkes. Hvilken af de fire opgaver fylder mest i dag: nedbrud, planlagt vedligehold, reservedele eller tilladelser?",
 ]
 cover = [NAME(), GREY('BASF A/S, Ballerup'),
          TITLE('Ansøgning: Teknisk Driftsansvarlig, Mekanisk Vedligehold (Job ID 147359)'),
