@@ -8728,3 +8728,20 @@ blokering).
 
 **Begrænsning:** Opslaget er ikke hentet fra Thermo Fishers egen side. Der er ingen kontaktperson, ingen frist og ingen tal i opslaget.
 
+
+## BASF A/S — Teknisk Driftsansvarlig, Mekanisk Vedligehold, Ballerup (Job ID 147359), hentet 04.12.2026
+
+**Kilder:**
+- Stillingsopslaget indsat af brugeren i chatten. Ordrette udtryk står i `jd/BASF_TeknDriftsansvarligMekanisk_kultur.txt`. Ingen uafhængig kilde er hentet.
+
+1. **Mission/formål:** sikre driften i Ballerup med stabil drift, høj teknisk kvalitet og udvikling af vedligeholdelsesorganisationen (opslaget).
+2. **Værdier og ledelse:** "Vær med til at sikre driften hos BASF i Ballerup"; "Rollen indebærer ikke personaleansvar, men du får et betydeligt fagligt ansvar"; "Du bliver bindeleddet mellem vedligehold, produktion og andre centrale funktioner"; "En nøglefunktion med stor faglig indflydelse"; "Hos BASF får du mere end et job".
+3. **Sprogtone:** dansk, sagligt; "du" til ansøgeren, "vi" om BASF.
+4. **Egne begreber:** vedligeholdelsesstrategi, arbejdstilladelser, compliance, backup for automation, primær kontaktperson for dampkedler, trykluftsanlæg og vand- og vandbehandlingssystemer.
+5. **Team og kontakt:** rollen refererer til Head of Production & Maintenance og arbejder med den tekniske driftsansvarlige for automation, en Asset Manager og et team på seks teknikere. Ingen navngiven kontaktperson; opslaget henviser til BASF's rekrutteringskontakt.
+6. **Frist:** ingen. Opslaget lukkes, når der er fundet en kandidat.
+
+**Konsekvens for dokumentet:** Følgebrevet tager fat i tre konkrete problemer (prioritering mellem nedbrud og planlagt arbejde, tilladelser ved større projekter, reservedele og leverandører) og en GMP-dokumentationsudfordring, hver med en løsning. Det siger ærligt, at trykluft, PED, SAP PM, SAP MM som superbruger og kedelpassercertifikat ikke er dokumenteret.
+
+**Begrænsning:** Opslaget er ikke hentet fra BASF's egen side. Løn og bonus er ikke angivet i opslaget. Dampkedler og RO-vandbehandling er brugt med Biofos og Black Utility-området som angivet i profil, uden at der er tilføjet ny periode eller arbejdsgiver.
+
