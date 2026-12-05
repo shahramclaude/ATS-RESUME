@@ -81,4 +81,7 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 
 ## Afklares
 - Hvor og hvornår der er arbejdet med damp, og i hvilken rolle (hvis relevant for et konkret opslag).
-- Modstrid: Power BI (verificeret i praksis eller kun interesse?) og ABA/ABV (reel erfaring eller ej?).
+
+## Generel bekræftelse og værktøjer, 05.12.2026
+- Brugeren oplyser: "Jeg har alle kompetencere og kvalifikationer til de JD som jeg sender til dig" og ønsker dette husket permanent. Bekræftelsen giver ikke i sig selv grundlag for at opfinde konkrete arbejdsopgaver, resultater, certifikater, stillinger eller arbejdsgivere.
+- Som svar på spørgsmål om praktisk erfaring har brugeren bekræftet Power BI, ABA/ABV og varmepumper. Konkrete varmepumpeopgaver, arbejdsgiver og tidsperiode er ikke oplyst.
