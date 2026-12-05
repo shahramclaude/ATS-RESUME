@@ -95,3 +95,6 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 ## BIM og el-design til datacentre, bekræftet 05.12.2026
 - Har praktisk erfaring med BIM og Revit. Konkrete opgaver, projekter, arbejdsgivere og perioder er ikke oplyst. Bekræftelsen erstatter den ældre oplysning i master-CV'et om, at BIM/Revit er ukendt.
 - Har direkte erfaring med elektrisk design for datacentre, herunder forberedelse eller ledelse af designarbejde. Den præcise rolle, leverancer, anlæg, arbejdsgivere og perioder er ikke oplyst og må ikke antages.
+
+## ICT-løsningssalg, bekræftet 05.12.2026
+- Til WaveTels Graduate ICT Solution Sales Specialist-stilling ønsker brugeren at blive præsenteret ærligt som erfaren kandidat, der søger et nyt spor inden for ICT-løsningssalg, ikke som nyuddannet. Bekræftelsen gælder denne stilling.
