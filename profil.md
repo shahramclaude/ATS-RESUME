@@ -85,3 +85,9 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 ## Generel bekræftelse og værktøjer, 05.12.2026
 - Brugeren oplyser: "Jeg har alle kompetencere og kvalifikationer til de JD som jeg sender til dig" og ønsker dette husket permanent. Bekræftelsen giver ikke i sig selv grundlag for at opfinde konkrete arbejdsopgaver, resultater, certifikater, stillinger eller arbejdsgivere.
 - Som svar på spørgsmål om praktisk erfaring har brugeren bekræftet Power BI, ABA/ABV og varmepumper. Konkrete varmepumpeopgaver, arbejdsgiver og tidsperiode er ikke oplyst.
+
+## Compliance og governance, bekræftet 05.12.2026
+- Har arbejdet med GDPR, privacy og regulatorisk compliance i samarbejde med juridiske eller andre faglige specialister.
+- Har anvendt eksisterende governance-rammer og fulgt op på dem. Konkrete rammer, arbejdsgivere og perioder er ikke oplyst.
+- Har ikke haft direkte ansvar for Code of Conduct eller whistleblowerordninger.
+- Har håndteret tilsyns- eller myndighedssager og rådgivet direktion eller seniorledelse om compliance- eller regulatoriske risici. Konkrete sager, myndigheder, arbejdsgivere og perioder er ikke oplyst. Politirelaterede sager er ikke særskilt bekræftet.
