@@ -8745,3 +8745,17 @@ blokering).
 
 **Begrænsning:** Opslaget er ikke hentet fra BASF's egen side. Løn og bonus er ikke angivet i opslaget. Dampkedler og RO-vandbehandling er brugt med Biofos og Black Utility-området som angivet i profil, uden at der er tilføjet ny periode eller arbejdsgiver.
 
+## idverde Drift A/S — Teamleder til grøn drift og renhold i København, hentet 04.12.2026
+
+**Kilder:**
+- Stillingsopslaget indsat af brugeren i chatten (Jobindex QuickApply). Ordrette udtryk står i `jd/Idverde_TeamlederGroenDriftRenhold_kultur.txt`. Ingen uafhængig kilde er hentet (idverde-hjemmesiden blev ikke undersøgt i denne runde).
+
+1. **Mission/formål:** plejer og vedligeholder grønne områder og udearealer for kommuner, virksomheder og boligforeninger (opslaget).
+2. **Værdier og ledelse:** "Hos os lægger vi vægt på faglighed, sikkerhed og godt samarbejde." Tæt sparring med nærmeste leder, Julia, produktionsleder.
+3. **Sprogtone:** dansk, varm og direkte; "du" til ansøgeren, "vi" om idverde.
+4. **Egne begreber:** planlægning, kundedialog, opfølgning, lokationerne, driftsmøde, egenkontrol, ekstraopgaver, samarbejdspartnere.
+5. **Kontrakt:** driften er en kontrakt med Københavns Kommune. Driftsmøder med kunden hver 14. dag ude på lokationerne.
+
+**Konsekvens for dokumentet:** Følgebrevet tager udgangspunkt i konsekvensen, når planen ændrer sig, og de tre opgaver, der skal lykkes samtidig (plan, kontraktkrav, henvendelser fra kommunen). Det siger ærligt, at U-ling og grøn drift og renhold ikke er dokumenteret.
+
+**Begrænsning:** Opslaget er den eneste kilde. Løn, ansættelsesform og arbejdstider er ikke angivet. Der er ingen oplysning om antal medarbejdere i teamet.
