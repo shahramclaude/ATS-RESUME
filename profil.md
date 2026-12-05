@@ -91,3 +91,7 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Har anvendt eksisterende governance-rammer og fulgt op på dem. Konkrete rammer, arbejdsgivere og perioder er ikke oplyst.
 - Har ikke haft direkte ansvar for Code of Conduct eller whistleblowerordninger.
 - Har håndteret tilsyns- eller myndighedssager og rådgivet direktion eller seniorledelse om compliance- eller regulatoriske risici. Konkrete sager, myndigheder, arbejdsgivere og perioder er ikke oplyst. Politirelaterede sager er ikke særskilt bekræftet.
+
+## BIM og el-design til datacentre, bekræftet 05.12.2026
+- Har praktisk erfaring med BIM og Revit. Konkrete opgaver, projekter, arbejdsgivere og perioder er ikke oplyst. Bekræftelsen erstatter den ældre oplysning i master-CV'et om, at BIM/Revit er ukendt.
+- Har direkte erfaring med elektrisk design for datacentre, herunder forberedelse eller ledelse af designarbejde. Den præcise rolle, leverancer, anlæg, arbejdsgivere og perioder er ikke oplyst og må ikke antages.
