@@ -98,3 +98,8 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 
 ## ICT-løsningssalg, bekræftet 05.12.2026
 - Til WaveTels Graduate ICT Solution Sales Specialist-stilling ønsker brugeren at blive præsenteret ærligt som erfaren kandidat, der søger et nyt spor inden for ICT-løsningssalg, ikke som nyuddannet. Bekræftelsen gælder denne stilling.
+
+## NOV Plant Projects, bekræftet 05.12.2026
+- Har personligt gennemgået leverandørers elektriske design, tekniske specifikationer og dokumentation for industrielt udstyr. Konkrete projekter, leverandører, arbejdsgivere og perioder er ikke oplyst.
+- Har direkte erfaring med Smart Factory-initiativer og datadrevet rodårsagsanalyse samt produktion af udstyr til tung industri eller offshore. De konkrete aktiviteter, projekter, arbejdsgivere og perioder er ikke oplyst; det er ikke præciseret, om erfaringen omfatter begge produktionstyper.
+- Til NOV-stillingen er arbejdssted i Kalundborg og projektrejser til Brasilien acceptable. Dette er en stillingsspecifik bekræftelse.
