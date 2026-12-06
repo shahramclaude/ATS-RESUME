@@ -103,3 +103,8 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Har personligt gennemgået leverandørers elektriske design, tekniske specifikationer og dokumentation for industrielt udstyr. Konkrete projekter, leverandører, arbejdsgivere og perioder er ikke oplyst.
 - Har direkte erfaring med Smart Factory-initiativer og datadrevet rodårsagsanalyse samt produktion af udstyr til tung industri eller offshore. De konkrete aktiviteter, projekter, arbejdsgivere og perioder er ikke oplyst; det er ikke præciseret, om erfaringen omfatter begge produktionstyper.
 - Til NOV-stillingen er arbejdssted i Kalundborg og projektrejser til Brasilien acceptable. Dette er en stillingsspecifik bekræftelse.
+
+## NOV Test Engineer 43097, bekræftet 05.12.2026
+- Har personligt udført opsætning af instrumentering og kalibrering af måleudstyr samt udarbejdet eller fulgt inspektions- og testplaner (ITP). Specifikke instrumenter, kalibreringsomfang, projekter, arbejdsgivere og perioder er ikke oplyst.
+- Har praktisk erfaring med højtrykssystemer eller højtrykstest samt praktisk anvendelse af styrkelære og faststofmekanik, herunder fortolkning af målinger. Medier, trykniveauer, konkrete opgaver og projekter er ikke oplyst.
+- Har personligt ledet mellem- eller fuldskala produktkvalifikationstests og arbejdet med test af fleksible rør eller inden for olie og gas. Produkter, testtype, ansvar, projekter og arbejdsgivere er ikke specificeret; det er ikke afklaret, om begge industrikontekster er dækket, eller om testene var fleksible rør som NOVs.
