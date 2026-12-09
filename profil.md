@@ -112,3 +112,7 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 ## Metro Service, Sektorchef for Infrastruktur, bekræftet 05.12.2026
 - Har praktisk erfaring med både PSIS og IT/OT. Konkrete systemer, opgaver, anlæg, arbejdsgivere og perioder er ikke oplyst og må ikke antages.
 - Til Metro Service-stillingen kan brugeren indimellem arbejde om aftenen og natten, fortrinsvis på hverdage. Bekræftelsen gælder denne stilling.
+
+## Kødbyens Maskincentral og Svømmebadsteknik, bekræftet 05.12.2026
+- Har arbejdet med drift, vedligehold eller projekter i fredede eller bevaringsværdige bygninger. Det er ikke specificeret hvilke opgaver, bygninger, arbejdsgivere eller perioder erfaringen omfatter, eller om begge bygningstyper er dækket.
+- Til stillingen som sektionsleder ved Kødbyens Maskincentral og Svømmebadsteknik passer tiltrædelse 1. marts 2027. Bekræftelsen gælder denne stilling.
