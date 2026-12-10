@@ -116,3 +116,8 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 ## Kødbyens Maskincentral og Svømmebadsteknik, bekræftet 05.12.2026
 - Har arbejdet med drift, vedligehold eller projekter i fredede eller bevaringsværdige bygninger. Det er ikke specificeret hvilke opgaver, bygninger, arbejdsgivere eller perioder erfaringen omfatter, eller om begge bygningstyper er dækket.
 - Til stillingen som sektionsleder ved Kødbyens Maskincentral og Svømmebadsteknik passer tiltrædelse 1. marts 2027. Bekræftelsen gælder denne stilling.
+
+## Permanent fokus på ledelse i ansøgninger og CV, 05.12.2026
+- Brugeren ønsker permanent, at fremtidige ansøgninger og CV'er, uanset stilling, primært fokuserer på hans ledelseskompetencer og -kvalifikationer som konkrete redskaber til at løse stillingens opgaver og udfordringer.
+- Fremhæv, hvor relevant, hvordan han samler og koordinerer teknikere, ingeniører og andre fagligheder, praktiserer indirekte ledelse og matrixledelse, motiverer medarbejdere, håndterer tekniske problemer og samarbejds- eller personalekonflikter samt forbedrer tekniske løsninger, arbejdsgange og økonomi.
+- Tilpas ledelsesvinklen til stillingens faktiske mandat og opgaver. Opfind ikke personaleansvar, arbejdsgivere, resultater eller konkrete erfaringer, og fremstil forslag som forslag frem for dokumenterede resultater.
