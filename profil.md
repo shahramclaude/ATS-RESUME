@@ -124,3 +124,8 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Brugeren ønsker desuden permanent grundige og stillingsrelevante beskrivelser af, hvordan han leder og samler teknikere og ingeniører, motiverer medarbejdere og løser tekniske og personalemæssige problemer og konflikter. Ledelsesformen tilpasses stillingens mandat, også hvor der er tale om koordinering uden personaleansvar.
 - Forklar konkret, hvordan relevante og dokumenterede værktøjer kan bruges til at analysere og optimere eksisterende og nye tekniske projekter, anlæg og installationer, forbedre effektivitet og økonomi, reducere CO2-udledning og styrke bæredygtighed. Beskriv årsagssammenhænge og relevant opfølgning; tilpas forslag til den enkelte arbejdsgiver og rolle.
 - Præsenter foreslåede tiltag og potentielle gevinster som forslag og muligheder, ikke som allerede opnåede resultater eller garanterede besparelser. Opfind ikke specifik værktøjserfaring, CO2-tal, resultater eller personaleansvar.
+
+## Højspændingskabler og anlægsprojekter, brugerbekræftet
+- Har delvis erfaring med detailprojektering af højspændingskabeltracéer mellem stationer. De konkrete dele, projekter, ansvar, spændingsniveauer, arbejdsgivere og perioder er ikke specificeret; påstå ikke selvstændigt ansvar for hele tracéet.
+- Har haft direkte kontakt med lodsejere i anlægsprojekter. Konkrete opgaver, projekter, arbejdsgivere og perioder er ikke oplyst.
+- Har selv indkøbt materiel og forhandlet entreprenørydelser til højspændings- eller kabelprojekter. Det er ikke afklaret, om erfaringen omfatter begge projekttyper; konkrete projekter, ansvar, arbejdsgivere og perioder er ikke oplyst.
