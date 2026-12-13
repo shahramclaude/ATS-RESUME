@@ -129,3 +129,11 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Har delvis erfaring med detailprojektering af højspændingskabeltracéer mellem stationer. De konkrete dele, projekter, ansvar, spændingsniveauer, arbejdsgivere og perioder er ikke specificeret; påstå ikke selvstændigt ansvar for hele tracéet.
 - Har haft direkte kontakt med lodsejere i anlægsprojekter. Konkrete opgaver, projekter, arbejdsgivere og perioder er ikke oplyst.
 - Har selv indkøbt materiel og forhandlet entreprenørydelser til højspændings- eller kabelprojekter. Det er ikke afklaret, om erfaringen omfatter begge projekttyper; konkrete projekter, ansvar, arbejdsgivere og perioder er ikke oplyst.
+
+## Permanent job- og arbejdsgiverfokus i ansøgning og CV
+- Brugeren ønsker, at alle fremtidige ansøgninger og CV'er tager udgangspunkt i stillingens opgaver, arbejdsgiverens mission, organisationens mål og konkrete behov, frem for kandidatcentreret selvbeskrivelse eller påstande om personlige egenskaber.
+- Undersøg virksomhedens kultur, værdier, mission og behov, og tilpas sprog og tone til den enkelte organisation. Anvend kreative, progressive og varierede tilgange; undgå at genbruge samme sproglige format på tværs af ansøgninger.
+- Gennemgå alle stillingsopslagets krav, forventninger, kompetencer og ansvarsområder systematisk og dæk dem grundigt i ansøgning og CV, hvor det er relevant. Skeln klart mellem dokumenteret erfaring, overførbare kompetencer, mangler og foreslåede løsninger; ingen krav eller kvalifikationer må opfindes.
+- Forklar hvordan verificerede erfaringer og kompetencer konkret kan omsættes til løsninger på arbejdsgiverens opgaver, forbedret performance og resultater. Omtal kun målbare resultater som opnåede, når de er verificerede, og angiv ellers målemetode og mulige gevinster uden garantier.
+- Anvend fortsat det permanente ledelsesfokus ovenfor: samling og koordinering af tekniske fagligheder, motivation, teknisk og personalemæssig konflikthåndtering samt konkrete, stillingsrelevante metoder til effektivisering, økonomi, CO2-reduktion og bæredygtighed. Tilpas altid ledelsesformen til rollens faktiske mandat.
+- Målet er at styrke mulighederne for en samtale; en invitation kan ikke garanteres. CV'et skal fortsat indeholde præcise og verificerbare oplysninger om ansættelser, uddannelser og kompetencer.
