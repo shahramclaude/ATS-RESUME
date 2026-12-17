@@ -8832,3 +8832,55 @@ energimærkning/Entolabs er brugerens ja-bekræftelser, ikke tidligere dokumente
 **Skrivetalje:** brev-side 1: åbning **G** (spørgsmålet) + struktur **Før/efter** (teamet i dag vs. om 12 måneder,
 punkt for punkt). Register "Energi og ejendomsrådgivning" (style_guard mod #484: Valideret produktion (GMP), D,
 Teserne).
+## WSP — Projektleder/Projektchef til Forsyning og Anlægsteknik, Høje Taastrup (research 16.12.2026)
+
+**Stilling:** Transport & Infrastructure · Taastrup · Hybrid. Afdelingen **Forsyning og Anlægsteknik**
+(teknisk rådgivning og projektledelse): regn- og spildevand, klimatilpasning og skybrudssikring,
+separatkloakering, byggemodning og tekniske anlæg, anlægsprojekter i både by og åbent land. Tværfaglige
+teams med kolleger inden for infrastruktur, miljø og plan, arbejdsmiljø, jord- og grundvand, geoteknik og
+hydraulik; adgang til specialistydelser fra hele WSP nationalt og internationalt. Kontakt: **Afdelingschef
+Mads Rude, +45 53 77 85 31, mads.rude@wsp.com**. **Løbende samtaler** (ansøg via WSPs ansøgningsportal,
+CV + motiveret ansøgning). Ingen frist angivet. [kilde: opslaget 16.12.2026]
+
+**Team-tal fra parallelle WSP-opslag samme afdeling (brug med omtanke, ikke citeret i dokumentet som
+opslagets egne tal):** "Forsyning og Anlægsteknik Øst" i Taastrup med **ca. 40 kollegaer** (Senioringeniør
+til afløb og klimatilpasning, teamtailor); en anden anlægsgruppe med ca. 25 kollegaer i et fagligt fællesskab
+på 150+ med klimatilpasning og forsyning; T&I-divisionen i Danmark **ca. 120 kollegaer**. Kultur i
+afdelingen: faglig sparring, humor, stærkt fællesskab, "vi lærer af hinanden, vi deler viden", åbent og
+humoristisk kontormiljø, frihed under ansvar. [kilde: wspdenmark.teamtailor.com opslag]
+
+**Opslagets kerne (temaer, paraphrase):** ansvar for forsynings- og anlægsprojekter; planlægge, styre og
+gennemføre effektivt; solide resultater både teknisk og økonomisk; overordnet ansvarlig i tværfaglige
+teams; styring af økonomi, kontrakter, risici og ændringer; tæt kundedialog om scope, målsætninger,
+fremdrift og prioriteringer; forventningsafstemning og forankring; opfølgning på kvalitet, tid og økonomi;
+synlig repræsentant for WSP og langsigtede kunderelationer; teknisk uddannelse som ingeniør eller
+tilsvarende; erfaring med projektledelse inden for forsyning, anlæg, klima eller infrastruktur; økonomi-
+og aftalestyring i komplekse projekter; klar og tillidsvækkende kommunikation; struktureret beslutninger
+med overblik; ledelsesmæssigt mindset og ansvar for både projekt og mennesker.
+
+**WSP (virksomhed og kultur, genbrug fra INTEL-sektion 05.11.2026 + opslaget):** en af verdens førende
+rådgivningsvirksomheder inden for ingeniørarbejde, naturvidenskab og infrastrukturløsninger; **50+ lande,
+ca. 85.000 medarbejdere (Visioneers)**, børsnoteret på Toronto Stock Exchange (TSX: WSP). Innovationsprogram
+**"Future Ready"** (klima, samfund, teknologi, ressourcer). Værdier: "guided by what's right", integritet,
+inklusion, health and safety, bæredygtighed; **"vi når længst sammen"**; lokal tilstedeværelse + globalt
+vidensnetværk; "fremtidssikre vores byer, natur og miljø". Platforme: **WSP Learns** og **WSP Cornerstone**.
+Personalegoder: fleksibilitet, buddy fra start, personaleforeninger, kantine med to-go, massageordning,
+pension, sundhedsforsikring, aktiekøbsprogram, gratis parkering. Divisionen T&I leverer planlægning,
+teknisk design, ingeniørarbejde samt program- og projektledelse; "one-stop shop" eller enkelt-disciplin.
+[wsp.com/da-dk/hubs/transport-og-infrastruktur, hentet 16.12.2026]
+
+**Match fra profil.md (bekræftet, må bruges):** direkte erfaring med **regn-, spildevands- og
+klimatilpasnings-/skybrudsprojekter** (ud over 4,5 års 24/7 spildevandsdrift hos Biofos/Lynetten);
+**miljøvurderinger (VVM/miljøtilladelser)** og politiske beslutningsprocesser; **styring af eksterne
+rådgivere (ABR 18)**, ledelse og udvikling af projektledere, **formandskab/ledelse af styregrupper**;
+ISO 14001/45001, HAZID/FMEA/HAZOP/FTA. **Afgrænsninger (må ikke påstås):** ikke selvstændig erfaring med
+offentlige EU-udbud/forsyningsvirksomhedsdirektivet; ikke direkte samarbejde med ejendoms-/byudviklere;
+forsyningstid ærligt = 4,5 år Biofos + 20+ års samlet anlægs-, teknik- og projektledelse.
+
+**Ærlighedsblok (i dokumentet som bro, ikke som forbehold):** rådgivende rolle over for forsynings-
+virksomheder/kommuner er ny sammenlignet med entreprenør-/driftssiden; EU-udbud/fristen ikke påstået;
+separatkloakering/byggemodning/hydraulik afhænger af brugerens ja-svar (samlet ja/nej-liste 16.12.2026).
+
+**Skrivetalje:** brev-side 1: åbning **B** (negation-maximen) + struktur **Beslutningskæden** (én
+beslutning fra udløser til konsekvens). Register "Forsyning og anlægsteknik" (style_guard mod #485:
+Energi og ejendomsrådgivning, G, Før/efter).
