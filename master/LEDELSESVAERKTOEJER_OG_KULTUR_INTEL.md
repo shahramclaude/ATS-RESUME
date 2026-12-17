@@ -8759,3 +8759,27 @@ blokering).
 **Konsekvens for dokumentet:** Følgebrevet tager udgangspunkt i konsekvensen, når planen ændrer sig, og de tre opgaver, der skal lykkes samtidig (plan, kontraktkrav, henvendelser fra kommunen). Det siger ærligt, at U-ling og grøn drift og renhold ikke er dokumenteret.
 
 **Begrænsning:** Opslaget er den eneste kilde. Løn, ansættelsesform og arbejdstider er ikke angivet. Der er ingen oplysning om antal medarbejdere i teamet.
+
+## Andreasen & Elmgaard A/S (A&E) — Engineering Responsible, pharma-projekter hos kunderne, hentet 16.12.2026
+
+**Kilder:**
+- Stillingsopslaget "Engineering Responsible" fra A&E's egen side: https://www.aoge.dk/jobkarriere/ledige-stillinger/engineering-responsible/ (læst 16.12.2026). Ordrette udtryk står i `jd/AndreasenElmgaard_EngineeringResponsible_kultur.txt`.
+- Om os: https://www.aoge.dk/om-os/ (læst 16.12.2026).
+- Historie: https://www.aoge.dk/om-andreasen-elmgaard/laes-mere/ae-historie/ (læst 16.12.2026).
+- Projektledelse: https://www.aoge.dk/konsulentydelser/projektledelse/ (læst 16.12.2026).
+- IT/Automation: https://www.aoge.dk/konsulentydelser/itautomation/ (læst 16.12.2026).
+- Clean Utilities: https://www.aoge.dk/konsulentydelser/clean-utilities/ (læst 16.12.2026).
+- At arbejde hos os: https://www.aoge.dk/jobkarriere/at-arbejde-hos-ae/info/ (læst 16.12.2026).
+- Brian Andreasen (COO, Partner, kontaktperson): https://www.aoge.dk/om-os/brian-andreasen/ (læst 16.12.2026).
+- Artikel "Sterile faciliteter": https://www.aoge.dk/artikler/clean-utility/sterile-faciliteter/ (læst 16.12.2026).
+
+1. **Mission/formål:** rådgivende ingeniørhus siden 2000 for Pharma-, Biotek- og Medicoindustrien, "for at sikre høj produktkvalitet ved efterlevelse af God Ingeniørpraksis og God Produktionspraksis (GxP)". Konsulenterne leverer som "ad hoc ingeniørafdeling" for kunderne (aoge.dk/om-os).
+2. **Værdier og ledelse:** værdigrundlaget er Respekt, Troværdighed, Tillid ("Vi er ordholdne", "frihed under ansvar"). Kultur: "flad struktur, hvor alle taler med alle", uformel og humoristisk omgangtone, "høj faglighed, gensidig respekt og tillid" (aoge.dk/at-arbejde-hos-ae).
+3. **Sprogtone:** dansk, du-form til ansøgeren, vi om huset; fagligt præcis uden jargon. Brian Andreasens signatur: "Det er en disciplin at kunne tale R&D´sk og oversætte til Produktion´sk" (aoge.dk/brian-andreasen).
+4. **Egne begreber:** teknisk sammenhæng, teknisk samlingspunkt, overordnet tekniske ansvar, overdragelse til drift, korte beslutningsveje, God Ingeniørpraksis/GxP, ad hoc ingeniørafdeling, Clean Utilities, rengøringsvalidering.
+5. **Team og kontakt:** kontakt er COO Brian Andreasen (bra@aoge.dk, 2819 4662), elektriker + B.sc.elec.eng, 20+ år i pharma med spidskompetence i conceptual/basic design. Ansøgning til nyhos@aoge.dk, løbende samtaler. Huset: ca. 40+ medarbejdere, Generatorvej 8c, 2860 Søborg. Godkendt leverandør til Novo Nordisk, Leo Pharma, Lundbeck, Xellia, Coloplast. ISO 9001/14001. Medlem af ISPE, EHEDG, medicoindustrien.
+6. **Aktuelt pres/pulver:** branchen arbejder med revideret EU GMP Annex 15, audit trail/21 CFR part 11 og serialisering (A&E's egne artikler); kunderne bygger og ombygger under skærpt dokumentationskrav. A&E kalder sig selv "en vidensbaseret virksomhed ... stolte af altid at være up to date med regler og lovgivning".
+
+**Konsekvens for dokumentet:** brevet bygges omkring den tekniske sammenhæng på tværs af fem fagområder og designfasens dokumentmaskine (URS → P&ID → FAT/SAT → IQ/OQ → overdragelse), skrevet i A&E's eget sprog (GxP, samlingspunkt, korte beslutningsveje). Brian Andreasen er modtager: han taler begge sprog, så brevet viser både R&D-siden og produktionssiden. Ingen konsulentjargon; huset sælger faglighed, ikke metodepapirer.
+
+**Begrænsning:** opslaget er det primære. Ingen opslagstal (løn, antal projekter, teamstørrelse hos kunden) findes. Kendskab til ABB 800xA/Siemens S7-1500 er "en fordel" i opslaget og ikke dokumenteret i kandidatens filer — afklaret med bruger før byg.
