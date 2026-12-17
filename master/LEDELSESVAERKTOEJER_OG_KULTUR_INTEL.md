@@ -8783,3 +8783,52 @@ blokering).
 **Konsekvens for dokumentet:** brevet bygges omkring den tekniske sammenhæng på tværs af fem fagområder og designfasens dokumentmaskine (URS → P&ID → FAT/SAT → IQ/OQ → overdragelse), skrevet i A&E's eget sprog (GxP, samlingspunkt, korte beslutningsveje). Brian Andreasen er modtager: han taler begge sprog, så brevet viser både R&D-siden og produktionssiden. Ingen konsulentjargon; huset sælger faglighed, ikke metodepapirer.
 
 **Begrænsning:** opslaget er det primære. Ingen opslagstal (løn, antal projekter, teamstørrelse hos kunden) findes. Kendskab til ABB 800xA/Siemens S7-1500 er "en fordel" i opslaget og ikke dokumenteret i kandidatens filer — afklaret med bruger før byg.
+## Newsec — Team Lead, Energy Management, Property Asset Management, Kongens Lyngby (research 16.12.2026)
+
+**Stilling:** https://career.newsec.dk/jobs/8900334-team-lead-energy-management (hentet 16.12.2026). Teamleder for
+**Energy Management** i **ESG-området**, PAM, Kongens Lyngby (Lyngby Hovedgade 4 / Lyngbyhus). **Syv ESG- og
+energikonsulenter** med forskellige baggrunde og erfaringstrin; teamet arbejder med energioptimering, bæredygtighed og
+ESG-relaterede løsninger til kundernes ejendomsporteføljer. Kontakt: **Sine Kallesteup Sørensen**
+(sine.soerensen@newsec.dk). **Løbende ansøgninger; samtaler i januar**; juleferie 18.12–4.1 (lang svartid).
+
+**Opslagets kerne (temaer, paraphrase):** dagligt personaleansvar · skabe retning, motivation og trivsel ·
+prioritere opgaver og ressourcer med kvalitet til aftalt tid · faglig sparring og videndeling · kunderelationer,
+nye muligheder, forretningsudvikling · struktur/processer/arbejdsgange · samarbejde på tværs af forretningsområder ·
+overblik og beslutninger · kommerciel forståelse · klare kommunikation af komplekse problemstillinger ·
+"skabe resultater gennem andre" er afgørende; man behøver ikke være ekspert i alle teamets fagområder.
+
+**Teamets fagværktøjer (fra Newsecs egne opslag i samme team, career.newsec.dk):** energistyring i **Entolabs**,
+analyse af **CTS-systemer**, energigennemgange af bygninger, **DGNB-drift** og certificeringsprocesser, indeklima i
+IDA ICE, dataanalyse af energiforbrug, konkrete energibesparelser på baggrund af data. [kilde: career.newsec.dk
+/jobs/7555224-consultant-til-energy-management og /jobs/7555176-sustainability-consultant-til-energy-management]
+
+**Bruger-bekræftelser (ja, 16.12.2026):** energimærkning og energigennemgange · DGNB/anden bæredygtigheds-
+certificering · ESG-rapportering/CSRD/ESG-platform · Entolabs-lignende energistyring og CTS-analyse i ejendomme.
+Alle fire må påstås i brev/CV/matrix.
+
+**Virksomhed og kultur:**
+- **Vision: "Transforming real estate, and beyond"** med tre søjler: **Engaging people**, **Embracing tomorrow**,
+  **Expanding knowledge** (newsec.dk/om-os/vores-vision-vaerdier-og-brand, hentet 16.12.2026). Dansk visionformulering
+  i ledelsesberetningen: "den foretrukne strategiske partner for vores kunder" samt ledende aktør i det danske marked.
+- **Nordens største ejendomsadministrator** (opslaget); PAM + Advisory i DK; pan-skandinavisk (DK/SE/NO/FI/Baltikum).
+  Grundlagt 1994, partner-ejet, ca. 2.700 medarbejdere, EUR 37 mia. under management (se også INTEL §43).
+- **Kultur (afdelingssiden career.newsec.dk/departments/property-asset-management):** "fordomsfrit miljø på tværs af
+  forskellige fagligheder", faglig/personlig udvikling, årlige medarbejdersamtaler, medarbejderundersøgelser,
+  introduktionsprogram + "Newsec-dag", kantine, personale-/kunstforening. Kongens Lyngby-siden: "frihed under ansvar".
+- **Kunden i centrum** og tilfredse engagerede medarbejdere → tilfredse kunder (årsrapport). Global Compact-medlem.
+- **Vækstagenda 2026:** Projektstyring og ESG-rådgivning er centrale vækstdrivere; efterspørgsel efter ombygning,
+  energieffektivisering og grøn omstilling. Egen **ESG-platform** til styring af CO2-udledning (idriftsat).
+- **Referencecase (newsec.dk insights):** Dades portefølje, ca. **120 ejendomme, ~25 mia. kr. i ejendomsværdi**:
+  energioptimering (ventilation, solceller, facade/tag), mål om energimærke B+, beslutninger på **realtidsdata**;
+  EU Green Deal/taksonomi. Head of Projects & ESG: Dan Landt.
+- **Strategisk retning (ledelsesberetning):** fra klassisk administrator til full-service partner med datadrevne
+  dashboards og automatiserede rapporter (se INTEL §43 — samme agenda som Power BI/Python-kompetencen).
+
+**Matchgrænser (ærligt):** ikke arbejdet i et kommercielt ejendomsforvaltningsselskab med investorkunder før;
+ledelse af specialister dokumenteres via 5 elektrikere+3 lærlinge, 14 mand (Ventek), 25 specialister (Novo),
+12 (ARJ) og matrixledelse (Data Power), ikke som fast konsulentteamleder; UNIK4 ikke relevant her; DGNB/ESG/
+energimærkning/Entolabs er brugerens ja-bekræftelser, ikke tidligere dokumenteret i master-CV.
+
+**Skrivetalje:** brev-side 1: åbning **G** (spørgsmålet) + struktur **Før/efter** (teamet i dag vs. om 12 måneder,
+punkt for punkt). Register "Energi og ejendomsrådgivning" (style_guard mod #484: Valideret produktion (GMP), D,
+Teserne).
