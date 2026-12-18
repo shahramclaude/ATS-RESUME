@@ -8884,3 +8884,60 @@ separatkloakering/byggemodning/hydraulik afhænger af brugerens ja-svar (samlet 
 **Skrivetalje:** brev-side 1: åbning **B** (negation-maximen) + struktur **Beslutningskæden** (én
 beslutning fra udløser til konsekvens). Register "Forsyning og anlægsteknik" (style_guard mod #485:
 Energi og ejendomsrådgivning, G, Før/efter).
+## Bravida — Afdelingsleder til Infra Entreprise, Brøndby (research 16.12.2026)
+
+**Stilling:** https://web103.reachmee.com/ext/I003/475/main?site=30&...rmjob=12049 (Bravida, hentet
+16.12.2026). **Ny stilling** i afdeling **747 Infra Entreprise**, base **Brøndby**, dele af tiden ude på
+projekter over hele landet; medarbejdere i Jylland → løbende ture over **Storebælt**; normal arbejdstid,
+men **sporspærringer** kan i sjældne tilfælde betyde weekendarbejde. **Kontakt: Afdelingschef Jesper
+Kloster-Lund, +45 25 25 15 62.** **Samtaler løbende; pga. jul/nytår inviteres først til samtale i januar
+2027.** Ansøgning via Bravidas system (reachmee).
+
+**Afdelingen:** arbejder med **større entrepriseopgaver** — **banetekniske anlæg, store kabelanlæg og
+ladeinfrastruktur, ofte som totalentrepriser**; **primært fokus på jernbanen**, men ønsker at **brede sig
+til andre områder**; **i vækst med en solid projektportefølje foran sig**; samfundskritisk infrastruktur
+med **egne tekniske standarder og regelsæt**. Parallelle Bravida-opslag i samme miljø (Baneteknik/Bane
+Entreprise): kørestrøm/stærkstrøm/sikringsteknik, fag-, hoved- og totalentrepriser, natarbejde ved
+sporspærringer, "sammen når opgaven bliver komplekse", ærekærhed om samfundskritisk opgave.
+
+**Rollen:** nyoprettet **Afdelingsleder** — **overordnet driftsmæssigt ansvar for afdelingens projekter
+(fremdrift, økonomi, kvalitet og sikkerhed)** + **personaleansvar for ca. 8 medarbejdere** (projektledere,
+entrepriseledere); **nærmeste sparringspartner** teknisk og strategisk; **tæt sparringspartner for
+Afdelingschefen** om strategisk/kommerciel udvikling med **reel medindflydelse**; **processer, systemer og
+arbejdsgange**; **ressourceplanlægning og ét Bravida på tværs**; idéer til **forretningsudvikling**.
+
+**Kravprofil (temaer):** ledererfaring fra tunge entrepriser (anlæg/infrastruktur/el); el-teknisk baggrund
+(el-installatør, ingeniør eller maskinmester — fordel, ikke krav); **tung på entreprisestyring, gerne el-
+eller totalentrepriser**; drift + kommerciel forståelse/forretningssans; personaleledelse; struktur og
+systemer; nytænkende/initiativrig.
+
+**Bravidas egne rammer (fra opslaget og INTEL §10):** "En god bygning gør forskellen"; værdierne
+**engagement, ansvarlighed, enkelhed**; **"ét Bravida på tværs af fag, afdelinger og regioner"**; 13.000
+medarbejdere (3.000 i DK), 180+ byer, Nasdaq Stockholm, **klimaneutral værdikæde 2045**; "fællesskab også
+ud over arbejdstiden"; frihed under ansvar og stor tillid til fagligheden; **Beredskab/Banedanmark-
+køreledningsaftale ~300 mio. kr. (2025, 5 år + 2)** som bevis på banefokus [kilde: ritzau/pressemeddelelse
+14.11.2025 og bygtek.dk].
+
+**Match fra kilderne:** elautoriseret maskinmester LV/MV/HV = opfylder "maskinmester"-punktet; entreprisestyring
+fra ELOHVAC (kalkulation, AB 18, totalentreprise, underentreprenører, dækningsgrad, fuldt P&L); 11 samtidige
+anlægsprojekter (Ventek-Air, 14 mand); 37 CAPEX-projekter (Novo, 25 specialister, månedsrapportering);
+ledelse/udvikling af projektledere + styregruppeformandskab (profil-bekræftet); ladestandere bekræftet
+generelt (master linje 507: "flere af Fairpris-opslagets energiteknologier ... ladestandere" uden
+specifikker); struktur fra 5S/Standard Work/PDCA/KS; ét Bravida-lignende matrixledelse (Data Power).
+
+**Afgrænsninger (må ikke påstås):** **jernbaneprojekter/baneteknik = interesse, ikke erfaring** (DB Cargo-
+bekræftelse 2.12.2026: "jernbane/godstransport = interesse. Udelad"; Sweco: "Jernbaner ... nye projekttyper,
+ikke claims") — spørg bruger via ja/nej-liste; **jernbane-overenskomster = NEJ**; svensk = NEJ; specifikke
+ladeinfrastruktur-opgaver/model/arbejdssted ikke oplyst (kun generel bekræftelse). Ingen Bravida-afdeling
+kendes indefra ud over ansøgningsserien.
+
+**Bravida-serien (5. ansøgning):** #176 Afdelingschef Kalundborg (Entreprenør/C/Problemkatalog), #178
+VVS-serviceleder (Entreprenør-kundeservice/B/Før-efter), #181 Projektchef Brøndby (Kommerciel-
+forretningsmæssig/G/Målestokken), #247 Projekt Supporter Brøndby (Byggemødet/J/Dokumentrækken), EL-
+serviceleder Kalundborg. **Registre der IKKE må genbruges: Entreprenør, Entreprenør/kundeservice,
+Kommerciel-forretningsmæssig, Byggemødet.**
+
+**Skrivetalje:** brev-side 1: åbning **A** (placen: det afgørende møde ligger ikke på byggepladsen) +
+struktur **Ordlisten** (Bravidas egne begreber oversat til praksis: ét Bravida, samfundskritisk
+infrastruktur, frihed under ansvar, fællesskab). Register **"Drift og vækst"** (style_guard mod #486:
+Forsyning og anlægsteknik, B, Beslutningskæden → 3/3).
