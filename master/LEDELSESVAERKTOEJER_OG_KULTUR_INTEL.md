@@ -8941,3 +8941,77 @@ Kommerciel-forretningsmæssig, Byggemødet.**
 struktur **Ordlisten** (Bravidas egne begreber oversat til praksis: ét Bravida, samfundskritisk
 infrastruktur, frihed under ansvar, fællesskab). Register **"Drift og vækst"** (style_guard mod #486:
 Forsyning og anlægsteknik, B, Beslutningskæden → 3/3).
+## Bravida — Afdelingsleder til VVS-entreprise, Kalundborg (research 17-18.12.2026)
+
+**Stilling:** Moment Professionals på vegne af Bravida, job nr. **205272**, posted **17-12-2026**,
+frist **16-01-2027** (løbende evaluering, processen lukkes når rette kandidat er fundet). Type:
+permanent, full-time, Zealand/Kalundborg. **Kontakt: senior consultant Liv Skakfjord Magnussen,
+lism@moment.dk, 3163 8185** (fortroligt). Proces: samtaler hos Moment OG Bravida, relevante tests,
+referenceindhentning.
+
+**Rollen:** **ansvaret for Bravidas VVS-entreprise i Kalundborg**; **refererer til afdelingschefen
+for VVS-entreprise på Sjælland**; bygger **forretningen op i Vestsjælland med sit eget hold**.
+Afdelingen udfører **VVS-entrepriser for pharma- og industrikunder**; **store fabriksbyggerier**
+kræver **tæt koordinering med de øvrige bygge- og teknikfag**. Det udførende arbejde ligger hos
+**Bravidas egne montører under formænd og projektledere**. Leder **afdelingens projektchef og
+projektledere**; **ansvar for økonomi, kvalitet og ordentlighed på sagerne**; **ansætter selv sine
+faste kolleger**; **tæt på kunderne og med til at vinde nye opgaver i hele Vestsjælland** (stort
+marked ud over Kalundborg, **fx hospitalsbyggeri og infrastruktur**). **Regionsledelse i Brøndby**
+med afdelingschefer, der **ynder at sparre og udvikle sig som et hold**; **supportfunktion der kan
+træde til på sagerne**. Base = **kontoret i Kalundborg**, mulighed for også at have gang på
+**kontoret i Brøndby**. Bravida **udvikler talenter i forretningen** — rollen udvikles efter den
+forretning, man bygger.
+
+**Kravtemaer:** (1) erfaring som afdelingsleder/entreprisechef/projektchef i VVS-entreprise ELLER
+erfaren projektleder med VVS-baggrund klar til personaleledelse; (2) **VVS-faglig baggrund fx som
+maskinmester** (JD'ens eget punkt!), VVS-installatør, VVS- og energiteknolog eller ingeniør, eller
+faglighed bygget gennem projekter fra start til slut; (3) **kende VVS-overenskomsten og
+akkordarbejdet** og tale med montører, formænd og kunder **på deres præmisser**; (4) dansk, daglig
+gang i Kalundborg og Vestsjælland. **Ikke krævet:** formelt personaleansvar før ("det vigtigste er,
+at du er stærk i VVS-faget og har lyst og evne til at samle et hold"). **Fordele:** personale- og
+økonomiansvar, store komplekse VVS-entrepriser i pharma/industri, kunderelationer og vinde opgaver,
+bopæl Vestsjælland/køreafstand.
+
+**De fem ærer (adfærd):** gå forrest med energi · skabe overblik og styring, så problemerne ses før
+de vokser · sige det tidligt og bruge kollegerne i regionen · drive forretningen ordentligt og efter
+reglerne, også når det går stærkt · tiltrække dygtige folk og bygge et fast hold.
+
+**Bravida Kalundborg-kontekst (forskning):** Bravidas entrepriseafdeling i Kalundborg kører bl.a.
+**"et af Danmarks mest avancerede byggeprojekter"** — **pharma-entrepriser** (tidligere opslag:
+VVS-projektleder til "landets største og mest teknisk krævende pharma-projekter"; Projektchef til
+stort strategisk vigtigt pharma-projekt; VVS-projektledere til større/mellemstore VVS- og
+sprinklerentrepriser med base i Kalundborg, tidl. afdelingschef **Christian Dalby**). Tidligere
+tværfaglig Kalundborg-afd.: **entrepriser 15–50 mio. kr.** Samme kulturbase: 13.000/3.000 ansatte,
+klimaneutral 2045, "ét Bravida", 180+ byer.
+
+**Match fra kilderne:** **elautoriseret maskinmester** (opslaget nævner maskinmester som første
+VVS-faglig mulighed); **akkordarbejde bekræftet** 12.11.2026 (akkordbreve, opmåling, tildeling af
+akkord til sjak, regulering af mer-/mindrearbejde); **11 ventilationsentrepriser + 14 mand**
+(Ventek-Air) som nærmeste entreprise-ekko; **fuldt P&L, tilbud og dækningsgrad** (ELOHVAC);
+**pharma-miljø** (Novo Nordisk 37 CAPEX-projekter 2022-2024, GMP, nul kritiske fund);
+**bygge- og teknikfag-koordinering** (Novo: engineering, indkøb, anlæg + matrix);
+**pendling Måløv–Kalundborg i to år** (ca. 1 time hver vej, dokumenteret); personaleledelse (5+3,
+14 mand, 25 specialister); VVS-nær drift (pumper, rør, varme, HVAC fra Biofos + Novo).
+
+**Afgrænsninger (må ikke påstås):** **VVS-installatøruddannelse = NEJ** (altid ærligt; svaret er
+maskinmester + VVS-nær erfaring: varme, ventilation, køl, procesrør, bioanlæg, HVAC); **VVS-
+overenskomst = ukendt (spørg bruger)** — akkord JA, men selve overenskomsten (vilkår/satser/
+akkordbestemmelser) er ikke bekræftet; **VVS-entrepriser som udførende entreprenør i pharma/
+industri = ukendt (spørg bruger)**; **kunderelationer i Vestsjælland = ukendt (spørg bruger)** —
+egne kunder var København; **VVS-autorisation** findes ikke; **egenentreprise-skalering i
+koncern** = egne virksomheder, ikke en Bravida-afdeling. Bopæl Måløv (ikke Vestsjælland) —
+pendling dokumenteret i stedet.
+
+**Bravida-serien (6. ansøgning):** #162 Afdelingschef Kalundborg (C/Problemkatalog), #164
+VVS-serviceleder Kalundborg (B/Før-efter), EL-serviceleder Kalundborg, #181 Projektchef Brøndby
+(G/Målestokken), #247 Projekt Supporter Brøndby (J/Dokumentrækken), #487 Infra Entreprise
+(A/Ordlisten/Drift og vækst). **Registre der IKKE må genbruges: Entreprenør, Entreprenør/
+kundeservice, Kommerciel-forretningsmæssig, Byggemødet. Åbninger der IKKE må genbruges: C, B, G,
+J, A (seneste). Strukturer der IKKE må genbruges: Problemkataloget, Før/efter, Målestokken,
+Dokumentrækken, Ordlisten (seneste).**
+
+**Skrivetalje:** register **"Faget og holdet"**, åbning **E (tidsforskydningen: akkordafvigelsen
+ses i den uge, nogen så noget og ventede med at sige det)**, struktur **Fejltilstandene** (hvad der
+går galt i en VVS-entreprise-sag, og hvad der fanger det: projektøkonomien der glider · koordineringen
+mellem fagene på fabriksbyggeriet · montøren der venter med at sige det · kunden der først ser det i
+afleveringen · holdet der aldrig bliver fast). style_guard 3/3 mod #487.
