@@ -9015,3 +9015,80 @@ ses i den uge, nogen så noget og ventede med at sige det)**, struktur **Fejltil
 går galt i en VVS-entreprise-sag, og hvad der fanger det: projektøkonomien der glider · koordineringen
 mellem fagene på fabriksbyggeriet · montøren der venter med at sige det · kunden der først ser det i
 afleveringen · holdet der aldrig bliver fast). style_guard 3/3 mod #487.
+## Brd. Klee — Intern sælger med teamlederansvar, Albertslund (research 19.12.2026)
+
+**Stilling:** Profilpartners på vegne af Brd. Klee, "ansøg snarest", **løbende kandidater til
+samtale** (ingen frist; stillingsopslaget kan blive fjernet fra jobportaler, mens det stadig er aktivt
+på Profilpartners' hjemmeside). **Kontakt: Profilpartners, tlf. 43 43 40 60** (uforpligtende
+dialog). Arbejdssted **Albertslund** (Gadagervej 11). Løn: fast løn + pension; **fleksible
+arbejdstider og én ugentlig hjemmearbejdsdag**.
+
+**Virksomheden:** **Brd. Klee A/S** (CVR 46874412) = **Brd. Klee Handels- og
+Ingeniøraktieselskab**, grundlagt **1944** i en københavnsk baggård (maskinfabrikant Henning Klee +
+sønnerne Paul og Mogens), **i Albertslund siden 1967**, **børsnoteret på Københavns Fondsbørs siden
+1986** (NASDAQ OMX: Brd. Klee B), adm. direktør **Lars Ejnar Jensen** (siden 2008), datterselskaber i
+Taiwan og Kina, delejerskab af lokale elektromekaniske virksomheder, **80 års jubilæum i 2024**.
+**Ca. 170 medarbejdere i koncernen, ca. 70 på hovedkontoret i Albertslund.** En af Danmarks førende
+ingeniør- og handelsvirksomheder inden for **tekniske komponenter og løsninger til industrien**;
+stærke relationer til verdens førende producenter; kunder = **danske maskinbyggere og
+industrivirksomheder**. Brands/forhandlinger: **Stabilus og Hahn gasfjedre** (eget værksted:
+påfyldning af nitrogent, individuelle endestykker, dimensioneringshjælp), **Bonfiglioli**
+(gearmotorer, Excellent Service Team: bygning/ombygning af gear), **Hepco** skinnesystemer, **NSK**
+lejer, **Gates** remme, **Elesa+Ganter** greb, **Norma** spændebånd, **CP System** energikæder,
+**Ströter**, Tri-flow smøremidler. Egen produktion/værksted: gearmotorer bygges og males, tandremme
+skæres i bredder, greb samles, kæder klippes.
+
+**Rollen:** **Intern sælger med teamlederansvar** med reference til **divisionschefen** (opslaget:
+"ansvarlig for åbne transmissioner" — sandsynligvis transmissioner/transmissionsområdet; Klee sælger
+transmissionsløsninger). **Størstedelen af tiden = internt salg, resten = ledelsesopgaver.**
+Teamleder: **skabe struktur, prioritere, følge op på kundehenvendelser, tilbud og ordrer**; **daglig
+koordinering og bemandingsplanlægning**; **individuelle samtaler**; **faglig udvikling**; **på sigt
+indflydelse på teamsammensætningen**. **Den udvidede ledergruppe** = divisionschefer, øvrige
+teamledere, **salgschefen** og den **marketingansvarlige** → **optimere arbejdsgange og styrke
+samarbejdet på tværs**. **Primært produktområde gasfjedre**, ambition om bredt kendskab til øvrige
+områder. Rådgivning om **tekniske løsninger**, **tilbud**, opfølgning på **projekter**,
+**ordre- og leveringsspørgsmål**; tæt samarbejde med **eksterne sælgere og produktchefer**;
+**mersalg på tværs af produktområderne**; **kontakt med kunder på eget initiativ** (ændrede
+leveringstider, hjælp til projekter).
+
+**Digitalisering/AI (opslaget direkte):** "Brd. Klee arbejder målrettet med digitalisering og
+anvendelse af AI til automatisering af de mere rutineprægede opgaver. Det frigiver tid til teknisk
+rådgivning og personlig kundeservice." **Kandidatens AI-kort (CTO for AI-afdelingen, LLM-API'er,
+automatiserede arbejdsgange, 40 % løft) er det direkte match her.**
+
+**Egenskaber:** struktureret, ansvarsbevidst, **overblik med mange bolde i luften**; **gennemslags-
+kraft**, kommunikation, **følgeskab**, går forrest, tør træffe beslutninger, **udvikler medarbejdere
+og arbejdsgange**; **serviceminded, kommercielt orienteret**; samarbejde på tværs; idéer og
+løsningsforslag. **Erhvervserfaring:** internt salg (gerne tekniske produkter), teknisk forståelse,
+lyst til ny produktviden; måske teamleder/faglig ledelse af mindre team — **det afgørende er de
+personlige kompetencer og ambitioner for ledelsesansvar** i en operationel salgsfunktion.
+**Uddannelse:** åbne overfor ufaglærte og **maskinmester**, produktionsteknolog, industritekniker,
+kleinsmed, maskinarbejder m.v. **Sprog/IT:** flydende **dansk og engelsk**, ERP-fortrolig,
+digitale værktøjer; **Microsoft Dynamics 365 F&O** hos Klee.
+
+**Kultur (opslaget):** **korte beslutningsveje, høj faglighed og en uformel kultur**;
+**samarbejde, ansvarlighed og ordentlighed er en naturlig del af hverdagen**; **tydelig
+performancekultur** (medarbejdere, produktområder og forretning); **gode muligheder for såvel faglig
+som ledelsesmæssig udvikling**; bred kontaktflade; attraktiv lønpakke + pension, fleksible tider,
+ugentlig hjemmearbejdsdag.
+
+**Match fra kilderne:** **dansk teknisk B2B-salg siden 2017** (bekræftet 29.11.2026 via DI-Teknik /
+HydraSpecma: "arbejdet teknisk siden 2003 og solgt B2B i Danmark siden 2017"); **ledelse af salgs-
+eller KAM-team = praksis bekræftet** (uden arbejdsgiver/periode); **udbud og rammeaftaler prøvet på
+leverandørsiden**; tilbud, kalkulation, kundehenvendelser og mersalg fra egne virksomheder;
+**teamledelse dokumenteret** (5+3, 14 mand, 25 specialister); **AI/digitalisering = stærkeste
+kort**; **SAP daglig ERP-bruger siden 2017**; **maskinmester = JD'ens eget uddannelsespunkt**;
+dansk og engelsk professionelt; **struktur/overblik** fra tavlemøder og dashboards.
+
+**Afgrænsninger (må ikke påstås):** **internt salg som titel/funktion = spørg bruger** (B2B-salg
+siden 2017 er bekræftet, men "internt salg" er en bestemt kontorfunktion); **Microsoft Dynamics
+365 F&O = ikke prøvet** (kun Business Central er bekræftet som "SAP-overført, aldrig påstå BC-
+erfaring" — F&O er et andet system end BC; skriv ærligt: SAP er sproget); **gasfjedre/komponenter =
+ny viden** (ingen påstand); **ingen tidligere Klee- eller grossisterfaring**; teamstørrelse i det
+konkrete team = ukendt. Albertslund som arbejdssted = spørg/afklar (Måløv-nær, pendling
+dokumenteret som mønster).
+
+**Format:** Dansk masterdesign, 4 sider. **Register "Rådgivning og rytme", åbning N (historien:
+1944/baggården vendt til det operative spørgsmål), struktur Snitfladerne (kunden · de eksterne
+sælgere · produktcheferne · teamet · ledergruppen).** style_guard 3/3 mod #488. Ingen tidligere
+Klee-ansøgning i serien.
