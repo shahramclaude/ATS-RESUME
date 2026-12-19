@@ -33,7 +33,7 @@ from docx.oxml import OxmlElement
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'output',
-                   'Shahram_Ajloo_BrdKlee_InterntSalgTeamleder.docx')
+                   'Shahram_Ajloo_BrdKlee_InterntSalgTeamleder_v2.docx')
 
 NAVY = RGBColor(0x1F, 0x38, 0x64)
 DARK = RGBColor(0x1A, 0x1A, 0x1A)
@@ -47,7 +47,7 @@ assert len(KRAV) == 16, len(KRAV)
 # --------------------------------------------------------------- side 1: brev
 # aabning N + struktur Snitfladerne (fem snitflader)
 LETTER = [
-    ("p", "Grundlagt i en baggård i København i 1944, i Albertslund siden 1967 og børsnoteret på Københavns Fondsbørs siden 1986 har Brd. Klee bygget sin forretning på at kende produkt og kunde, før det bliver nødvendigt. Nu søges en intern sælger med teamlederansvar, der med reference til divisionschefen kan skabe struktur, prioritere de daglige arbejdsopgaver og holde styr på kundehenvendelser, tilbud og ordrer i en hverdag, hvor korte beslutningsveje gør opfølgningen til forskellen. Jeg søger stillingen, fordi de tre spor, I beskriver, mødes i samme profil: teknisk forståelse fra maskinmesteruddannelsen, internt salg med rådgivning og tilbud som daglig arbejdsgang og dokumenteret ledelse af salgsteams."),
+    ("p", "Grundlagt i en baggård i København i 1944, i Albertslund siden 1967 og børsnoteret på Københavns Fondsbørs siden 1986 har Brd. Klee bygget sin forretning på at kende produkt og kunde, før det bliver nødvendigt. Nu søges en intern sælger med teamlederansvar, der med reference til divisionschefen kan skabe struktur, prioritere de daglige arbejdsopgaver og holde styr på kundehenvendelser, tilbud og ordrer i en hverdag, hvor korte beslutningsveje gør opfølgningen til forskellen. Jeg søger stillingen, fordi de tre spor, I beskriver, mødes i samme profil: elautoriseret maskinmester med teknisk forståelse fra el- og maskinteknik, internt salg med rådgivning og tilbud som daglig arbejdsgang og dokumenteret ledelse af salgsteams."),
     ("h2", "Snitfladerne"),
     ("h3", "Snitfladen kunden"),
     ("p", "Internt salg er den funktion, jeg har haft mit daglige virke i siden 2017, og rytmen er kendt: en kunde ringer med et spørgsmål om en teknisk løsning, tilbuddet bygges fra kalkulation til kontrakt, ordren følges til levering, og opfølgningen ligger som en aftale, der bliver holdt. Jeg rådgiver kunderne om valg af tekniske løsninger og har arbejdet med alt fra komponentvalg til totalleverancer, hvor ordre- og leveringsspørgsmål skulle afgøres samme dag. Med blik for mulighederne for mersalg samler jeg flere produktlinjer i én ordre, når det giver kunden den bedste løsning. Serviceminded og kommercielt orienteret tager jeg kontakten på eget initiativ, når en leveringstid rykker, eller når projekter står stille, for den besked vil kunden hellere have fra os end fra en konkurrent."),
@@ -65,19 +65,19 @@ LETTER = [
 ]
 
 CV_PROFIL = (
-    "Intern sælger med teamlederansvar, der søger en rolle med reference til divisionschefen, hvor internt salg og teamledelse deler hverdagen. Teknisk forståelse fra maskinmesteruddannelsen, B2B-salg af tekniske produkter i Danmark siden 2017 og erfaring med internt salg i praksis med kundehenvendelser, tilbud og ordreopfølgning som arbejdsgang. Dokumenteret ledelse af salgs- og KAM-team samt driftsledelse for teams på op til 14 mand. Som CTO for en AI-afdeling står jeg for digitalisering og anvendelse af AI, hvor automatisering af rutineopgaver frigiver tid til rådgivning og kundeservice. Daglig ERP-brug i SAP og kendskab til Microsoft Dynamics 365 F&O. Dansk og engelsk flydende. Trives med korte beslutningsveje, tydelig performancekultur og en hverdag, hvor samarbejde, ansvarlighed og ordentlighed er en naturlig del af hverdagen."
+    "Intern sælger med teamlederansvar, der søger en rolle med reference til divisionschefen, hvor internt salg og teamledelse deler hverdagen. Elautoriseret maskinmester med teknisk forståelse fra el- og maskinteknik (EQF6), B2B-salg af tekniske produkter i Danmark siden 2017 og erfaring med internt salg i praksis med kundehenvendelser, tilbud og ordreopfølgning som arbejdsgang. Dokumenteret ledelse af salgs- og KAM-team samt projekt- og værkstedsledelse for hold på op til 14 mand. Som CTO for en AI-afdeling står jeg for digitalisering og anvendelse af AI, hvor automatisering af rutineopgaver frigiver tid til rådgivning og kundeservice. Daglig ERP-brug i SAP og kendskab til Microsoft Dynamics 365 F&O. Dansk og engelsk flydende. Trives med korte beslutningsveje, tydelig performancekultur og en hverdag, hvor samarbejde, ansvarlighed og ordentlighed er en naturlig del af hverdagen."
 )
 
 # Kanoniske erfaringer fra master/MASTER_RESUME_SHAHRAM_AJLOO.md (sektion 2)
 ERFARING = [
     ("Data Power Consultant ApS, København", "2024 – nu",
-     "CTO for AI-afdelingen med 4-10 medarbejdere, el-teknik og ventilation med "
+     "CTO for AI-afdelingen og elautoriseret maskinmester: AI-afdelingen på 4-10 medarbejdere, el-teknik og ventilation med "
      "entreprise og fuldt P&L-ansvar samt 5 elektrikere og 3 lærlinge. AI-coding til "
      "design af tekniske anlæg, LLM-API'er og automatiserede arbejdsgange; "
-     "dokumenteret over 40 % produktivitetsløft. Ledelse af to sideløbende "
-     "organisationer i én plan med KPI-rapportering i fast kadence."),
+     "dokumenteret over 40 % produktivitetsløft. Matrixledelse af to "
+     "sideløbende organisationer styret i én plan."),
     ("ELOHVAC ApS, København", "maj 2023 – nov. 2026",
-     "Ejer og teknisk direktør; virksomheden lukkede i november 2026. Tilbud og "
+     "Ejer, teknisk direktør og elautoriseret maskinmester; virksomheden lukkede i november 2026. Tilbud og "
      "beregning, planlægning, materialestyring, underentreprenører og KS med fuldt "
      "P&L-ansvar; personaleledelse af 5 elektrikere og 3 lærlinge med 1:1 og MUS; "
      "akkordbreve, opmåling og regulering. Python og Claude API til "
@@ -108,9 +108,10 @@ ERFARING = [
 ]
 
 FAGLIG = [
-    "Internt salg, teknisk rådgivning og tilbud: B2B-salg af tekniske produkter i "
-    "Danmark siden 2017, kundehenvendelser, tilbud og ordreopfølgning som "
-    "arbejdsgang, mersalg på tværs af produktlinjer.",
+    "Internt salg og rådgivning: B2B-salg af tekniske produkter i Danmark siden "
+    "2017, kundehenvendelser, tilbud fra kalkulation til kontrakt og "
+    "ordreopfølgning som arbejdsgang, mersalg og proaktiv kontakt ved ændrede "
+    "leveringstider.",
     "Teamledelse: ledelse af salgs- og KAM-team i praksis, teams på op til 14 mand "
     "med koordinering, bemandingsplanlægning, individuelle samtaler og faglig "
     "udvikling.",
@@ -119,12 +120,6 @@ FAGLIG = [
     "rådgivning og kundeservice.",
     "Produkt og teknik: maskinmester, teknisk forståelse, lyst til at tilegne sig ny "
     "produktviden, ERP daglig brug i SAP og kendskab til Microsoft Dynamics 365 F&O.",
-    "Kunder og tilbud: kunder bygget fra nul i egne virksomheder, tilbud fra "
-    "kalkulation til kontrakt, ordre- og leveringsopfølgning og proaktiv kontakt ved "
-    "ændrede leveringstider.",
-    "De første 90 dage: uge 1 med divisionschef og teamet, dag 30 status på "
-    "kundehenvendelser, tilbud og ordrer, dag 60 bemandings- og udviklingsplan, "
-    "dag 90 første samlede gennemgang.",
 ]
 
 # ------------------------------------------------------------ side 4: matrix
@@ -142,7 +137,7 @@ KRAV_ROWS = [
     "Den daglige koordinering og bemandingsplanlægning: tavlemøder og "
     "kapacitetsopfølgning for 14 mand (Ventek-Air 2022) og 25 specialister på "
     "samme plan (Novo Nordisk 2022-2024); bemandingen matcher indgangen af "
-    "kundehenvendelser til medarbejdere hver dag.",
+    "henvendelser for medarbejdere hver dag.",
 
     "Individuelle samtaler og faglig udvikling: 1:1 og MUS i egne virksomheder "
     "(ELOHVAC 2023-2026) og udvikling af medarbejdere i Data Power (4-10 personer, "
@@ -153,9 +148,9 @@ KRAV_ROWS = [
     "og pharma-organisationen (Novo Nordisk), optimering af arbejdsgange via Lean og "
     "6S, samarbejde på tværs.",
 
-    "Gasfjedre som primært produktområde mødes med teknisk forståelse fra "
-    "maskinmesteruddannelsen og lyst til ny produktviden: komplekse komponent-"
-    "områder er bygget op fra bunden før (ARJ 2003-2010, eget salg 2017-nu).",
+    "Gasfjedre som primært produktområde mødes med teknisk forståelse fra el- og "
+    "maskinteknik og elautorisationen som elautoriseret maskinmester (2023), plus "
+    "lyst til ny produktviden: komplekse områder er bygget op før (ARJ 2003-2010).",
 
     "Rådgivning om tekniske løsninger, tilbud, projekter og ordre: rådgivning fra "
     "første kundekontakt til valg af komponent, kalkulation, kontrakt og "
@@ -174,8 +169,8 @@ KRAV_ROWS = [
     "beskeden fra os, før en konkurrent reagerer.",
 
     "Erfaring med internt salg af tekniske produkter: B2B-salg i Danmark siden 2017 "
-    "med kundehenvendelser, tilbud og ordreopfølgning fra skrivebordet; teknisk "
-    "forståelse fra maskinmester (2003).",
+    "med kundehenvendelser, tilbud og ordreopfølgning; teknisk forståelse fra "
+    "elautorisationen som elautoriseret maskinmester (2023).",
 
     "Teamleder-erfaring og ambitioner: ledelse af salgs- og KAM-team i praksis samt "
     "ledelse af et hold på 14 mand (Ventek-Air 2022); personlige kompetencer og "
@@ -190,8 +185,7 @@ KRAV_ROWS = [
     "gennem Lean og 6S (2023-2026).",
 
     "Serviceminded og kommercielt orienteret med idéer og løsningsforslag: "
-    "vækstinitiativer, leverandørsamarbejder og kundeservice som "
-    "konkurrenceparameter i egne virksomheder (2023-2026).",
+    "kundeservice som konkurrenceparameter i eget salg (2023-2026).",
 
     "Dansk og engelsk flydende i skrift og tale, ERP fortrolig: SAP daglig bruger "
     "siden 2017, kendskab til Microsoft Dynamics 365 F&O, digitale værktøjer fra "
@@ -218,8 +212,8 @@ KULTUR_ROWS = [
      ": samarbejde mellem salg, indkøb, produktion og marketing i egne "
      "virksomheder (2023-2026); grænserne er arbejdsgange, ikke siloer."),
     ("gasfjedre som dit primære produktområde",
-     ": mødt med teknisk forståelse fra maskinmesteruddannelsen (2003) og lyst til "
-     "at tilegne sig ny produktviden fra produktcheferne."),
+     ": mødt med teknisk forståelse fra elautorisationen som elautoriseret maskinmester (2023) "
+     "og lyst til at tilegne sig ny produktviden fra produktcheferne."),
     ("rådgiver kunderne om valg af tekniske løsninger",
      ": rådgivning fra første kundekontakt til valg af komponent og løsning i "
      "teknisk B2B-salg siden 2017, med tilbud og opfølgning som dokumentation."),
@@ -256,7 +250,7 @@ KULTUR_ROWS = [
 ]
 
 
-def set_cell_margins(tbl, top=20, bottom=20, left=60, right=60):
+def set_cell_margins(tbl, top=8, bottom=8, left=60, right=60):
     tblPr = tbl._tbl.tblPr
     mar = OxmlElement('w:tblCellMar')
     for tag, val in (('top', top), ('left', left), ('bottom', bottom), ('right', right)):
@@ -323,6 +317,10 @@ def build(path):
     p = doc.add_paragraph()
     p.add_run("Til Profilpartners og Brd. Klee, Albertslund  ·  dec. 2026").italic = True
 
+    p = doc.add_paragraph()
+    r = p.add_run("Kære Profilpartners,")
+    r.font.bold = True
+
     for kind, text in LETTER:
         if kind == 'h2':
             doc.add_paragraph(text, style='Heading 2')
@@ -335,8 +333,7 @@ def build(path):
     p = doc.add_paragraph()
     r = p.add_run("Shahram Ajloo")
     r.font.bold = True
-
-    doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
+    p.add_run().add_break(WD_BREAK.PAGE)
 
     # ---- side 2–3: CV ----
     h = doc.add_paragraph()
@@ -371,18 +368,19 @@ def build(path):
         p.add_run(line)
 
     doc.add_paragraph("Certifikater", style='Heading 2')
-    doc.add_paragraph("PRINCE2 Foundation: eneste certifikat")
+    doc.add_paragraph("PRINCE2, certificeret projektleder (AXELOS / PeopleCert): "
+                      "eneste certifikat")
 
     doc.add_paragraph("Uddannelse", style='Heading 2')
     p = doc.add_paragraph()
-    p.add_run("Maskinmester").font.bold = True
-    p.add_run("   |   2003 – 2006  ·  Produktion og udvikling, teori og praktik")
-    p = doc.add_paragraph()
     p.add_run("B.Tech (EQF6), teknologiledelse og maskinteknik").font.bold = True
     p.add_run("   |   2017 – 2022  ·  Copenhagen School of Marine Engineering "
-              "& Technology Management  ·  7,6")
+              "& Technology Management  ·  7,6/12")
     p = doc.add_paragraph()
-    p.add_run("Dansk elautorisation LV/MV/HV").font.bold = True
+    p.add_run("El- og maskinteknisk design, elteknik (EQF6)").font.bold = True
+    p.add_run("   |   Tehran Technical University  ·  jan. 1999 – dec. 2003")
+    p = doc.add_paragraph()
+    p.add_run("Dansk elautorisation LV/MV/HV som elautoriseret maskinmester").font.bold = True
     p.add_run("   |   Sikkerhedsstyrelsen  ·  maj 2023")
     p = doc.add_paragraph()
     p.add_run("Køleteknik og klimaanlæg (AMU)").font.bold = True
@@ -395,8 +393,9 @@ def build(path):
     p.add_run("   |   VUC  ·  2012–2017")
 
     doc.add_paragraph("Sprog", style='Heading 2')
-    doc.add_paragraph("Dansk (flydende, modersmål)  ·  Engelsk (flydende, "
-                      "professionelt)  ·  Persisk (flydende, modersmål)")
+    doc.add_paragraph("Dansk (modersmål)  ·  Engelsk (professionelt, flydende)  ·  "
+                      "Persisk (modersmål)")
+    doc.add_paragraph("Bopæl Måløv  ·  Kørekort B (manuelt gear)")
 
     doc.add_paragraph("Dokumenterede resultater", style='Heading 2')
     for line in [
@@ -407,33 +406,28 @@ def build(path):
         "Nul kritiske afvigelser ved aflevering under GMP, FDA og EMA.",
         "40 % lavere energiomkostninger via PDCA-program og over 40 % "
         "produktivitetsløft via AI-assisterede arbejdsgange.",
-        "Serviceaftaler med responstid, kvalitet og leveringsevne som KPI'er "
-        "med fuldt P&L-ansvar.",
     ]:
         p = doc.add_paragraph(style='List Bullet')
         p.add_run(line)
 
     doc.add_paragraph("Kompetencer", style='Heading 2')
     for label, body in [
-        ("Internt salg og rådgivning",
-         "Kundehenvendelser, tilbud fra kalkulation til kontrakt, ordre- og "
-         "leveringsopfølgning, mersalg og proaktiv kundekontakt; udbud og "
-         "rammeaftaler prøvet på leverandørsiden."),
+        ("Kunder og marked",
+         "Udbud og rammeaftaler prøvet på leverandørsiden, kunder bygget fra nul "
+         "i egne virksomheder, mersalg på tværs af produktlinjer og markedet for "
+         "tekniske komponenter indefra."),
         ("Ledelse og udvikling",
          "Situationsbestemt ledelse, 1:1 og MUS, DISC, Tuckman, OKR, RACI, "
          "matrixledelse, tavlemøder, Gemba og visuel ledelse."),
         ("Struktur og forbedring",
-         "Lean og Six Sigma i praksis: DMAIC, 5S, PDCA, A3, VSM, Standard "
-         "Work, Kaizen, 5xHvorfor og Ishikawa; PRINCE2 som eneste certifikat."),
+         "Lean og Six Sigma i praksis: DMAIC, 5S, PDCA, A3, VSM og Standard "
+         "Work; PRINCE2 som eneste certifikat."),
         ("Digital og AI",
-         "CTO for AI-afdeling: LLM-API'er, AI-agenter, AI-coding til design "
+         "CTO for AI-afdeling med LLM-API'er, AI-agenter, AI-coding til design "
          "af tekniske anlæg, Power BI, Python, Claude Code og Claude API."),
         ("Systemer og data",
          "SAP som daglig bruger siden 2017, kendskab til Microsoft Dynamics "
          "365 F&O, CMMS, Excel/Power Query og investeringsmodeller."),
-        ("Sprog og praktisk",
-         "Dansk (modersmål), engelsk (professionelt, arbejdssprog siden "
-         "2017), persisk (modersmål). Bopæl Måløv. Kørekort B."),
     ]:
         p = doc.add_paragraph(style='List Bullet')
         r = p.add_run(label + ": ")
@@ -445,10 +439,6 @@ def build(path):
     # ---- side 4: kravmatrix ----
     doc.add_paragraph("Kravmatrix: Intern sælger med teamlederansvar",
                       style='Heading 1')
-    p = doc.add_paragraph()
-    p.add_run("Alle krav fra opslaget dækket med konkret erfaring og "
-              "dokumentation.").italic = True
-
     h = doc.add_paragraph("Krav", style='Heading 2')
     h.paragraph_format.space_before = Pt(4)
     h.paragraph_format.space_after = Pt(2)
