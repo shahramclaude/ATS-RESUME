@@ -365,7 +365,8 @@ def main():
             tc0 = tr0.findall(qn("w:tc"))[0]
             shade = w(w(tc0, "tcPr"), "shd")
             fill = shade.get(qn("w:fill"), "") if shade is not None else ""
-            indent = int(w(w(tbl, "tblPr"), "tblInd").get(qn("w:w"), "0"))
+            ind_el = w(w(tbl, "tblPr"), "tblInd")
+            indent = int(ind_el.get(qn("w:w"), "0")) if ind_el is not None else 0
             if fill == "002B5C" and len(tc0.findall(qn("w:p"))) > 1:
                 pv.draw_banner_table(tbl, indent, header=True)
             elif len(tbl.findall(qn("w:tblGrid"))[0].findall(qn("w:gridCol"))) == 2:
