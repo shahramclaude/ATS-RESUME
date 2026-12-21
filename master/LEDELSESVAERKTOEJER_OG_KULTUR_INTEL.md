@@ -9155,3 +9155,70 @@ oplyst**.
 bygge sit eget team i 12–18 måneder mens man driver egne kunder fra dag ét), struktur
 "Kontrakten, kalenderen, kassen og folkene" (fire snit: kundernes aftaler · kalenderen ·
 kassen · folkene).** style_guard 3/3 mod #489. Ingen tidligere PACCO-ansøgning i serien.
+## Gentofte Kommune — Driftsleder til Gentofte Genbrugsstation (research 19.12.2026)
+
+**Stilling:** Gentofte Kommune søger **driftsleder til Gentofte Genbrugsstation** (del af
+Affald & Genbrug under direktørområdet **Klima, Miljø og Teknik**, direktør Marie Louise
+Madsen). **Frist 12.01.2027 kl. 23:59** · tiltrædelse **1. marts 2027** · fuldtid 37 timer ·
+overenskomst. **Kontakt: Kasper Dibbern Petersen, afdelingsleder, kdts@gentofte.dk** →
+"Kære Kasper Dibbern Petersen,". Ansøgning elektronisk via link.
+
+**Stationen:** adresse **Ørnegårdsvej 15, 2820 Gentofte**; **ca. 260.000 besøgende årligt**;
+**mere end 40 affaldstyper**; **en af Danmarks travleste genbrugsstationer**; ambition om at
+være **blandt landets mest effektive og velfungerende genbrugsstationer** med **ansvarlig
+ressourcehåndtering** i centrum. **12 medarbejdere** på pladsen (daglig personaleledelse);
+**ledergruppen** under Klima, Miljø og Teknik; **15 kolleger i Affald & Genbrug på rådhuset**
+(drift, myndighedsopgaver, udvikling af affalds- og skadedyrsområde). Stor maskinel på
+pladsen: **"Gigant" og "Jumbo"** (presser/knuser affald i containere). Direkte genbrug i
+bygningen: **iGenbrug-butik** (Stolpegårdsvej 24) i samarbejde med **Nextjob** (social
+institution; indtægter ubeskåret til Nextjob). **Vestforbrænding** = fælles genbrugslager for
+ejerkommunerne (Ishøj). Indsamling i hjemmene via **City Container A/S** (siden 1.3.2021,
+1,9 mio. tømninger marts–dec. 2021) og **SMOKA** (farligt affald). **Skadedyrsteamet**
+(rotter, myndighed; bekæmpelse via Kiltin A/S) hører også til Affald & Genbrug. Nyere
+indsatser: **"Gentoftes Ren By - Hver Dag"** (udlån af udstyr til events/indsamlinger),
+**"Kend dit affald"**-skoletjeneste med formidlingslokale (90 skolebesøg i 2019 fra 11
+skoler/54 børnehuse), pladsformidlinger og efterårsferiens rundvisninger; **Repair Café
+Hellerup** (frivillige), **Bogbørsens bogskabe**, loppemarked bag Charlottenlund Station.
+Åbningstider for direkte genbrug: man–fre 12–16, lør–søn 10–17.
+
+**Rollen:** samlet ansvar for **daglig drift + personaleledelse af 12 medarbejdere**; effektiv
+og professionel drift (kvalitet, sikkerhed, **god borgerservice**); **synlig leder der selv
+deltager i de praktiske opgaver**; **udvikle/optimere arbejdsgange** (genbrug, genanvendelse,
+ressourceudnyttelse); **tæt og konstruktivt samarbejde med Affald & Genbrug på rådhuset**;
+**dialog med borgere, leverandører og samarbejdspartnere**; bidrage til det fælles arbejde i
+Affald & Genbrug.
+
+**Profil (JD):** erfaring med **ledelse og drift, gerne fra affaldsbranchen ELLER en anden
+driftsorienteret virksomhed** (alternativ-rute bekræftet i opslaget); tydelig, nærværende,
+motiverende leder med **struktur og fælles retning**; praktisk tilgang og lyst til selv at tage
+del i driften; prioriterer **trivsel, samarbejde og arbejdsmiljø**; **serviceminded,
+imødekommende**, god til at **kommunikere med forskellige mennesker**; **selvstændig,
+ansvar, overblik også ved travlhed**; **teknisk forståelse + maskiner og materiel**;
+**kørekort**; positiv tilgang til **samarbejde på tværs af fagligheder og funktioner**; ser sig
+selv i en **større organisation, hvor vi lykkes gennem samarbejde**.
+
+**Match fra kilderne:** **Biofos = vedligeholdelses- og driftsleder i 24/7-drift med
+skiftehold, LOTO/APV,5S/Standard Work/PDCA, reservedelsflow** (præcis driftsleder-rammen);
+**ARJ = produktionsteamleder for 12 teknikere/montører/ingeniører** (samme antal medarbejdere
+som stationen), vagtplanlægning, målstyring; **Ventek-Air =14 mand, kapacitetsstyring,
+tavlemøder, flaskehalsanalyser, leveringsevne**; **ELOHVAC/Data Power = ledelse af teknikere og
+lærlinge, optimering af arbejdsgange med AI (40 %), serviceaftaler med kvalitet som målepunkt**;
+**Novo =25 specialister, sikkerhed og kvalitet under GMP**; **kommunalt samarbejde = Biofos er
+kommunejet forsyningsselskab (brugt i ARC #447)**; **kørekort B (manuelt gear)**; teknisk
+forståelse/maskiner fra el- og maskinteknik + værkstedsledelse.
+
+**Bruger-bekræftelser (19.12.2026):** **affald/genbrug/genbrugsstation = NEJ** — ingen
+branchepåstand; ram udelukkende "driftsorienteret virksomhed" (alternativ-ruten fra
+JD'et); **direkte kontakt og dialog med borgere = JA** (må påstås direkte, uden
+arbejdsgiverattribution).
+
+**Afgrænsninger (må ikke påstås):** **ingen affaldsbranchen-erfaring** (bekræftet nej
+19.12); **ingen påstand om kendskab til Vestforbrænding, City Container, SMOKA eller affaldslovgivning** (kun
+virksomhedens egne forhold); **ingen økonomi/budgetansvar-påstand udover dokumenteret P&L**;
+**stationens maskiner (Gigant/Jumbo) er deres — nævnes kun som deres**; **antal pladsansatte
+bekræftet =12 fra opslaget**.
+
+**Format:** Dansk masterdesign,4 sider. **Register "Travlheden og trivslen", åbning D (tallet:
+260.000 besøgende,12 medarbejdere,40 affaldstyper), struktur "Ugen" (mandag → fredag med et
+bevis pr. dag).** style_guard3/3 mod #490; frigår fra ARC #447 (Synlig ledelse / BW /
+Nærvær-aftaler-overblik). **Tidligere Gentofte-dokumenter (adskil dig):** Gentofte Ejendomme — Driftsleder (04.11 + 26.11.2026, stil: "Når brugeren åbner døren" / Retning, råderum, relationer / Bygninger der fungerer i hverdagen; bruger bekræftede ejendomsdrift, ledelse af selvstyrede medarbejdere, portefølje, budget) og Gentofte Direktør KMT (01.11). ARC #447 (Genbrugsservice, 01.12.) havde samme branchefamilje. Ny stil: register "Travlheden og trivslen", åbning D, struktur "Ugen" — 3/3 nye akser mod #490, forskellig fra både #447 og Gentofte Ejendomme. Gentoftes jobløfte (gentofte.dk): indflydelse på arbejdsgange, faglig udvikling og at være sammen om ledelse.
