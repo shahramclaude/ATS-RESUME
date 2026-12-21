@@ -9299,3 +9299,81 @@ Leverance: `output/Shahram_Ajloo_HitachiEnergy_ProjectManagementEngineering.docx
 er visuelt gennemgået i højopløst lokal preview efter rettelse af én enords-orphan. Lokal
 Reportlab/Pillow-preview og `estimate_pages.py` er ikke Word-paginationbevis; Word-kompatibel
 rendering og audio/TTS read-aloud står stadig åbent. PR oprettes fra denne branch; ansøgningen er ikke sendt.
+
+
+## §287 — Coop Ejendomme · Teknisk Projektleder, energioptimering, solceller og BESS (research 21.12.2026)
+
+**Primær kilde og praktiske rammer.** Opslaget er leveret direkte af brugeren 21.12.2026; der er
+ikke oplyst et job-ID eller en officiel annonce-URL. Rollen er **Teknisk Projektleder** hos
+**Coop Ejendomme**, med **Albertslund eller Vejle** som arbejdssted. Rollen har det faglige ansvar
+for solceller, BESS og belysning på tværs af butikkerne og refererer til **Teknisk Chef Nicki Pagh
+Børgesen**. Teknisk Afdeling har **12 kolleger** med forskellige tekniske baggrunde. Ansøgningsfrist
+**10. januar 2027**, samtaler løbende og lukning ved den rette kandidat; tiltrædelse **1. marts 2027
+eller tidligere**. Kontakt: Nicki Pagh Børgesen, nicki.pagh.boergesen@coop.dk, 28 94 03 49. De
+20 krav står i `jd/Coop_Ejendomme_TekniskProjektleder_krav.txt`.
+
+**Officielle virksomhedskilder læst 21.12.2026:**
+- `https://coop.dk/koncernen/kernefortaelling/` — kerneværdierne **Kvalitet, Ansvarlighed og
+  Fællesskab**; ansvarlighed handler om at passe på hinanden og det man er en del af, fællesskab om
+  hele byens butik og arbejdsplads, og kvalitet om gode varer til gode priser.
+- `https://coop.dk/job-og-karriere/karriere/` — **ca. 900 butikker**, **40.000 kolleger** og
+  arbejdet **i fællesskab og på tværs af virksomheden**; alle hjælper hinanden og **løfter i flok**.
+- `https://coop.dk/ansvarlighed/strategi/` — strategien **Sammen om din og min bæredygtige fremtid**,
+  med retningerne **Mindre CO2 og mere natur** og **Styrk samfund og mennesker**. Den aktuelle
+  strategi angiver en **91 % reduktion af CO2-udledninger i Coops drift i 2030** og Netto-Nul i
+  værdikæden i 2050. Disse mål bruges ikke som dokumenterede resultater for kandidaten.
+- `https://coop.dk/kontakt/pressekontakt/pressemeddelelser/med-ny-plan-vil-coop-goere-danskernes-hverdag-groennere/`
+  — 22.04.2026: bæredygtighed integreret i forretningen, fremdrift forankret hos ansvarlige ledere,
+  omkring **75 mio. kr. i energiomstilling** som forventet resultat mod 2030 og **ca. 900 butikker**.
+- `https://coop.dk/kontakt/pressekontakt/pressemeddelelser/vedvarende/` — 01.09.2022: historisk
+  **Solcelleprojekt 1.0/2.0** på butikstage, første målinger på mindst **25 %** af butikkens
+  energiforbrug, yderligere **4 GWh årligt**, NRGi-aftale om overskudsstrøm og en historisk
+  tilbagebetaling på **6–7 år**. Tallene er fra 2022 og fremstilles ikke som aktuelle Coop-løfter.
+- `https://coop.dk/kontakt/pressekontakt/pressemeddelelser/fossilfri/` — 19.04.2022: historisk
+  LED-udskiftning i mere end **1.000 butikker**, solcelleanlæg på **15.000 m2** og **37 %** lavere
+  CO2e fra egen drift i 2018–2021. Også disse tal er datomærkede og ikke aktuelle 2026-resultater.
+- `https://coop.dk/kontakt/pressekontakt/pressemeddelelser/coop-saetter-kurs-mod-mere-baeredygtigt-byggeri-af-butikker/`
+  — 07.12.2021: Coop Ejendomme og energioptimering ved nybyg/ombygning, DGNB og leverandørsamarbejde.
+  Ældre klimamål fra 2021–2022 blandes ikke med strategiens aktuelle 2030-mål.
+- `https://coop.dk/koncernen/` — nuværende koncernsiden angiver ca. 900 butikker, 40.000
+  medarbejdere og ca. **50 mia. kr.** i omsætning. Ansøgningen bruger ikke opslagets ældre
+  omsætningstal **over 40 mia. kr.**, men holder sig til det dokumenterede butiks- og
+  medarbejderomfang.
+
+**Kultur og arbejdsform.** Opslagets egne udtryk er samlet i
+`jd/Coop_Ejendomme_TekniskProjektleder_kultur.txt`. De kobles til Coops officielle kerneværdier og
+karrieresprog: **kvalitet, ansvarlighed og fællesskab**, **løfter i flok**, **fælles ansvar**,
+**plads til forskellighed** og **frihed til at være købmænd**. Rollen kræver samtidig tæt dialog med
+**butikschefer, kædeledelse og brugsforeninger** samt tekniske gennemgange og
+**afleveringsforretninger** i butikker over hele landet. Det giver en arbejdsform, hvor teknik,
+økonomi og energi følges uden at butikkens drift forstyrres.
+
+**Kandidatfakta og grænser.** `master/MASTER_RESUME_SHAHRAM_AJLOO.md`, `profil.md` og
+`master/VERIFIED_TOOLBOX.md` er brugt. Brugeren bekræftede 21.12.2026 **direkte erfaring med Dalux
+FM**; konkrete moduler, opgaver, arbejdsgiver, projekter og periode er ikke oplyst og må ikke
+opfindes. Bekræftelsen er registreret i de kanoniske fakta. Tidligere generel bekræftelse af arbejde
+med flere energiteknologier identificerer ikke solceller eller BESS som bestemte projekter. Derfor
+påstås ingen individuel solcelle- eller BESS-projekterfaring; viden om Coops anlæg udvikles gennem
+anlægsdata, leverandørdokumentation og tekniske specialister. Der er **ingen tenure i detailhandel**,
+så branche er ikke påstået. Teknisk projektledelse, el/ventilation, belysning, bygningsdrift,
+entreprise og industri er dokumenterede dele af baggrunden.
+
+Kanonisk bopæl er **Måløv (Ballerup Kommune)**. Konkret fast fremmøde i **Albertslund eller Vejle**,
+pendling til Vejle og rejseomfang til butikker over hele landet er ikke bekræftet for Coop. Ligeledes
+er **tiltrædelse 1. marts 2027 eller tidligere ikke aftalt for denne rolle**. Dokumentet må ikke
+omdanne disse rammer til løfter; de skal afstemmes med Teknisk Chef. Dansk er modersmål, engelsk er
+professionelt; kørekort B (manuel) er dokumenteret.
+
+**Stil, byg og kontrol.** Register **Butikkens energikort**, åbning **AC — beslutningen før
+driftsstoppet** og struktur **Bruger → måling → tiltag → drift**. `style_guard.py` godkendte
+**3/3 skift** mod #492. Byggescript: `scripts/build_Coop_Ejendomme_TekniskProjektleder.py`.
+Leverance: `output/Shahram_Ajloo_Coop_Ejendomme_TekniskProjektleder.docx`. Fire sider med
+ansøgning side 1, CV side 2–3 og 20-rækkers kravmatrix side 4. Policy: **20/20 krav** med mindst
+110 tegn, **20/20 kulturudtryk**, **47/47 ATS-nøgleord** uden mangler, 9 tabeller, 0 tekstbokse og
+0 spalter. Humanisering: **100/100**, 153 sætninger, 34 afsnit, 5,3-ords spredning og 0 em dash.
+Sprog: **DA**, 1.932 ord, 464 på krævet sprog og 0 engelske funktion ord. Alle fire højopløste
+lokale previews er visuelt læst; sidste side er 0,98 fyldt, og matrixens sidste række er hel.
+`estimate_pages.py` vurderer 0,58 / 0,69 / 0,61 / 0,85 og fire sider i alt, men er ikke Word-bevis.
+Kulturlisten er substantivt gennemgået med **Sammen om din og min bæredygtige fremtid** genindsat. Policyens to bløde advarsler (`dygtig`, `dygtige`) er begge substrings i dette officielle ord og ikke selvros; humaniseringen er 100/100.
+Word-kompatibel rendering og audio/TTS read-aloud står stadig åbent. Ansøgningen er ikke sendt;
+PR oprettes fra denne branch; ansøgningen er ikke sendt. INTEL §287 og stil #493 er logget.

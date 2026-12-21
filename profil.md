@@ -150,3 +150,6 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 ## Affald/genbrug og borgerdialog, bekræftet 19.12.2026 (Gentofte Genbrugsstation)
 - Ingen erfaring med affald, genbrug eller genbrugsstation (ansættelse, opgave eller sidearbejde). Må kun bruge JD'ets "driftsorienteret virksomhed"-ramme; ingen branchepåstand.
 - Direkte kontakt og dialog med borgere/offentligheden = ja. Må påstås direkte, uden arbejdsgiverattribution (ud over den dokumenterede kundekontakt).
+
+## Dalux FM, bekræftet 21.12.2026 (Coop Ejendomme)
+- Har direkte erfaring med **Dalux FM**. Konkrete moduler, opgaver, arbejdsgiver, projekter og periode er ikke oplyst; påstå ikke bestemte workflows eller resultater.

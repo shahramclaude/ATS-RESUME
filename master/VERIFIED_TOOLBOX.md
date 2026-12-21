@@ -31,7 +31,8 @@ VSM, A3, Kaizen, SMED, 5 Whys, Ishikawa og FMEA.
 Claude Code · Claude API · Python · financial modeling · DCF · scenario analysis · Power BI ·
 Excel/Power Query · SAP ERP · LLM-API'er og AI-agenter · prompt- og agentdesign ·
 automatiseret rapportering · investeringsmodeller (NPV/IRR, følsomhed, scenarier) ·
-digitale tjeklister · dokumentationsflow.
+digitale tjeklister · dokumentationsflow. **Dalux FM** er også bekræftet som direkte erfaring af brugeren 21.12.2026
+(Coop Ejendomme); konkrete moduler, opgaver, projekter og periode er ikke oplyst.
 
 ## Regler for brugen
 
