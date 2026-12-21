@@ -137,3 +137,16 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Forklar hvordan verificerede erfaringer og kompetencer konkret kan omsættes til løsninger på arbejdsgiverens opgaver, forbedret performance og resultater. Omtal kun målbare resultater som opnåede, når de er verificerede, og angiv ellers målemetode og mulige gevinster uden garantier.
 - Anvend fortsat det permanente ledelsesfokus ovenfor: samling og koordinering af tekniske fagligheder, motivation, teknisk og personalemæssig konflikthåndtering samt konkrete, stillingsrelevante metoder til effektivisering, økonomi, CO2-reduktion og bæredygtighed. Tilpas altid ledelsesformen til rollens faktiske mandat.
 - Målet er at styrke mulighederne for en samtale; en invitation kan ikke garanteres. CV'et skal fortsat indeholde præcise og verificerbare oplysninger om ansættelser, uddannelser og kompetencer.
+## Ventek-Air, ventilation og IT-systemer, bekræftet 19.12.2026 (PACCO)
+- Ventek-Air (jan.–nov. 2022) var et ventilationsfirma. Må skrive ledelse af 14 mand i ventilationsprojekter (ikke bare "anlægsprojekter").
+- Har kendskab til IT-systemer til opgavestyring OG fakturering — begge dele må nævnes.
+- "Solid teknisk indsigt i ventilation" må påstås direkte som hovedkort: forankret i ELOHVAC (el-, ventilations- og klimaanlæg), Data Power (titlen "ansvarlig for el-teknik og ventilation") og AMU Køleteknik & klimaanlæg (2021).
+
+## Internt salg, Dynamics 365 F&O og Albertslund, bekræftet 19.12.2026 (Brd. Klee)
+- Erfaring med internt salg som funktion = ja. Må skrive direkte "erfaring med internt salg".
+- Microsoft Dynamics 365 F&O = har brugt den og må nævnes. SAP er stadig hoved-ERP.
+- Albertslund som arbejdssted = acceptabelt.
+
+## Affald/genbrug og borgerdialog, bekræftet 19.12.2026 (Gentofte Genbrugsstation)
+- Ingen erfaring med affald, genbrug eller genbrugsstation (ansættelse, opgave eller sidearbejde). Må kun bruge JD'ets "driftsorienteret virksomhed"-ramme; ingen branchepåstand.
+- Direkte kontakt og dialog med borgere/offentligheden = ja. Må påstås direkte, uden arbejdsgiverattribution (ud over den dokumenterede kundekontakt).
