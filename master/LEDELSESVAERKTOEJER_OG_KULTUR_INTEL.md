@@ -9222,3 +9222,80 @@ bekræftet =12 fra opslaget**.
 260.000 besøgende,12 medarbejdere,40 affaldstyper), struktur "Ugen" (mandag → fredag med et
 bevis pr. dag).** style_guard3/3 mod #490; frigår fra ARC #447 (Synlig ledelse / BW /
 Nærvær-aftaler-overblik). **Tidligere Gentofte-dokumenter (adskil dig):** Gentofte Ejendomme — Driftsleder (04.11 + 26.11.2026, stil: "Når brugeren åbner døren" / Retning, råderum, relationer / Bygninger der fungerer i hverdagen; bruger bekræftede ejendomsdrift, ledelse af selvstyrede medarbejdere, portefølje, budget) og Gentofte Direktør KMT (01.11). ARC #447 (Genbrugsservice, 01.12.) havde samme branchefamilje. Ny stil: register "Travlheden og trivslen", åbning D, struktur "Ugen" — 3/3 nye akser mod #490, forskellig fra både #447 og Gentofte Ejendomme. Gentoftes jobløfte (gentofte.dk): indflydelse på arbejdsgange, faglig udvikling og at være sammen om ledelse.
+
+
+## §286 — Hitachi Energy · Project Manager Engineering, R0149499 (research 21.12.2026)
+
+**Kildegrundlag og titel.** Der blev ikke fundet en officiel, præcis R0149499-side. Det læste
+spejl er `https://freehire.me/jobs/project-management-engineering-hitachi-energy-kwigglc2`
+(hentet 21.12.2026). Det er et tredjeparts-spejl, ikke en Hitachi-side. Siden kalder overskriften
+**Project Management Engineering**, mens jobteksten kalder rollen **Project Manager Engineering**;
+dokumentet bruger sidstnævnte sammen med job-ID **R0149499**. Spejlet viser **HITACHI ENERGY
+DENMARK A/S**, Grid & Power Quality Solutions and Service (HBUEU), fuldtid/ikke remote og
+**Ballerup or Middelfart, Denmark**. Datoerne er inkonsistente på spejlet (Posted Dec 10, Date
+Posted 2026-12-11, Updated Dec 17); derfor er ingen frist eller opdateringsdato gættet. De 17
+krav står ordret i `jd/HitachiEnergy_ProjectManagementEngineering_krav.txt`.
+
+**Officielle virksomhedskilder læst 21.12.2026:**
+- `https://www.hitachienergy.com/company/company-profile/country-and-regional-information/denmark`
+  — dansk hovedkontor i Ballerup samt elektrificering, automatisering, digitalisering og
+  industri/forsyning/infrastruktur. Aktuelle globale tal på siden er 56.000 ansatte, 60 lande og
+  ca. 20 mia. USD; de må ikke blandes med ældre tal i jobannoncer.
+- `https://www.hitachienergy.com/company/company-profile/location-map` — **Borupvang 3, 2750
+  Ballerup** og **Stensgaardvej 5, 5500 Middelfart**. Det bekræfter kontorerne, ikke Shahrams
+  pendling, rejseaktivitet eller tiltrædelse.
+- `https://www.hitachienergy.com/news-and-events/features/2022/08/hitachi-energy-is-championing-its-diversity-360-approach`
+  — Diversity 360, lifelong learning og diversity + collaboration som innovationsdrivkraft.
+- `https://www.hitachienergy.com/news-and-events/features/2021/09/announcing-our-leadership-pillars`
+  — den præcise ligning **Diversity + Collaboration = Great Innovation**, co-creation og
+  inkluderende kultur.
+- `https://hitachienergy.com/us/en/news/press-releases/2021/06/hitachi-abb-power-grids-announces-sustainability-2030`
+  — **zero harm**, **life-long learning culture** og co-creating solutions. Kilden bruger det
+  historiske Hitachi ABB Power Grids-navn og historiske tal; den bruges ikke til aktuelle
+  virksomhedstal.
+- `https://www.hitachienergy.com/us/en/products-and-solutions/transformers/econiq-transformers/customer-co-creation`
+  — co-creation, Life Cycle Analysis, total cost of ownership og eco-efficiency.
+- Officielle søgeresultater for Hitachis egne jobopslag bekræfter også kerneværdien **safety and
+  integrity** og formuleringen **taking responsibility for your own actions while caring for your
+  colleagues and the business** (`https://www.hitachienergy.com/us/en/careers/open-jobs/details/JID3-155773`)
+  samt **customer commitments** (`https://www.hitachienergy.com/careers/open-jobs/details/JID3-213750`).
+  Direkte sidehentning fejlede; det er søgesnippets, kun brugt til disse to kulturformuleringer.
+
+**Proveniens for kulturfilen.** `jd/HitachiEnergy_ProjectManagementEngineering_kultur.txt` har
+20 udtryk. Spejlet bærer bl.a. purpose/energy transition, life-cycle value solutions, secure and
+flexible energy system, Diversity 360, de fem delivery commitments, governance procedure,
+continuous improvement, complete substations og hydrogen/data centers/e-mobility. De officielle
+Diversity/Leadership/Sustainability/EconiQ-sider bærer Diversity + Collaboration = Great
+Innovation, co-creation, zero harm og life-long learning culture. **Customer commitments** og
+**safety and integrity**/taking responsibility kommer fra de nævnte officielle Hitachi-opslag og
+ikke fra R0149499-spejlet; de bruges som virksomhedskulturresearch, ikke som påstået ordret
+R0149499-tekst. Dokumentet påstår ikke, at hele kulturfilen står i denne ene annonce.
+
+**AIS/GIS — bevidst adskilt.** R0149499-spejlet nævner ikke GIS/AIS. §208 ovenfor er en anden
+stilling (Engineering Manager) med AIS/GIS og registeret Switchyard; dens krav, register og
+kandidatgrænser er ikke importeret til R0149499. Derfor er `jd/HitachiEnergy_ProjectManagementEngineering_words.txt`
+bevidst på **46 termer uden GIS/AIS** — de blev ikke gendannet fra den anden stilling. Kandidaten
+har generelt bekræftet nogle AIS/GIS/offshore/turnkey substation-erfaringer uden at oplyse hvilke;
+dokumentet påstår derfor ingen individuel teknologi eller projekttype.
+
+**Kandidatfakta og grænser.** `master/MASTER_RESUME_SHAHRAM_AJLOO.md` og den prioriterede
+`profil.md` er brugt. Data Power er 2024–nu med ELOHVAC sideløbende frem til november 2026;
+ELOHVAC er lukket. Den engelske titel er skrevet **licensed electrical master craftsman**, mens
+**elautoriseret maskinmester** beholdes i uddannelsesposten. B.Tech og elteknik er EQF 6 og
+formuleret som bachelorniveau efter den etablerede master/log-ordlyd; ingen mastergrad påstås.
+STCW står som **training**, ikke som et nyt certifikatkrav. Microsoft Project er reelt
+planlægningsværktøj. Monte Carlo-simulering og kvantitativ risikomodellering er generelle
+efterfølgende bekræftelser, ikke tillagt et bestemt projekt. De otte generelle MV/HV-områder,
+leverandørdesign, landowner-kontakt, entreprenørforhandling, delvis kabeltraceredesign,
+indkøb, BIM/Revit/datacenter-el-design, governance og styregruppearbejde står uden
+arbejdsgiverattribution. Direkte 10/0,4 kV-arbejde og generelt MV/HV-stationsarbejde er
+dokumenteret; **10–400 kV er opslagets projektinterval**, ikke en påstået individuel projektportefølje.
+Engelsk er professionelt skriftligt og mundtligt efter den tidligere brugerbekræftelse i §57;
+Måløv (Ballerup Kommune) er kanonisk. Ingen præcis pendlingstid, rejseomfang eller
+opsigelsesvarsel er opfundet.
+
+**Byg og kontrol.** Byggescript: `scripts/build_HitachiEnergy_ProjectManagementEngineering.py`.
+Leverance: `output/Shahram_Ajloo_HitachiEnergy_ProjectManagementEngineering.docx`. Fire sider
+er visuelt gennemgået i højopløst lokal preview efter rettelse af én enords-orphan. Lokal
+Reportlab/Pillow-preview og `estimate_pages.py` er ikke Word-paginationbevis; Word-kompatibel
+rendering og audio/TTS read-aloud står stadig åbent. PR oprettes fra denne branch; ansøgningen er ikke sendt.
