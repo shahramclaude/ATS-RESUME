@@ -24,8 +24,9 @@ STIL (3/3 mod #490): register "Travlheden og trivslen", aabning D (tallet:
 (mandag -> fredag med et bevis pr. dag). Adskiller sig fra ARC #447
 (Synlig ledelse / BW / Naervaer-aftaler-overblik) og Gentofte Ejendomme
 (Nar brugeren aabner døren / Retning, raaderum, relationer). Kulturudtryk
-16/16 fra jd/Gentofte_DriftslederGenbrugsstation_kultur.txt. 16 krav ->
-16 raekker, alle >= 110 tegn med krav-ords tokens bevaret. Ingen em dash,
+16/16 fra jd/Gentofte_DriftslederGenbrugsstation_kultur.txt. v2 (19.12.2026): venstre kolonne viser NU selve kravet fra opslaget
+("Krav i opslaget"), ikke bare "Krav N" — brugerfejl i v1. Fast
+kolonnebredde 7.6/9.0 cm, komprimerede dækningstekster >= 110 tegn. Ingen em dash,
 ingen kandidat-først aabning.
 """
 import os
@@ -37,7 +38,7 @@ from docx.oxml import OxmlElement
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'output',
-                   'Shahram_Ajloo_Gentofte_DriftslederGenbrugsstation.docx')
+                   'Shahram_Ajloo_Gentofte_DriftslederGenbrugsstation_v2.docx')
 
 NAVY = RGBColor(0x1F, 0x38, 0x64)
 DARK = RGBColor(0x1A, 0x1A, 0x1A)
@@ -84,8 +85,8 @@ LETTER = [
     ("p", "Borgere, leverandører og samarbejdspartnere på pladsen på "
           "Ørnegårdsvej 15: en "
           "borger med trailer, en leverandør med en leverance, en skoleklasse "
-          "i formidlingslokale. Direkte kontakt og dialog med borgere har "
-          "jeg erfaring med, og jeg kommunikerer klart og imødekommende med "
+          "i formidlingslokale. Med direkte kontakt og dialog med borgere har "
+          "jeg erfaring, og jeg kommunikerer klart og imødekommende med "
           "forskellige mennesker. Serviceminded og med ro i travlheden ved "
           "jeg, at god borgerservice er forskellen på en god og en dårlig "
           "dag på en station, hvor køen aldrig står stille."),
@@ -197,88 +198,69 @@ FAGLIG = [
 
 # ------------------------------------------------------------ side 4: matrix
 KRAV_ROWS = [
-    "Effektiv og professionel drift med fokus på kvalitet, sikkerhed og god "
-    "borgerservice: kritisk drift døgnet rundt i Biofos (2017-2022) med "
-    "forebyggende vedligehold, LOTO og APV; kvalitet som målepunkt i "
-    "serviceaftalerne (ELOHVAC 2023-2026).",
+    "Kritisk døgndrift i Biofos (2017-2022) med forebyggende vedligehold, "
+    "LOTO og APV; kvalitet som målepunkt i ELOHVAC-serviceaftaler "
+    "(2023-2026).",
 
-    "Daglig personaleledelse af 12 medarbejdere med trivsel, engagement og "
-    "et godt arbejdsmiljø: produktionsteam på 12 i ARJ Engineering "
-    "(2003-2010) med vagtplanlægning, 5 elektrikere og 3 lærlinge i ELOHVAC "
-    "med 1:1, MUS og arbejdsmiljøopfølgning.",
+    "Produktionsteam på 12 i ARJ (2003-2010) med vagtplanlægning; 5 "
+    "elektrikere og 3 lærlinge i ELOHVAC med 1:1, MUS og "
+    "arbejdsmiljøopfølgning.",
 
-    "Synlig leder, der også selv deltager aktivt i de praktiske opgaver på "
-    "pladsen: værkstedsledelse i ELOHVAC og Ventek-Air, drift på pladsen i "
-    "Biofos og daglig tilstedeværelse blandt medarbejderne frem for bag "
-    "skrivebordet.",
+    "Værkstedsledelse i ELOHVAC (2023-2026) og Ventek-Air (2022), drift "
+    "på pladsen i Biofos; daglig tilstedeværelse blandt medarbejderne "
+    "frem for bag skrivebordet.",
 
-    "Udvikle og optimere arbejdsgange med fokus på genbrug, genanvendelse og "
-    "ressourceudnyttelse: Lean og 5S, standardiserede arbejdsgange med løft "
-    "i leveringsevne (Ventek-Air 2022) og automatiserede arbejdsgange med "
-    "over 40 % produktivitetsløft (ELOHVAC).",
+    "Lean og 5S, standardiserede arbejdsgange med løft i leveringsevne "
+    "(Ventek-Air 2022); automatiserede arbejdsgange med over 40 % "
+    "produktivitetsløft (ELOHVAC).",
 
-    "Tæt og konstruktivt samarbejde med Affald og Genbrug på rådhuset om "
-    "både den daglige drift og udviklingen: Biofos er kommunejet forsyning, "
-    "hvor samarbejde med bestyrelse, myndighed og leverandører var hverdagen "
-    "(2017-2022).",
+    "Biofos er kommunejet forsyning (2017-2022): samarbejde med bestyrelse, "
+    "myndighed og leverandører om drift og udvikling var hverdagen.",
 
-    "Dialogen med borgere, leverandører og øvrige samarbejdspartnere: "
-    "direkte kontakt og dialog med borgere; kunde- og leverandørdialog i "
-    "teknisk salg og drift siden 2017; imødekommende og god til at "
-    "kommunikere med forskellige mennesker.",
+    "Kontakt og dialog med borgere i hverdagen; kunde- og leverandørdialog "
+    "i teknisk salg og drift siden 2017; imødekommende og god til at "
+    "kommunikere.",
 
-    "Kombinere tydelig personaleledelse med en praktisk tilgang og bidrage "
-    "til det fælles arbejde i Affald og Genbrug: ledelse med hænderne i "
-    "opgaverne i både drift (Biofos) og entreprise (ELOHVAC); deltager i "
-    "tavler og ugeplaner sammen med teamet.",
+    "Hænderne i opgaverne: ledelse i både drift (Biofos 2017-2022) og "
+    "entreprise (ELOHVAC 2023-2026); deltager i tavler og ugeplaner "
+    "sammen med teamet.",
 
-    "Erfaring med ledelse og drift fra en driftsorienteret virksomhed: "
-    "vedligeholdelses- og driftsleder i Biofos med pumper, HVAC, SCADA og "
+    "Vedligeholdelses- og driftsleder i Biofos med pumper, HVAC, SCADA og "
     "24/7-drift i skiftehold; driftsleder-rammen er prøvet i døgnbemanding.",
 
-    "Tydelig, nærværende og motiverende leder, der kan skabe struktur og "
-    "fælles retning: situationsbestemt ledelse, tavlemøder, 1:1 og MUS; "
-    "strukturen skabes i samtalerne og i den faste ugeplan, ikke i "
-    "procedurerne (2017-nu).",
+    "Situationsbestemt ledelse, tavlemøder, 1:1 og MUS; strukturen skabes i "
+    "samtalerne og i den faste ugeplan, ikke i procedurerne (2017-nu).",
 
-    "Praktisk tilgang til ledelse og lyst til selv at tage del i den "
-    "daglige drift: værkstedspraksis og fejlfinding på anlæg ved siden af "
-    "ledelsesansvaret; går selv forrest, når opgaven kræver det (ELOHVAC, "
-    "Biofos).",
+    "Værkstedspraksis og fejlfinding på anlæg ved siden af "
+    "ledelsesansvaret; går selv forrest, når opgaven kræver det (ELOHVAC "
+    "2023-2026, Biofos 2017-2022).",
 
-    "Prioritere trivsel, samarbejde og et godt arbejdsmiljø: APV, LOTO og "
-    "sikkerhedsdisciplin i skiftehold (Biofos 2017-2022), "
-    "arbejdsmiljøopfølgning og 1:1-samtaler (ELOHVAC 2023-2026); trivsel "
-    "måles i hverdagen.",
+    "APV, LOTO og sikkerhedsdisciplin i skiftehold (Biofos 2017-2022), "
+    "arbejdsmiljøopfølgning og 1:1-samtaler (ELOHVAC 2023-2026).",
 
-    "Serviceminded, imødekommende og god til at kommunikere med forskellige "
-    "mennesker: service som konkurrenceparameter i eget salg og rådgivning "
-    "siden 2017; direkte dialog med borgere i hverdagen og samme "
-    "imødekommenhed over for leverandører.",
+    "Service som konkurrenceparameter i eget salg og rådgivning siden "
+    "2017; direkte dialog med borgere i hverdagen; imødekommenhed over for "
+    "leverandører.",
 
-    "Arbejde selvstændigt, tage ansvar og bevare overblik, også når der "
-    "er travlt: ansvar fra dag 1 i egne virksomheder, 37 samtidige "
-    "CAPEX-projekter (Novo Nordisk) og 11 parallelle anlægsprojekter "
-    "(Ventek-Air) med kapacitetsstyring.",
+    "Ansvar fra dag 1 i egne virksomheder, bevaret overblik i travle "
+    "uger; 37 samtidige CAPEX-projekter (Novo) og 11 parallelle "
+    "anlægsprojekter (Ventek-Air) med kapacitetsstyring.",
 
-    "Teknisk forståelse og erfaring med maskiner og materiel: el- og "
-    "maskinteknisk uddannelse, elektromekaniker med reparation af "
+    "El- og maskinteknisk uddannelse, elektromekaniker med reparation af "
     "industrielle anlæg (ARJ 2003-2010), pumper, HVAC og SCADA i drift "
     "(Biofos).",
 
-    "Kørekort og en positiv tilgang til samarbejde på tværs af fagligheder "
-    "og funktioner: kørekort B (manuelt gear); tværfaglig ledelse af 25 "
-    "specialister (Novo Nordisk) og samarbejde mellem salg, produktion og "
-    "teknik i egne virksomheder.",
+    "Kørekort B (manuelt gear); tværfaglig ledelse af 25 specialister "
+    "(Novo Nordisk) og samarbejde mellem salg, produktion og teknik i "
+    "egne virksomheder.",
 
-    "Se dig selv som en del af en større organisation, hvor vi lykkes "
-    "gennem samarbejde: erfaring fra kommunejet forsyning (Biofos) og "
+    "Erfaring fra kommunejet forsyning (Biofos 2017-2022) og "
     "ledergrupper i egne virksomheder; viljen til det fælles arbejde er "
     "prøvet i praksis.",
 ]
 
 
-def set_cell_margins(tbl, top=4, bottom=4, left=60, right=60):
+def set_cell_margins(tbl, top=2, bottom=2, left=40, right=40):
     tblPr = tbl._tbl.tblPr
     mar = OxmlElement('w:tblCellMar')
     for tag, val in (('top', top), ('left', left), ('bottom', bottom),
@@ -474,21 +456,27 @@ def build(path):
     tbl.style = 'Table Grid'
     set_cell_margins(tbl)
     hdr = tbl.rows[0].cells
-    for i, t in enumerate(["Krav", "Dækning og dokumentation"]):
+    for i, t in enumerate(["Krav i opslaget", "Dækning og dokumentation"]):
         hdr[i].text = ""
         r = hdr[i].paragraphs[0].add_run(t)
         r.font.bold = True
         r.font.color.rgb = RGBColor(0xFF, 0xFF, 0xFF)
         set_cell_bg(hdr[i], "1F3864")
-    for i, row in enumerate(KRAV_ROWS, 1):
+    hdr[0].width = Cm(7.6)
+    hdr[1].width = Cm(9.0)
+    tbl.autofit = False
+    for i, (krav, row) in enumerate(zip(KRAV, KRAV_ROWS), 1):
         cells = tbl.add_row().cells
         cells[0].text = ""
-        r = cells[0].paragraphs[0].add_run("Krav %d" % i)
+        r = cells[0].paragraphs[0].add_run(krav)
         r.font.bold = True
+        r.font.color.rgb = NAVY
         r.font.size = Pt(8)
         cells[1].text = ""
         r = cells[1].paragraphs[0].add_run(row)
         r.font.size = Pt(8)
+        cells[0].width = Cm(7.6)
+        cells[1].width = Cm(9.0)
         if i % 2 == 0:
             set_cell_bg(cells[0], "EDF1F8")
             set_cell_bg(cells[1], "EDF1F8")
