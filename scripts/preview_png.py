@@ -19,7 +19,8 @@ from docx.oxml.ns import qn                            # noqa: E402
 from docx.text.paragraph import Paragraph              # noqa: E402
 import preview_docx as P                               # noqa: E402
 
-SCALE = 2.0
+# High resolution avoids hinted glyph-width artefacts in bold table text.
+SCALE = 4.0
 FONT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                         'assets', 'fonts')
 FONT_FILES = {
@@ -99,7 +100,9 @@ class Raster:
             cx = x
             for (text, fname, size, color, cs) in ln:
                 self.text(cx, self.y - size * 0.80, text, fname, size, '#' + color)
-                cx += P.pdfmetrics.stringWidth(text, fname, size) + cs * len(text)
+                # Use the raster font metrics so bold glyph widths and spaces
+                # are not collapsed by ReportLab/Pillow rounding differences.
+                cx += font(fname, size).getlength(text) / SCALE + cs * len(text)
             self.y -= lh
         self.y -= info['after']
 
@@ -150,7 +153,9 @@ class Raster:
                     for (text, fname, size, color, cs) in ln:
                         self.text(cx, self.y - size * 0.80, text, fname, size,
                                   '#' + color)
-                        cx += P.pdfmetrics.stringWidth(text, fname, size) + cs * len(text)
+                        # Use the raster font metrics so bold glyph widths and spaces
+                        # are not collapsed by ReportLab/Pillow rounding differences.
+                        cx += font(fname, size).getlength(text) / SCALE + cs * len(text)
                     self.y -= lh
                 self.y -= info['after']
             self.y -= margins['bottom']
@@ -193,7 +198,9 @@ class Raster:
                         cx = x + 5.0
                         for (text, fname, size, color, cs) in ln:
                             self.text(cx, yy - size * 0.80, text, fname, size, '#' + color)
-                            cx += P.pdfmetrics.stringWidth(text, fname, size) + cs * len(text)
+                            # Use the raster font metrics so bold glyph widths and spaces
+                            # are not collapsed by ReportLab/Pillow rounding differences.
+                            cx += font(fname, size).getlength(text) / SCALE + cs * len(text)
                         yy -= info['line'] or 11.0
                     yy -= info['after']
                 x += cw
