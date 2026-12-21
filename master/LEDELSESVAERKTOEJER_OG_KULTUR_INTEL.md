@@ -9092,3 +9092,66 @@ dokumenteret som mønster).
 1944/baggården vendt til det operative spørgsmål), struktur Snitfladerne (kunden · de eksterne
 sælgere · produktcheferne · teamet · ledergruppen).** style_guard 3/3 mod #488. Ingen tidligere
 Klee-ansøgning i serien.
+## PACCO A/S — Serviceleder til Ventilation, Roskilde (research 19.12.2026)
+
+**Stilling:** Dansk HR Service ApS søger for PACCO A/S en **serviceleder til ventilation** i
+Roskilde. **Nyoprettet stilling** i serviceafdelingen (udvides med én serviceleder mere + flere
+teknikere). **Samtaler løbende, besat snarest**; Jobindex QuickApply. **Kontakt: Christopher
+Sunddahl, Dansk HR Service, tlf. 28 58 72 21, cs@dhrs.dk** → "Kære Christopher Sunddahl,".
+
+**Virksomheden:** **PACCO A/S** (CVR **19219895**), **Ledreborg Allé 130J, 4000 Roskilde**, tlf.
+46 37 11 05, mail@pacco.dk; **etableret 26.03.1996** som A/S; **ca. 50 medarbejdere**; del af
+**Blach Invest ApS**; adm. direktør **Christoffer Friis Blach-Petersen**. **Mere end 40 års
+erfaring** (virksomhedens eget udsagn) med **køleteknik, ventilation, varmepumper,
+energioptimering og service**. Formål: produktion, levering og servicering af køle- og
+ventilationsanlæg. Kunder: **datacentre, kritisk infrastruktur, industri, erhvervsbygninger,
+skoler, institutioner, kommuner og professionelle ejendomsejere** på **hele Sjælland og de
+brofaste øer**. Ydelser: projektering, installation, optimering, **fast serviceaftale med fast
+kontakt**, **døgnvagt 24/365** (akut 22 55 50 10), energieftersyn med rapport, overslag og
+tilbagebetalingstid. **Eget værksted** (pladebuksning). Brands: Eurapo, Stulz. **Certificeringer:
+DS/EN ISO 9001:2015 (nr. K0412112), VENT-ordningen, Dansk Køl og Varmes garantimærke, KMO
+(Kølebranchens Miljøordning), VE-godkendt (varmepumper), Datacenter Industrien.**
+**Vækst (LinkedIn, Toste Lund Hoffmann):** **I 2025 voksede projektafdelingen fra 3 til 12
+medarbejdere**; PACCO har tidligere brugt Dansk HR Service til en vækstlederstilling
+(Afdelingschef Projekt). Serviceafdelingen udvides nu med en serviceleder + flere teknikere.
+
+**Rollen:** lede og bygge **dit eget serviceteam over 12–18 måneder** (teknikere + lærlinge);
+**egne kunder**: rådgivning om tekniske løsninger, tilbud, samarbejdsudvikling; **indgår i
+ledelsesteamet med direkte reference til driftschefen** sammen med den anden serviceleder og
+servicekoordinatoren. Opgaver: lede/motivere/udvikle teamet, rådgive + beregne tilbud + følge
+aftaler til dørs, opbygge kunderelationer, planlægge/koordinere serviceopgaver, teknisk sparring
+og **høj kvalitet**, bidrage til **udvikling og digitalisering af arbejdsgange**.
+
+**Profil (JD):** solid teknisk indsigt i **ventilation** + **erfaring med ledelse** (evt.
+allerede serviceleder/teamleder/projektleder inden for ventilation); flere af: ledelse/udvikling
+af tekniske medarbejdere · **service og drift af ventilationsanlæg** · kunderådgivning og
+tilbudsberegning · planlægning, koordinering, **økonomisk opfølgning** · **IT-systemer til
+opgavestyring og fakturering**. Serviceminded, struktureret, **skaber tillid** hos medarbejdere og
+kunder, **teknisk tyngde** til sparring med dygtige fagfolk, overblik i alsidig hverdag.
+**Gyldigt kørekort.** Base Roskilde, opgaver på hele Sjælland og øerne.
+
+**Kultur (JD):** **PACCOLISME** = **ordentlighed, faglig stolthed, samarbejde, kvalitet, skabe
+reel værdi for kunderne**; **korte beslutningsveje, højt til loftet, plads til at have det sjovt
+sammen**; tilbud: **stor frihed, selvstændigt ansvar, sætte sit eget præg**, dygtige kolleger,
+**gode muligheder for sparring og løbende kompetenceudvikling**, løn efter kvalifikationer,
+**pensionsordning og sundhedsforsikring**.
+
+**Match fra kilderne:** **ventilation = kerne i ELOHVAC (el-, ventilations- og klimaanlæg med
+forebyggende vedligehold) og Data Power (el-teknik og ventilation)**; **Køleteknik & klimaanlæg
+(AMU, Mercantec 2021)**; **serviceaftaler med responstid/kvalitet/leveringsevne som KPI'er
+(ELOHVAC)**; **24/7 akut fejlfinding (Biofos)**; **tilbud/kalkulation/P&L/efterkalkulation
+(ELOHVAC)**; **ledelse af 5 elektrikere + 3 lærlinge, 14 mand (Ventek-Air), 25 specialister
+(Novo)**; **lærlingeoplæring**; **digitalisering/AI = CTO for AI-afdeling, automatiserede
+arbejdsgange, 40 %**; **SAP**; **kørekort B (manuelt gear)**; Måløv → Roskilde (på Sjælland).
+
+**Afgrænsninger (må ikke påstås):** **ikke tidligere "serviceleder"-titel** (brug
+teamleder/projektleder/driftsleder-ramme); **fakturering = spørg bruger** (opgavestyring via CMMS
+ok); **VENT/KMO/ISO-certifikater er PACCOs, ikke kandidatens** (kun nævnes som virksomhedens);
+**ingen påstand om ventilation-projekter hos Ventek-Air før bekræftelse**; **teamets størrelse
+og den anden serviceleders navn = ikke oplyst**; **antal nuværende serviceteknikere = ikke
+oplyst**.
+
+**Format:** Dansk masterdesign, 4 sider. **Register "Tillid og teknik", åbning K (Modstriden:
+bygge sit eget team i 12–18 måneder mens man driver egne kunder fra dag ét), struktur
+"Kontrakten, kalenderen, kassen og folkene" (fire snit: kundernes aftaler · kalenderen ·
+kassen · folkene).** style_guard 3/3 mod #489. Ingen tidligere PACCO-ansøgning i serien.
