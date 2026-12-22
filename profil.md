@@ -157,5 +157,11 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Har erfaring med koordinering gennem eksterne laboratorier/CRO'er. Uden arbejdsgiverattribution.
 - Pendling fra Måløv til Kvistgaard i hybrid-ordning bekræftet for denne stilling (21.12.2026).
 
+## ESG/klimaregnskab, bekræftet 21.12.2026 (MT Højgaard, ESG Controller)
+- Har praktisk erfaring med **CSRD-rapportering, GHG-protokollen og scope 1, 2 og 3** (indsamling, validering og rapportering af klimadata som del af rollen).
+- **Uden arbejdsgiver, periode, branche eller systemtilknytning**; må ikke knyttes til en navngiven arbejdsgiver eller periode uden ny bekræftelse. Ingen påstand om revisorerfaring eller emissionsfaktor-systemer, medmindre bekræftet særskilt.
+- **Office-pakken (især Excel og PowerPoint)** bruges dagligt på avanceret niveau (brugerbekræftelse 21.12.2026).
+- For denne stilling bekræftet: opstart1. marts2027 og12-måneders barselsvikariat accepteret (21.12.2026).
+
 ## Dalux FM, bekræftet 21.12.2026 (Coop Ejendomme)
 - Har direkte erfaring med **Dalux FM**. Konkrete moduler, opgaver, arbejdsgiver, projekter og periode er ikke oplyst; påstå ikke bestemte workflows eller resultater.
