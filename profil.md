@@ -151,5 +151,11 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - Ingen erfaring med affald, genbrug eller genbrugsstation (ansættelse, opgave eller sidearbejde). Må kun bruge JD'ets "driftsorienteret virksomhed"-ramme; ingen branchepåstand.
 - Direkte kontakt og dialog med borgere/offentligheden = ja. Må påstås direkte, uden arbejdsgiverattribution (ud over den dokumenterede kundekontakt).
 
+## QC/laboratorie, deviations/CAPA og CRO, bekræftet 21.12.2026 (Bavarian Nordic, Head of Quality Control)
+- Har ledet QC- eller laboratoriedrift (prøveflow, resultater og laboratoriemedarbejdere). Konkret arbejdsgiver, periode, branche, teamstørrelse og analysertyper er ikke oplyst; tilskriv ikke en bestemt stilling eller påstå vacciner/analytiske metoder.
+- Har haft deviations, CAPA og change controls som daglig praksis. Uden arbejdsgiverattribution; ingen påstand om deltagelse i FDA-/EMA-inspektioner.
+- Har erfaring med koordinering gennem eksterne laboratorier/CRO'er. Uden arbejdsgiverattribution.
+- Pendling fra Måløv til Kvistgaard i hybrid-ordning bekræftet for denne stilling (21.12.2026).
+
 ## Dalux FM, bekræftet 21.12.2026 (Coop Ejendomme)
 - Har direkte erfaring med **Dalux FM**. Konkrete moduler, opgaver, arbejdsgiver, projekter og periode er ikke oplyst; påstå ikke bestemte workflows eller resultater.
