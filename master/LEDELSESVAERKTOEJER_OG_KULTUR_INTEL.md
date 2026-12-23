@@ -9377,3 +9377,46 @@ lokale previews er visuelt læst; sidste side er 0,98 fyldt, og matrixens sidste
 Kulturlisten er substantivt gennemgået med **Sammen om din og min bæredygtige fremtid** genindsat. Policyens to bløde advarsler (`dygtig`, `dygtige`) er begge substrings i dette officielle ord og ikke selvros; humaniseringen er 100/100.
 Word-kompatibel rendering og audio/TTS read-aloud står stadig åbent. Ansøgningen er ikke sendt;
 PR oprettes fra denne branch; ansøgningen er ikke sendt. INTEL §287 og stil #493 er logget.
+
+## §288 — ChemoMetec A/S, Assisterende produktionsleder, Allerød (23.12.2026)
+
+**Kultursvar med kilde (web_search: lex.dk, vores-allerod.dk, sn.dk, medtechnews.dk +
+opslaget):** (1) Mission: globalt førende producent af udstyr til celletælling og
+-celleanalyse; COO Martin Glensbjerg: "vi betragter os selv som en industrivirksomhed"
+(ikke medicotech); grundlagt1997, ~145-150 ansatte, børsnoteret, kontorer USA/Frankrig/
+Tyskland. (2) Værdier fra egne karrieretekster: "frihed under ansvar", "agile og
+løsningsorienterede", "tænke ud af boksen", "entreprenørånd", "flad organisationsstruktur
+med kort vej fra tanke til handling", "drive og motivation – vigtigere end baggrund og
+erhvervserfaring". (3) Tone: uformel, dansk hverdagssprog med engelske fagord (QC, PE,
+GMP), kort og direkte; "uformel og afslappet atmosfære". (4) Egne begreber: celletælling/
+celleanalyse, NucleoCounter, XcytoMatic, analysekassetter (40 % af omsætningen), "videre
+rejse", "kort vej fra tanke til handling". (5) Stolte af: vækst via XcytoMatic, global
+rækkevidde (halv omsætning i Nordamerika), "i en god sags tjeneste" (kræftbehandling),
+Novo som første store kunde; PE = Product Engineering (egen afdeling, bekræftet i deres
+industritekniker-posting). (6) KPI-sprog fra opslaget: levering til tiden, kvalitet,
+produktivitet, mål og resultater, kapacitet, budget. (7) Kultur-signaler: flad struktur,
+personlig og professionel udvikling, arrangementer på tværs, GMP som fordel (ikke krav).
+(8) Sproglig synkronisering:5-8 egne ord = "højt tempo", "korte beslutningsveje", "reelt
+ansvar", "mennesker, drift og teknik", "til tiden", "klare forventninger", "frihed under
+ansvar", "agile og løsningsorienterede"; brevet svarer på "vi lægger mere vægt på dine
+kompetencer og det rette match end på erfaring fra en lignende stilling".
+
+**Bruger-svar23.12.2026:** Allerød = pendler (Måløv → Gydevang43) ✓ · tiltrædelse =
+hurtigst muligt ✓ · instrument-/forbrugsproduktion = brug dokumenteret erfaring (værksted
+ARJ12, ventilation Ventek14, pharma Novo25, drift24/7 Biofos, el/ventilation ELOHVAC5+3)
+— INGEN instrument- eller celletællingspåstand; oplæringsforløbet bærer indlæringen ærligt.
+
+**Stil, byg og kontrol.** Register **Gulvet og rammerne**, åbning **H — dagsforløbet**
+("En dag som assisterende produktionsleder på Gydevang…"), struktur **Mennesker, drift,
+teknik** (JD'ets egne tre). `style_guard.py` godkendte **3/3 skift** mod #493 (Coop:
+Butikkens energikort / AC / Bruger → måling → tiltag → drift). Byggescript:
+`scripts/build_ChemoMetec_AssisterendeProduktionsleder.py`. Pipeline: K&L/Artelia-grenen
+(**0 tabeller**, kort ansøgning side1 + CV, opslaget beder om "CV og en kort ansøgning").
+Leverance: `output/Shahram_Ajloo_ChemoMetec_AssisterendeProduktionsleder.docx`. Gates:
+humaniser, ats (--words-file), kultur17, krav20 (≥110 tegn), banned (DA + dynamisk,
+ordgrænse), dash, estimate_pages, style. ATS-pitfall fra #491 respekteret: words-filen
+bruger dokumentets præcise former (overblikket, kvalitetskravene, prioriterer). Adresse:
+Gydevang43,3450 Allerød; hilsen "Kære Frederikke Hvidberg,"; emne uden tankestreg; frist
+22. januar2027. Ingen tidligere ChemoMetec-ansøgning (grep0). INTEL §288 skrevet;
+stil-række afventer brugerens ja til ulogning (x8 nu: Kalundborg, Newsec, Artelia, K&L,
+Topsoe, NOVENCO, NNE, ChemoMetec).
