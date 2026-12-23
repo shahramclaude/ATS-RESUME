@@ -9420,3 +9420,48 @@ Gydevang43,3450 Allerød; hilsen "Kære Frederikke Hvidberg,"; emne uden tankest
 22. januar2027. Ingen tidligere ChemoMetec-ansøgning (grep0). INTEL §288 skrevet;
 stil-række afventer brugerens ja til ulogning (x8 nu: Kalundborg, Newsec, Artelia, K&L,
 Topsoe, NOVENCO, NNE, ChemoMetec).
+
+## §289 — Frontmatec (Fortifi), Service Manager BU Instruments, Smørum (23.12.2026)
+
+**Kultursvar med kilde (opslaget + frontmatec/fortifi-beskrevet i opslaget):** (1)
+Frontmatec = automation til food industry, hele meat industry value chain (carcass
+grading, slaughter/cutting/deboning, hygiene, control, logistics, packaging); kunder =
+slagterier og kødproducenter; del af **Fortifi Food Processing Solutions** (KKR-backed,
+3.000+ ansatte) med **Ownership Programme** (medarbejdere bliver ejere). (2) Egne
+kultursignaler i opslaget: **"accountability and continuous learning"**, "put good
+service first", "work in a structured way", "communicate clearly", "people leadership,
+technical understanding and operational discipline", "reliable service, high uptime and
+fast response", "drive continuous improvement and more efficient ways of working". (3)
+Team:8 servicemedarbejdere (rejsende teknikere i DK/DE/PL), base Smørum (16 kolleger),
+~60 rejsedage/år, tæt samarbejde R&D, Product Management, Sales, Operations, Supply
+Chain. (4) KPI-sprog: uptime, response, preventive maintenance, escalations, service
+standards, service revenue (maintenance agreements, upgrades, support programs). (5)
+Profil-ord: electrician/electronics mechanic+,5+ years technical/field service,
+electronics/automation/industrial Linux familiar, troubleshooting elektromekaniske
+systemer, international, fluent English (krav), German (fordel).
+
+**Bruger-svar23.12.2026:** (1) rejse = **"ja60"** (ca.60 rejsedage/år er fint) ✓; (2)
+tysk = custom **"Jeg kan kun dansk og engelsk"** → **tysk nævnes ALDRIG** (fordel, ikke
+krav; ingen påstand, intet huller-dwelling; persisk står fortsat i CV efter master
+linje18); (3) Linux = **"kun elektronik/automation"** → ordet **"Linux" er EXCLuderet
+fra krav/words/dokument** (samme teknik som DCS-udeladelsen ved NNE); elektronik/
+automation dækket ærligt (tavler, styring, SCADA/CTS, fejlfinding). Ingen food
+industry/Meat-erfaring påstået (kun JD-fakta om Frontmatec); measurement-plus =
+instrumentering/kalibrering/ITP (NOV05.12, uden attribution); serviceår = ELOHVAC
+(serviceaftaler/akutte udkald) + Biofos (drift/PM/akut24/7) + Ventek >5 år ærligt;
+**master linje412 kanonisk:** "Serviceaftaler med responstid, kvalitet og leveringsevne
+som KPI'er (P&L)" brugt ordret som citatbasis.
+
+**Stil, byg og kontrol.** Register **Downtime**, åbning **F — konsekvensen** ("A measuring
+system that stops classifying carcasses..."), struktur **The team, the standard, the
+field** (tre H2'er). `style_guard.py` godkendte **3/3 skift** mod #493. Undgår pending-
+åbninger O (K&L/Topsoe), M (NOVENCO), N (NNE), H (ChemoMetec) + logvindue E/AC. Pipeline:
+EN letter+CV (brugerens3/3-præcedens ved "CV + få linjer"-opslag),0 tabeller. Byggescript:
+`scripts/build_Frontmatec_ServiceManagerBUInstruments.py`. Leverance:
+`output/Shahram_Ajloo_Frontmatec_ServiceManagerBUInstruments.docx`. Gates: humaniser, ats
+(--words-file), kultur10, krav19 (≥110 tegn), banned (EN), **Linux=0**, dash,
+estimate_pages, style. Adresse Frontmatec/BU Instruments·Smørum; "Dear Hiring Team,"
+(intet navn); emne uden tankestreg; ingen frist (løbende). Ingen tidligere
+Frontmatec/Fortifi-ansøgning (grep0; Demant/Smørum = andet firma). INTEL §289 skrevet;
+stil-række afventer brugerens ja (x9: Kalundborg, Newsec, Artelia, K&L, Topsoe, NOVENCO,
+NNE, ChemoMetec, Frontmatec).
