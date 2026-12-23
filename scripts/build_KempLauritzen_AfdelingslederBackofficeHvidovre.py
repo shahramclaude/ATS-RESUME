@@ -76,8 +76,8 @@ SECTIONS = [
         "opfølgning, før de lander hos den, der skal udføre dem, og jeg udvikler teamet, "
         "processerne og den digitale understøttelse af arbejdsgangene, så kæden holder. "
         "Det er en ny afdeling, og det er netop der, jeg har bygget hold før: jeg har "
-        "startet både en egen virksomhed og en afdeling op fra første dag, med "
-        "rekruttering, rammer og retningen sat fra begyndelsen, så teamet ved, hvad der "
+        "startet både en egen virksomhed og en afdeling op fra første dag, med rammer "
+        "og retning fra begyndelsen, så teamet ved, hvad der "
         "gælder, før travlheden kommer. Kernen i jobbet er at lede, motivere og udvikle "
         "servicekoordinatorer og sikre et godt arbejdsmiljø, og det har jeg gjort før: "
         "jeg er en synlig og nærværende leder, som skaber tryghed, struktur og retning. "
@@ -101,9 +101,9 @@ SECTIONS = [
         "og akutte udkald, hvor opgaverne blev planlagt, koordineret og fulgt op til en "
         "aflevering, der kunne dokumenteres. Når der er travlt, gælder det at have "
         "overblik over ressourcer og prioritere opgaverne efter det, der binder "
-        "kontrakten, og jeg har styret ressourcerne i en hverdag med fire projekter af "
-        "samme skala hver måned, hvor jeg løb en kapacitet og flaskehalsmodel, så "
-        "opgaverne aldrig stod stille i kø. Jeg følger op på KPI'er, serviceniveau, "
+        "kontrakten, og jeg har styret ressourcerne gennem11 samtidige "
+        "anlægsprojekter fra specifikation til aflevering, hvor jeg løb en kapacitet "
+        "og flaskehalsmodel, så opgaverne aldrig stod stille i kø. Jeg følger op på KPI'er, serviceniveau, "
         "fakturering og økonomi som én sammenhæng: jeg har fulgt op på KPI'er gennem "
         "dashboards, jeg kender fakturering fra opgave- og akkordstyringen, hvor det "
         "udførte beregnes og afregnes, og jeg har siddet med det fulde ansvar for "
@@ -153,54 +153,78 @@ CLOSING = [
 # 4. CV — seks job, fem kompetencegrupper
 # ═══════════════════════════════════════════════════════════════════════════
 JOBS = [
-    ("ELOHVAC ApS · Gødstrup / Skærbæk", "10/2023 - 11/2026", "Medejer og afdelingsleder",
-     ["Byggede afdelingen op fra første dag med rekruttering, rammer og retning, så teamet vidste, hvad der gjaldt, før travlheden kom",
-      "Ledte projekt- og servicegennemløbet fra opgave til aflevering, herunder planlægning, koordinering og opfølgning på arbejdsordrerne",
-      "Holdt styr på KPI'er, fakturering og økonomi med det fulde ansvar for P&L, tilbud og månedsrapportering"]),
-    ("Ventek-Air A/S · Nordskov", "02/2017 - 10/2021", "Projekt- og værkstedsleder",
-     ["Ledte14 mand gennem planlægning, opgavestyring og prioritering, når opgaverne stod i kø",
-      "Afstemte ressourcer på tværs af projekter med en kapacitet og flaskehalsmodel, så opgaverne aldrig stod stille",
-      "Styrede fakturering og afregning af det udførte gennem IT-systemer til opgavestyring og fakturering"]),
-    ("Kurser og uddannelse · AKS", "2024 - 2026", "Lederuddannelse (AMU) og kurser",
-     ["Leder4 og kurser i ledelse, feedback, personalejura og psykologisk arbejdsmiljø",
-      "Certificeret standardworkcoach (Nordic Lean) og interne akademikurser i projektledelse, bæredygtighed og AI",
-      "Åbent kursus i AI-værktøjer samt grundkursus i projektstyring"]),
-    ("Biofos A/S · Lynetten", "01/2012 - 02/2017", "El-tekniker",
-     ["Serviceopgaver og forebyggende vedligehold på anlægget, inklusiv registrering og opfølgning på5S og standardarbejde",
-      "Afvigelser blev fulgt til dørs, så de ikke vendte tilbage i samme form"]),
-    ("Trafik- og Byggestyrelsen · København", "02/2011 - 01/2012", "Sagsbehandler",
-     ["Sagsbehandling med ansvar for myndighedsberedskabet i tunnelområdet, rapportering til bestyrelse og departement",
-      "Tovholder på beredskabsplan for risikomomenter, herunder evakueringsplanlægning og beredskabsøvelser"]),
-    ("Bygma Gruppen A/S · Glostrup", "05/2006 - 01/2010", "Projektleder (produktionsteknik)",
-     ["Projektstyring i egenproduktion med ansvar for byggeplanlægning, budgettering og opfølgning på fremdrift og økonomi"]),
+    ("Data Power Consultant ApS · København", "2024 – nu (sideløbende med ELOHVAC)",
+     "CTO for AI-afdelingen og elautoriseret maskinmester, ansvarlig for el-teknik og ventilation",
+     ["Ansvarlig for AI- og AI coding-afdelingen med4-10 personer og for hele den el-tekniske pakke fra ELOHVAC: entreprise med fuldt P&L-ansvar, personaleledelse af5 elektrikere og3 lærlinge samt akkord og opmåling",
+      "Implementering af tekniske og industrielle applikationer for kunder: kravafdækning, arkitektur, datamodel, integration mod kundens systemer og idriftsættelse, afsluttet med dokumentation og overdragelse",
+      "Kundeløsninger med LLM-API'er og AI-agenter fra proceskortlægning til produktionssat løsning, med måling på, om løsningen blev brugt i kundens hverdag",
+      "AI som værktøj i ledelsesarbejdet: rapportering, beslutningsoplæg og KPI-analyse med samme struktur hver gang, så beslutningsgrundlaget lå klar, når mødet startede",
+      "Matrixledelse med én samlet plan og skriftlige aftaler for to sideløbende organisationer; ELOHVAC kørte uafbrudt gennem hele perioden"]),
+    ("ELOHVAC ApS · København", "maj 2023 – nov. 2026 (virksomheden lukket)",
+     "Ejer, teknisk direktør og elautoriseret maskinmester",
+     ["Entreprise- og projektstyring på el-, ventilations- og klimaanlæg med tilbud og beregning, planlægning, materialestyring, underentreprenører, KS og afleveringsdokumentation med fuldt P&L-ansvar",
+      "Akkord og opmåling: akkordbreve, opmåling af udført arbejde, tildeling af akkord til sjak, regulering af mer- og mindrearbejde og opgørelse sammen med den, der udførte arbejdet",
+      "Personaleledelse af5 elektrikere og3 lærlinge med daglig planlægning,1:1 og MUS, arbejdsmiljøopfølgning og situationsbestemt ledelse på skiftende byggepladser",
+      "AI-værktøjer i Python og Claude API til tilbudsberegning, tidsplaner, KS-tjeklister og KPI-dashboards: dokumenteret produktivitetsløft over40 procent",
+      "Sikkerhed og kvalitet med LOTO, APV og risikovurdering ved pladsopstart; nul kritiske afvigelser i serviceaftalerne"]),
+    ("Novo Nordisk A/S · Kalundborg og Bagsværd", "nov. 2022 – jul. 2024",
+     "Senior idriftsættelsesingeniør og projektleder, elsystem",
+     ["37 samtidige anlægs- og CAPEX-projekter af2 til10 mio. kr. pr. styk: fremdrift, økonomi, risici og ressourcer sammen med engineering, indkøb og anlæg",
+      "Tværfaglig ledelse af25 specialister; FAT/SAT og IQ/OQ/PQ under GMP/FDA/EMA uden kritiske afvigelser ved aflevering",
+      "40 procent lavere energiomkostninger via PDCA-program, SAP ERP til økonomi, aktiv og omkostning og månedsrapportering til ledelse og bygherre",
+      "El-tekniske anlæg med tavler og styring, UPS, ABA/ABV og PDS; fejlfinding med A3,5xHvorfor og Ishikawa"]),
+    ("Ventek-Air · København", "jan. 2022 – nov. 2022", "Projekt- og værkstedsleder",
+     ["Ledelse af14 mand i ventilationsprojekter med IT-systemer til opgavestyring og fakturering i hverdagen",
+      "11 samtidige anlægsprojekter af2 til10 mio. kr. fra specifikation til formel aflevering med styring af kapacitet og fremdrift",
+      "Udbud og tilbud, underentreprenører, aftalegrundlag, sikkerhedsdokumentation og afleveringspakker; daglige tavlemøder og flaskehalsanalyser"]),
+    ("Biofos (Lynetten) · København", "aug. 2017 – jan. 2022",
+     "Vedligeholdelses- og driftsleder",
+     ["Kritisk el- og mekanisk drift24/7 med pumper, HVAC, højspændingstavler og SCADA: oppetid, forebyggende vedligehold og akut fejlfinding",
+      "5S, Standard Work og PDCA på værksted og lager med reservedelsflow og lagerstyring",
+      "Skifteholdsdrift med sikkerhedsdisciplin: LOTO, risikovurdering, APV og nærved-hændelser"]),
+    ("ARJ Engineering · Teheran", "dec. 2003 – mar. 2010",
+     "Elektromekaniker og produktionsteamleder",
+     ["Ledelse af12 teknikere, montører og ingeniører i maskinværksted med vagtplanlægning, materialestyring og målstyring",
+      "Fejldiagnose og reparation af industrielle el- og mekaniske anlæg med rodårsagsanalyse og korrigerende handlinger"]),
 ]
 
 GROUPS = [
-    ("Ledelse og people-management",
-     ["Matrix og indirekte ledelse af projekter på tværs af faggrænser",
-      "Fire mand i direkte linje,1:1-samtaler, mål og udviklingsplaner",
-      "Arbejdsmiljø (APV, psykisk arbejdsmiljø, Leder4) og10 udviklingssamtaler på et halvt år",
-      "Rekruttering og opbygning af afdeling og virksomhed fra start",
+    ("Ledelse og metoder",
+     ["Matrixledelse med én samlet plan for to sideløbende organisationer",
+      "Personaleledelse af5 elektrikere og3 lærlinge med1:1, MUS og situationsbestemt ledelse",
+      "Tværfaglig ledelse af25 specialister og daglig ledelse af14 mand i ventilationsprojekter",
+      "Opbygning af afdeling og virksomhed fra start",
       "Internt salg og kundeservice: erfaring og ledelsesansvar"]),
-    ("Styrings- og procesværktøjer",
-     ["Målstyring, KPI-dashboards, PDCA og30-60-90-dagesplaner",
-      "Tavlemøder, opgavestyring og faste gennemgange med ejer på hver afvigelse",
-      "Kapacitet, flaskehalsmodel og prioritering af opgaver ved travlhed"]),
-    ("Erfaring med service og drift",
+    ("Styring og procesværktøjer",
+     ["Fuldt P&L-ansvar, tilbud og beregning, månedsrapportering",
+      "KPI-dashboards, tavlemøder, flaskehalsanalyser og30-60-90-dages plan",
+      "Lean og Six Sigma i praksis: DMAIC,5S, PDCA, Standard Work, A3",
+      "PRINCE2: certificeret projektleder"]),
+    ("Service og drift",
      ["Serviceaftaler og akutte udkald med opgaver planlagt, koordineret og fulgt op",
-      "Forebyggende vedligehold med5S og standardarbejde",
-      "Fakturering og afregning af det udførte, herunder beregning af akkord og opmåling"]),
+      "Anlæg i drift24/7 med forebyggende vedligehold, LOTO og APV",
+      "Akkord og opmåling: akkordbreve, tildeling til sjak og opgørelse",
+      "IT-systemer til opgavestyring og fakturering"]),
     ("IT-systemer",
      ["Dynamics 365 Finance & Operations i daglig brug",
-      "SAP som hovedsystem i en stor organisation",
-      "Power BI til KPI-dashboards og opfølgning",
-      "AI-værktøjer og digitale arbejdsgange"]),
-    ("Sproglige færdigheder",
+      "SAP ERP som hovedsystem",
+      "Power BI til KPI-dashboards",
+      "AI-værktøjer i Python og Claude API"]),
+    ("Sprog",
      ["Dansk: modersmål (mundtligt og skriftligt)",
-      "Engelsk: flydende (mundtligt og skriftligt)"]),
+      "Engelsk: professionelt (arbejdssprog i internationale projekter)",
+      "Persisk/farsi: modersmål"]),
 ]
 
-CERTS = "AMU-uddannelser: Leder4, APV, standardworkcoach (Nordic Lean), interne akademikurser i projektledelse, bæredygtighed og AI, åbent kursus i AI-værktøjer samt grundkursus i projektstyring."
+UDDANNELSE = [
+    "Elautoriseret maskinmester (LV/MV/HV) · Sikkerhedsstyrelsen · maj 2023",
+    "B.Tech (EQF6), teknologiledelse og maskinteknik · Copenhagen School of Marine Engineering & Technology Management · 2017–2022 · karakter7,6/12",
+    "El- og maskinteknisk design, elteknik (EQF6) · Tehran Technical University · januar1999 – december2003",
+    "Køleteknik og klimaanlæg (AMU) · Mercantec ·2021",
+    "HF med matematik og fysik · VUC ·2012–2017",
+    "STCW: vagt i maskinrummet, udpegede sikkerhedsopgaver, skibssikkerhedsofficer, sikkerhedsbevidsthed og tankskib · Søfartsstyrelsen · 2021–2023",
+    "PRINCE2: certificeret projektleder · AXELOS/PeopleCert",
+]
 
 # ═══════════════════════════════════════════════════════════════════════════
 # 5. HJÆLPETFUNKTIONER
@@ -268,7 +292,7 @@ sec.right_margin = Cm(2.4)
 
 # ── Side 1: Ansøgning ──────────────────────────────────────────────────────
 para(doc, NAME, font="Georgia", size=20, bold=True, space_after=0, color=(0x1F, 0x38, 0x64))
-para(doc, "Projekt- og afdelingsleder · service, planlægning og drift · el- og VVS-faglig baggrund",
+para(doc, "Projekt- og afdelingsleder · service, planlægning og drift · el- og ventilationsteknisk baggrund",
      size=10, italic=True, space_after=2, color=(0x59, 0x59, 0x59))
 para(doc, "+45 93 99 95 14 · ajlooshahram@gmail.com · linkedin.com/in/shahramajloo · Måløv",
      size=10, space_after=4, color=(0x59, 0x59, 0x59))
@@ -308,7 +332,7 @@ para(doc, "Curriculum Vitae", font="Georgia", size=17, bold=True, space_after=2,
      color=(0x1F, 0x38, 0x64))
 hr(doc, "1F3864", 10)
 para(doc, NAME, size=11.5, bold=True, space_after=0)
-para(doc, "El- og VVS-faglig maskinmester · projekt- og afdelingsleder · service, planlægning og drift",
+para(doc, "Elautoriseret maskinmester · projekt- og afdelingsleder · service, planlægning og drift",
      size=10, italic=True, space_after=6, color=(0x59, 0x59, 0x59))
 
 for i, (place, period, title, bullets) in enumerate(JOBS):
@@ -322,6 +346,12 @@ for i, (place, period, title, bullets) in enumerate(JOBS):
         bullet(doc, b)
 
 hr(doc)
+para(doc, "Uddannelse", font="Georgia", size=12, bold=True, space_before=4, space_after=4,
+     color=(0x1F, 0x38, 0x64))
+for line in UDDANNELSE:
+    bullet(doc, line)
+
+hr(doc)
 para(doc, "Kompetencer", font="Georgia", size=12, bold=True, space_before=4, space_after=4,
      color=(0x1F, 0x38, 0x64))
 for gname, glines in GROUPS:
@@ -330,11 +360,6 @@ for gname, glines in GROUPS:
     set_style(r, "Calibri", 10.5, bold=True)
     r = p.add_run(" · ".join(glines))
     set_style(r, "Calibri", 10.5)
-
-hr(doc)
-para(doc, "Kurser og certifikater", font="Georgia", size=12, bold=True, space_before=4,
-     space_after=3, color=(0x1F, 0x38, 0x64))
-para(doc, CERTS, size=10, space_after=0)
 
 doc.save(OUT)
 print(f"OK: {OUT}")
@@ -385,8 +410,17 @@ hits = [b for b in BANNED if re.search(r"(?<![a-zæøå])" + re.escape(b.lower()
 print(f"banned hits: {hits}")
 
 print("\n== dash ==")
-dashes = re.findall(r"(?<![\w])[\u2013\u2014\u2012\u2011\u2010](?![\w])", text)
-print(f"em/en-streger (ikke datointervaller): {len(dashes)}")
+# En-streg mellem tal/perioder = datointerval (tilladt); kun øvrige tælles
+bad = []
+for m in re.finditer(r"(?<![\w])[\u2013\u2014\u2012\u2011\u2010](?![\w])", text):
+    før = text[max(0, m.start() - 24):m.start()]
+    efter = text[m.end():m.end() + 24]
+    interval = re.search(r"\d", før) and re.search(r"(\d|nu\b|lukket)", efter)
+    if not interval:
+        bad.append((før, efter))
+print(f"em/en-streger udenfor datointervaller: {len(bad)}")
+for f, e in bad:
+    print("   ", repr("…" + f + "·" + e + "…"))
 
 print("\n== pages ==")
 print(run_gate("estimate_pages.py", OUT).split("\n")[-1])
