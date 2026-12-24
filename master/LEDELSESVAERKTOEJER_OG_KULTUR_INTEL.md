@@ -9513,3 +9513,12 @@ estimate_pages, style. Adresse Coor Danmark/Projektleder·Herlev; "Kære Coor Da
 (intet navn); emne uden tankestreg; frist17. januar2027. INTEL §290 skrevet; stil-række
 afventer brugerens ja (x10: Kalundborg, Newsec, Artelia, K&L, Topsoe, NOVENCO, NNE,
 ChemoMetec, Frontmatec, Coor).
+
+## §291 — Novo Nordisk: Senior Utilities Engineer (CSPS), Måløv (24.12.2026)
+- **Stilling:** Senior Utilities Engineer til Clinical Supplies Packaging & Shipping, **Måløv** (Shahrams bopæl — naturlig hængekrog). Kontakt: Senior Manager **Casper Christensen** (CRUC@novonordisk.com) → hilsen med navn. **Frist8. januar2027**. Motivation kort i ansøgningen/CV'et — ingen særskilt motiveret ansøgning påkrævet.
+- **Kontekst:** CSPS = sekundær pakning + distribution af lægemidler til kliniske forsøg (syv teams, ~100 medarbejdere,4 automatiske pakkelinjer, køle-/fryseområder). Kapacitetsudvidelse: **ny lager- og forsendelsesfacilitet i detailprojekteringsfasen** + ombygning/udvidelse af pakkeområde. Shahram = del af **Facility Support-team (5 medarbejdere)**.
+- **Krav:** ingeniør/maskinmester (✓ dobbelt: B.Tech + maskinmester) · **3-4 års praktisk Q&V** i reguleret miljø (NNE-præcedens: "3-4 års dokumenteret erfaring med validering, kommissionering og kvalificering ✓ fra Novo+Ventek+ARJ") · GMP/GxP + compliance · kravspecifikation→implementering→validering · DA/EN skrift+mundt.
+- **Fordele:** HVAC/køle/ventilation/temperaturstyring (✓ kerne) · **BMS** = bygningsautomatik (FMS påstås IKKE) · medicinal/fødevare ✓ (Novo/Bavarian/FDS/SSI) · **SAP** (linje160) + **elautorisation** (linje163) ✓.
+- **Kernepåstand:** anlægsskift under fuld produktion (LOTO) + URS/DQ/IQ/OQ/FAT/SAT + QA-afklaringer=færre afvigelser (linje104/436) +37 CAPEX-projekter.
+- **Stil (probe3/3):** register **"Driften"** · åbning **"GxP er hverdagen"** · struktur **"Kravspecifikation → kvalificering → validering"** (JD's pipeline) · ≠ Coor #494 ("Driftsbyggeriet"/"Fra200.000 kroner til5 millioner"/"Kvaliteten, økonomien, tidsplanen"). BANNED DA ordgrænse.
+- **CV:** kanoniske6 + uddannelse7 + grupper: Projektledelse og byggestyring · Kvalitet og aflevering · Økonomi og kontrakt · Tekniske installationer · Ledelse · Sprog.
