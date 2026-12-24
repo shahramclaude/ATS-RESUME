@@ -9465,3 +9465,51 @@ estimate_pages, style. Adresse Frontmatec/BU Instruments·Smørum; "Dear Hiring 
 Frontmatec/Fortifi-ansøgning (grep0; Demant/Smørum = andet firma). INTEL §289 skrevet;
 stil-række afventer brugerens ja (x9: Kalundborg, Newsec, Artelia, K&L, Topsoe, NOVENCO,
 NNE, ChemoMetec, Frontmatec).
+
+## §290 — Coor, Projektleder til bygge-, renoverings- og tekniske projekter, Herlev (23.12.2026)
+
+**Kultursvar med kilde (opslaget):** (1) Coor = "en af Nordens førende Facility
+Management-virksomheder"; "faglighed, samarbejde og ansvar går hånd i hånd"; "plads til
+både udvikling, gode relationer og en hverdag, hvor du kan gøre en forskel"; "stærkt
+fagligt fællesskab". (2) Fordele: ferieboliger i Danmark og Spanien · aktiv
+personaleforening · pension + sundhedsforsikring · **arbejdsuge37 timer** med fleksibilitet
+og **hjemmearbejde** · feriefond · "tryg, sikker og værdsat hver dag". (3) Projekter:
+ombygning/modernisering + tekniske installationer (ventilation, varme, køling, el, VVS),
+offentlige og private kunder, **økonomisk ramme200.000 kr. til5 mio. kr.**, "også i
+bygninger, der fortsat er i drift", kundens naturlige kontaktperson. (4) KPI-sprog:
+kvalitet, økonomi, tidsplaner, kundens forventninger, god byggestyring, ordentlig
+aflevering. (5) Fordel (ikke krav): offentlige kunder eller AB18 · **sikkerhedsgodkendelse
+= forudsætning**. (6) Kultur-signaler: frihed ("En hverdag med ansvar, variation og
+frihed"), selvstændig stilling med ansvar for egne projekter, varieret
+projektportefølje, "Skal vi bygge noget godt sammen?".
+
+**Bruger-svar23.12.2026 (alle JA):** (1) **sikkerhedsgodkendelse kan opnås og
+opretholdes** → kort ærlig linje; (2) **AB18 = ja** → master §5-nøgleordsbank linje119/418/
+432 tillader "AB 18" som færdighed uden arbejdsgiver-kobling (Advansor-log: "garanti og
+krav under AB 18") → skrevet som **"AB 18"** (master-stavning) med ABT 18, KS, opmåling;
+(3) **offentlige kunder = ja** → master-styret: linje266 "**Kommunesamarbejde = REEL** →
+skriv SELVSIKKERT om samarbejde med offentlige ejere/kommunale partnere" + linje38 direkte
+myndighedskontakt/indberetning generelt UDEN navngivne myndigheder + linje27 (ikke som
+ansættelsesforhold) → broen = **Biofos (kommunalt ejet forsyning)**. Kørekort B manuelt +
+"kører gerne til Storkøbenhavn" (linje60/16) → Herlev/hovedstadsområdet hverdag. **VVS
+kun som Coor-scope (JD-fakta), aldrig som erfaring.**
+
+**Samme-firma-historik:** Coor Property Driftschef/Operations Manager398149 ×3 (04.11,
+IKKE sendt, frist20.12.2026 udløbet) — afvist/revideret af bruger (90-dages-planer og
+intern kontroljargon skulle væk). Denne ansøgning = anden stilling (Projektleder) og nyt
+dokument; **undgår deres tre gamle åbninger** ("Den drift kunden mærker"/"Den aftalte
+leverance"/"Når ejendommen fungerer"), **strukturer** (Retning, indsigt, handling / Hold,
+kunde, forretning / Hold, kunde, økonomi) og **registre** (Leverancen mellem mennesker og
+aftaler / Ledelse gennem ansvar / Driftschefens beslutninger).
+
+**Stil, byg og kontrol.** Register **Driftsbyggeriet**, åbning **D — tallet** ("Fra200.000
+kroner til5 millioner..."), struktur **Kvaliteten, økonomien, tidsplanen** (JD's egen
+trio). `style_guard.py` godkendte **3/3 skift** mod #493 (probe1 og probe3). Pipeline: DA
+brev+CV,0 tabeller (K&L/ChemoMetec). Byggescript:
+`scripts/build_Coor_ProjektlederByggeRenoveringTeknik.py`. Leverance:
+`output/Shahram_Ajloo_Coor_ProjektlederByggeRenoveringTeknik.docx`. Gates: humaniser, ats
+(--words-file), kultur16, krav20 (≥110 tegn), banned (DA + dynamisk, ordgrænse), dash,
+estimate_pages, style. Adresse Coor Danmark/Projektleder·Herlev; "Kære Coor Danmark,"
+(intet navn); emne uden tankestreg; frist17. januar2027. INTEL §290 skrevet; stil-række
+afventer brugerens ja (x10: Kalundborg, Newsec, Artelia, K&L, Topsoe, NOVENCO, NNE,
+ChemoMetec, Frontmatec, Coor).
