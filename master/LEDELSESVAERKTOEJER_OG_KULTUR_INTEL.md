@@ -9642,3 +9642,25 @@ ChemoMetec, Frontmatec, Coor).
 **Ord at spejle (ordret):** "trusted advisor and solutions provider" · "customer-focused culture" · "business mix" · "delegation of authority" · "mid-year business reviews" · "order forecasting" · "direct and indirect sales" · "continuous improvement" · "matrix organization" · "geographically distributed" · "Reliability Solutions" · "ethical standards" · "performance objectives" · "business priorities" · "sales activity plans" · "reliable reporting" · "industrial automation applications and solutions" · "key accounts".
 
 **Stil (probe 3/3):** register **"Ordrebogen"** · åbning **AG (tallet)** · struktur **"Order book, cadence, customer"** · ≠ Sygna #497 ("Bevisbyrden"/AF/"Playbook, witnessing, handover"). Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG.
+
+---
+
+## 107. Novo Nordisk — Sr Operation Manager Professional (CMO), Clinical Supplies, Måløv (research 25.12.2026)
+
+**Kilder:** opslaget (brugerens tekst, frist 08.01.2027, lønbånd 651.000-956.900 DKK, kontakt Christina Engmose Håkansson) + Novo Nordisks Capital Markets Day 2026, GMS-præsentation (sept. 2026) + søsteropslag fra Novo Clinical Supplies (Drug Product Planner 2026, CMO Supply Planner US) + Novo CMC Development-beskrivelser. Fuld brief: `research/Novo_CMO_OperationManager_2026-12.md`. Tredje Novo-ansøgning efter DPME #495 og HVAC/utilities-serien; intet genbrugt.
+
+**Organisationen i rollen:**
+- **Supply Chain Planning, Clinical Supplies** under **CMC Development**, Måløv, onsite. Clinical Supplies planlægger produktion, pakning og distribution af forsøgsprodukter til studier i **mere end 40 lande**.
+- **Global Contract Manufacturing (GCM)** driver CMO-porteføljen centralt; QA og operations sidder i samme kæde som planlægningen, og en søsterstilling (CMO Supply Planner) beskriver SAP ECC/APO, månedlig supply network planning og ugentlig operational planning.
+- Rollen ejer den daglige drift hos **en eller flere CMO-partnere**: batchsporing, frigivelseskoordinering, schedule adherence, eksekveringsmonitorering, deviationer/CAPA, change controls, risikovurderinger, KPI og business review-møder.
+
+**Hvad Novo selv siger om 2026 (brug det, opslaget siger det ikke):** koncernen skifter fra CAPEX-vækst til **netværksoptimering og produktivitet**, og i det orale spor nævnes **"CMO optionality"** som et strategisk valg ved siden af egne sites (Måløv, Athlone, Durham). Det gør ekstern produktion til en bevidst del af forsyningsstrategien, ikke en undtagelse — og det er den eneste troværdige grund til at tale om partneren som en del af supply chain i brevet.
+
+**Brugerbekræftelser 25.12.2026 (ask_user, generelt uden arbejdsgiver/periode):** ansvarlig for den daglige drift hos ekstern producent = **ja** · batchdokumentation og frigivelseskoordinering = **ja** · klinisk forsyning eller emballage = **ja** · faste performance-/business review-møder med eksterne partnere = **ja** · **SAP ERP + SAP IBP** = ja · rejse til CMO-sites regelmæssigt = **ja**. Tidligere bekræftet og brugt: deviationer/CAPA/change control som daglig praksis (21.12.2026), S&OP/S&OE, forecast og kontraktopfølgning, Microsoft Dynamics 365, ABB 800xA/Siemens S7, P&L, 25 specialister i matrix.
+**Ærligt:** CMO-erfaringen er **ikke 5+ år**, og det påstås ikke. Novo-ansættelsen 2022-2024 var commissioning/qualification, ikke CMO-drift — den nævnes som kvalitetssystem- og SAP-kendskab, ikke som CMO-erfaring.
+
+**Ord at spejle (ordret):** "operational excellence" · "solution-oriented mindset" · "timely execution" · "business review meetings" · "tactical meetings" · "batch tracking" · "release coordination" · "schedule adherence" · "execution monitoring" · "non-standard trial allocations" · "constructive feedback" · "change controls" · "risk assessments" · "continuous improvement" · "transparency" · "clinical supplies" · "secondary packaging" · "supply chain operations" · "external CMO partners" · "regulated environment".
+
+**Stil (probe 3/3):** register **"Frigivelsen"** · åbning **AH (datoen)** · struktur **"Partner, plan, batch"** · ≠ Emerson #498 ("Ordrebogen"/AG/"Order book, cadence, customer"), Sygna #497 og Novo DPME #495. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH.
+**CV:** Profile i jeg-form · Priorities and Approach 12 punkter · kanoniske 6 stillinger · uddannelse 7 · 11 skill-linjer (CMO og partnerdrift, supply chain, partner governance, qualification/validation, quality/compliance, systems, improvement, project management, stakeholder management, documentation, languages, working style).
+**Lokalt argument:** kandidaten bor i Måløv — nævnt som gåafstand til site, ikke som pendlingsløfte.
