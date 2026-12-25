@@ -180,3 +180,13 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - **Kapacitetsmodeller:** har selv bygget kapacitetsmodeller i **Excel/Python** (gennemløb, flaskehalsberegning, scenarier). Må beskrives som dokumenteret erfaring uden arbejdsgiver- og periodeangivelse.
 - **Rådgivningslignende leverancer:** kundeleverancer fra ELOHVAC/Data Power må beskrives som rådgivningslignende arbejde (analyse → forbedring → implementering hos kunden).
 - **Master's-krav:** brugerens valg for dette opslag (og fremadrettet ved samme situation): gradsniveauet **nævnes ikke i brevet**; uddannelserne står i CV'et som de er (to EQF6-uddannelser). Ingen ækvivalensformulering i brevet.
+
+## Everllence, Operational Quality & Measuring (bekræftet 25.12.2026)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke skrives ind i en navngiven stillings bullet uden ny bekræftelse.
+- **CNC:** har selv kørt og programmeret CNC-maskiner.
+- **CMM / koordinatmålemaskine:** har selv kørt CMM.
+- **GD&T:** læser og tolker geometriske tolerancer og datumssystemer på tekniske tegninger.
+- **Statistisk kvalitetsstyring:** har arbejdet med **SPC** og **MSA/GR&R**.
+- **Q-DAS:** har **ikke** arbejdet i Q-DAS; må kun omtales som system, der skal læres.
+- **8D:** har arbejdet med 8D som metode.
+- **Kalibrering:** har haft ansvar for **kalibreringsprogrammet** (intervaller, sporbarhed, godkendelser), ud over udførende kalibrering.
