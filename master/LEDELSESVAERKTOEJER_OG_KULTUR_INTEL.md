@@ -9664,3 +9664,26 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3):** register **"Frigivelsen"** · åbning **AH (datoen)** · struktur **"Partner, plan, batch"** · ≠ Emerson #498 ("Ordrebogen"/AG/"Order book, cadence, customer"), Sygna #497 og Novo DPME #495. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH.
 **CV:** Profile i jeg-form · Priorities and Approach 12 punkter · kanoniske 6 stillinger · uddannelse 7 · 11 skill-linjer (CMO og partnerdrift, supply chain, partner governance, qualification/validation, quality/compliance, systems, improvement, project management, stakeholder management, documentation, languages, working style).
 **Lokalt argument:** kandidaten bor i Måløv — nævnt som gåafstand til site, ikke som pendlingsløfte.
+
+---
+
+## 108. Terma — Program Manager, Naval & C2, Program Excellence (Req. 1628) (research 25.12.2026)
+
+**Kilder:** opslaget (brugerens tekst, Lystrup eller Søborg, hiring manager KDRH@terma.com) + Termas årsresultat for 2025/26 (pressemeddelelse 29.05.2026 + TechCity Aarhus 04.06.2026) + Termas egen årsberetning/overview 2025/26 + søsteropslaget Project Manager, Program Excellence (foråret 2026) og C2-organisationens softwarearkitekt-opslag. Fuld brief: `research/Terma_ProgramManager_NavalC2_2026-12.md`. Tredje Terma-ansøgning (efter #431 Quality Manager og #461 Test Systems Manager); intet genbrugt i stil.
+
+**Årsresultat 2025/26 (brug tallene, opslaget har dem ikke):**
+- **Ordreindgang 5,6 mia. kr. (+43 %)**, **omsætning 3,4 mia. kr.** (organisk vækst 16 %), **EBIT før særlige poster 396 mio. kr. (+22 %)**, **ordrebeholdning 6,9 mia. kr.** (ca. 80 % ligger i 2026/27), driftens cash flow 730 mio. kr., soliditet 41,2 %.
+- Næsten **600 nye kolleger** i året. **OSL Technology** (UK, counter-UAS) købt nov. 2025; datterselskab i **Kyiv**. Ejet af **Thomas B. Thriges Fond** og **ATP**. CEO **Henriette Hallberg Thygesen**, bestyrelsesformand **Carsten Dilling**.
+- Forretningsområder: Surveillance & Mission Systems, Critical Infrastructure Protection, Self-Protection Systems, Aerostructures, Space, Cyber & Quantum, Terma Support & Services. Engineering og produktion i **Lystrup** og **Grenaa**.
+- **C2-sporet:** eksport på **C-Flex**, stor **BMD-Flex**-ordre til NATO-kunde, udvikling til **NATO AGS**, nye C-Flex-kapaciteter til **Søværnet**, arktisk skibsdesign, **VSHORAD** og **JiMAPS**.
+
+**Organisationen i rollen:** **Program Excellence** under Naval & C2, ca. **19 projektledere** på tværs af forretningsområder. C2-organisationen er ca. **100 kolleger** i Søborg og Lystrup og arbejder agilt med Scrum; klassificerede projekter kan begrænse hjemmearbejde. Rejser mellem Søborg og Lystrup få gange om året plus kundebesøg.
+
+**Brugerbekræftelser 25.12.2026 (ask_user):** programansvar hvor flere projektledere refererede til ham = **ja** · kundeansvar på programniveau med kontraktændringer = **ja** · ledet udbuds-, kontrakts- og change management-processer = **ja** · **kan bekræfte begge sikkerhedsgodkendelseskrav** (7 års NATO/EU-ophold og husstand) · **maritim baggrund, ikke forsvarsprogrammer** · **Søborg-base** (ikke Lystrup).
+**Tidligere bekræftet og brugt:** dansk permanent opholdstilladelse, bosat og arbejdet i Danmark siden 2010; ingen tidligere clearance, indstillet på PET/FE-forløb uden forventede forhindringer (26.11.2026); produkt-/porteføljeansvar i ARJ (03.11.2026); P&L, SAP, 25 specialister i matrix, PRINCE2.
+**Ærlige grænser:** ingen forsvarsdomæne-erfaring, ingen klassificerede programmer, ingen eksportkontrol-erfaring nævnt, ingen tidligere sikkerhedsgodkendelse. Iransk statsborgerskab nævnes ikke i brevet (Terma-praksis fra #431), men står i tjekpunkterne.
+
+**Ord at spejle (ordret):** "Securing People through Advanced Technology" · "trust, collaboration, and knowledge sharing" · "from contract to final handover" · "setting a direction, removing obstacles, and aligning priorities" · "influencing without formal line authority" · "matrix organization" · "continuous improvement" · "knowledge sharing" · "successful customer delivery" · "trusted relationship builder" · "mission critical solutions" · "program level" · "primary point of contact" · "equal opportunities" · "diverse in skills and equal in value".
+
+**Stil (probe 3/3):** register **"Programkontrakten"** · åbning **AI (løftet)** · struktur **"Direction, obstacles, priorities"** · ≠ Terma #431 ("Mission-critical quality"/BG) og #461 ("The team is the instrument"/F), og ≠ #499. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI.
+**Terma-særregel:** ansøgningen skal udelade foto og alder, og det nævnes i brevet som et aktivt valg.
