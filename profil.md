@@ -165,3 +165,12 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 
 ## Dalux FM, bekræftet 21.12.2026 (Coop Ejendomme)
 - Har direkte erfaring med **Dalux FM**. Konkrete moduler, opgaver, arbejdsgiver, projekter og periode er ikke oplyst; påstå ikke bestemte workflows eller resultater.
+
+## ROCKWOOL, Process Owner – Forecast to Plan (R0037206), bekræftet 25.12.2026
+- **S&OP, S&OE og demand planning:** brugeren bekræfter direkte erfaring. Generel bekræftelse uden arbejdsgiver, periode, omfang og tal — må bruges som dokumenteret erfaring, hvor opslaget kræver det, men aldrig knyttes til en navngiven arbejdsgiver eller periode uden ny bekræftelse, og ingen antal år må påstås ud over det bekræftede.
+- **Definering og udrulning af standardiserede processer på tværs af flere sites eller lande** (inkl. træning, dokumentation og forandringsledelse): bekræftet. Samme afgrænsning: generelt, uden arbejdsgiver/periode.
+- **Facilitering af workshops med internationale grupper:** bekræftet (generelt).
+- **SAP IBP:** bekræftet (generelt, uden arbejdsgiver/periode).
+- **BPMN / business process modelling-værktøj:** bekræftet — værktøjets navn er ikke oplyst. Skriv "BPMN", aldrig et systemnavn (fx Signavio, Visio, ARIS, Lucidchart), medmindre brugeren navngiver det.
+- **SAP S/4HANA:** bekræftet. **Machine-learning forecasting og avancerede planlægningssystemer:** bekræftet — systemnavne (fx Kinaxis, o9, Blue Yonder, APO) ikke oplyst og må ikke navngives.
+- Brugt i `output/Shahram_Ajloo_ROCKWOOL_ProcessOwner_ForecastToPlan.docx` (25.12.2026).
