@@ -174,3 +174,9 @@ Bekræftet af brugeren. Uden tilknytning til en bestemt arbejdsgiver eller perio
 - **BPMN / business process modelling-værktøj:** bekræftet — værktøjets navn er ikke oplyst. Skriv "BPMN", aldrig et systemnavn (fx Signavio, Visio, ARIS, Lucidchart), medmindre brugeren navngiver det.
 - **SAP S/4HANA:** bekræftet. **Machine-learning forecasting og avancerede planlægningssystemer:** bekræftet — systemnavne (fx Kinaxis, o9, Blue Yonder, APO) ikke oplyst og må ikke navngives.
 - Brugt i `output/Shahram_Ajloo_ROCKWOOL_ProcessOwner_ForecastToPlan.docx` (25.12.2026).
+
+## Novo Nordisk, Drug Product Manufacturing Excellence - Senior Project Manager, Operations (bekræftet 25.12.2026)
+- **Rejse:** op til **50 % globalt** (også uden for Europa) er acceptabelt, inkl. længere ophold omkring en opstart eller ramp-up.
+- **Kapacitetsmodeller:** har selv bygget kapacitetsmodeller i **Excel/Python** (gennemløb, flaskehalsberegning, scenarier). Må beskrives som dokumenteret erfaring uden arbejdsgiver- og periodeangivelse.
+- **Rådgivningslignende leverancer:** kundeleverancer fra ELOHVAC/Data Power må beskrives som rådgivningslignende arbejde (analyse → forbedring → implementering hos kunden).
+- **Master's-krav:** brugerens valg for dette opslag (og fremadrettet ved samme situation): gradsniveauet **nævnes ikke i brevet**; uddannelserne står i CV'et som de er (to EQF6-uddannelser). Ingen ækvivalensformulering i brevet.
