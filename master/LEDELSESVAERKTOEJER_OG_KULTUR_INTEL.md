@@ -9522,3 +9522,13 @@ ChemoMetec, Frontmatec, Coor).
 - **Kernepåstand:** anlægsskift under fuld produktion (LOTO) + URS/DQ/IQ/OQ/FAT/SAT + QA-afklaringer=færre afvigelser (linje104/436) +37 CAPEX-projekter.
 - **Stil (probe3/3):** register **"Driften"** · åbning **"GxP er hverdagen"** · struktur **"Kravspecifikation → kvalificering → validering"** (JD's pipeline) · ≠ Coor #494 ("Driftsbyggeriet"/"Fra200.000 kroner til5 millioner"/"Kvaliteten, økonomien, tidsplanen"). BANNED DA ordgrænse.
 - **CV:** kanoniske6 + uddannelse7 + grupper: Projektledelse og byggestyring · Kvalitet og aflevering · Økonomi og kontrakt · Tekniske installationer · Ledelse · Sprog.
+
+## §292 — Novo Nordisk: Manufacturing Project Manager (Temporary,2027), Lyngby (24.12.2026)
+- **ENGELSK opslag → en-GB.** Midlertidig stilling (forældreorlov **hele2027**), **Lyngby** (on-site), frist **8. januar2027**, start **hurtigst muligt**. Kontakt: Senior Manager **Diana Jespersen** (DNMT@novonordisk.com) → "Dear Diana Jespersen,".
+- **Team:** Roll-out Execution, Mechanical Development & Execution, Drug Product Manufacturing Excellence; **8 projektledere**; global+local sites; fokus **aseptic production**.
+- **Rejse:** ~**9 uger international rejse i2027** (Frankrig + Tyskland) = ja (≈17% ≪ Frontmatec60%-svar); on-site kontor+produktion ✓.
+- **Krav:** ≥5 år PM med direct responsibility (NNE-præcedens, NOVO NAVNGIVET ✓) · pharma PM (Novo-anlæg) · plans/timelines/risks/issues/resources (CAPEX37) · stakeholder across functions/cultures · **"proactive" = EN-banned → paraphrase "structured and independent"** · English fluency ✓ (master18).
+- **Fordele:** aseptic = **kun "pharmaceutical production sites"** (ikke aseptic-erfaring påstået; aseptic = JD-fakta) · technical/mechanical across sites ✓ (Novo2-sites) · roll-out = kun som team-navn "Roll-out Execution" · **French = ærlig**: "English, Danish, Persian; French is not among them… in English" · **previous Novo work ✓✓** (stærkeste bro).
+- **Hængekrog:** **uddannet i Lyngby** (DTU + Maskinmesterskolen Lyngby) + Måløv-bopæl tæt på + "From Kalundborg to Lyngby"-åbning (Novo-sites → dette kontor → handover).
+- **Stil (probe3/3):** register **"Udrulningen"** · åbning **"From Kalundborg to Lyngby"** · struktur **"Planlægning → koordinering → overdragelse"** · ≠ #495 Novo-CSPS ("Driften"/"GxP er hverdagen"/"Kravspecifikation → kvalificering → validering"). BANNED = NNE-liste (ordgrænse).
+- **CV:** kanoniske6 (EN-titler/bullets) + uddannelse7 + EN-grupper: Project management & site delivery · Quality, validation & compliance · Budgets & contracts · Technical installations · Leadership · Languages.
