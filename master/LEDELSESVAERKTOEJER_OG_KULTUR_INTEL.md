@@ -9577,3 +9577,22 @@ ChemoMetec, Frontmatec, Coor).
 - **Bekræftet til denne stilling25.12.2026 (ask_user):** rejse op til50 % **globalt** = ja; **kapacitetsmodeller i Excel/Python** = ja; **rådgivningslignende kundeleverancer** (ELOHVAC/Data Power: analyse → forbedring → implementering hos kunde) må beskrives som sådan.
 - **Stil (probe3/3):** register **"Produktionsgulvet"** · åbning **AD (opgavens ur)** · struktur **"Diagnosis, implementation, measurable results"** · ≠ ABB #493 ("Porteføljen"/"Fra tilbud til aflevering"/"Porteføljen, leverancerne, kunderne") og ROCKWOOL #494 ("Ingeniør-præcis"/A/"Baseline, standard, rhythm").
 - **CV:** kanoniske6 med EN-titler · uddannelse7 · grupper: Lean og operational excellence · Project and programme · Regulated production · Analysis and modelling · Systems · Leadership · Languages. Bemærk: H11 tæller også skills-linjer og CV-gruppeoverskrifter.
+
+---
+
+## 104. Everllence — Functional Team Coordinator, Operational Quality & Measuring, København SV (14429) (research 25.12.2026)
+
+**Kilder:** opslaget (brugerens tekst) + everllence.com (pressemeddelelser dec.2026, Sustainability Report2025) + Volkswagen-gruppens pressemeddelelse24.06.2026 (Bain Capital) + Lokalavisen Havnefronten (Teglholmen, nov.2026) + Roskilde Kommunes lokalplanmateriale og DS Flexhal/Dan-Con om The Valley. Fuld brief: `research/Everllence_FunctionalTeamCoordinator_OperationalQuality_2026-12.md`. Supplerer §7 (samme virksomhed, research30.10.2026).
+
+**Nyt siden §7 (brug det, ikke den gamle vinkel):**
+- **Ejerforhold:** VW sælger **51 % til Bain Capital** (aftalt24.06.2026, gennemførelse mod udgangen af2026; VW beholder49 %). Ny ejer = vækst i shipping, datacentre og energi; tyske sites sikret til2030. Omsætning nu ca. **4,9 mia. EUR**, ca.16.000 ansatte.
+- **Bæredygtighed:** CO2 på egne produktionssites **ca.-53 % mod2018** (mål -50 % i2030, altså nået før tid); dekarboniseringsløsninger skal være **≥50 % af omsætningen i2030**.
+- **Produktstrøm2026 = brændstofsystemer:** ME-LGIM metanol225+ ordrer · **ME-LGIP (LPG)100+ ordrer alene i2026**,350+ i alt · **ME-LGIA ammoniak** i kommerciel drift, første ocean crossing dec.2026 · **ethanol-totakter** til12 nye bulk carriers · 175DF metanol i fuldskala test. Det er præcis den komponenttype København laver.
+- **København:** Teglholmsgade41 rummer produktion, lager, RCC-testcenter og academy; lejemålet forventes fraflyttet **senest2027** (AkademikerPension omdanner til boliger). **The Valley, Trekroner:** kontor/akademi/Social Hub klar **sept.2027**, produktion+lager+RCC **2028**, udearealer **2029**; ny fabrik+logistikcenter ca.34.000 m² til ca.350 kolleger, ca.2.000 mennesker flytter.
+- **Organisationen i rollen:** Operational Quality & Measuring = **7 personer** i en produktionsorganisation på ca.**190**; **24/7 på tre skift**; tæt på Produktion, Design Engineering og Industrial Engineering. Semi-serial produktion: få, store, dyre emner, tolerancer i hundrededele af mm.
+
+**Ærlig grænse og bekræftelser25.12.2026 (generelt, uden arbejdsgiver/periode):** CNC selv kørt og programmeret · CMM selv kørt · GD&T læses og tolkes · SPC + MSA/GR&R anvendt · **Q-DAS ikke anvendt** (skrevet direkte som det ene system, han ikke har brugt) · 8D som metode · **ansvarlig for kalibreringsprogram**. Bekræftelserne må ikke skrives ind i en navngiven stillings bullet.
+
+**Ord at spejle (ordret):** "Moving big things to zero" · "fuel injection components for large ship engines" · "in line controls" · "end of line measurements" · "Reliable documentation" · "efficient workflows" · "appropriate team competencies" · "strengthen our quality culture" · "process compliance" · "identifying weaknesses" · "developing sustainable quality processes" · "the confidence to challenge existing practices" · "a proactive and structured approach" · "operational contact for quality-related matters" · "functional leadership" · "high-quality components" · "recurring deviations" · "audit readiness".
+
+**Stil (probe3/3):** register **"Målekæden"** · åbning **AE (tolerancen)** · struktur **"Tolerance, gauge, record"** · ≠ Novo #495 ("Produktionsgulvet"/AD/"Diagnosis, implementation, measurable results") og ROCKWOOL #494 ("Ingeniør-præcis"/A/"Baseline, standard, rhythm"). Ingen genbrug fra Everllence #14172 (30.10.2026: The Valley som kritisk vej, SQDCP, selvintroduktionsteksten).
