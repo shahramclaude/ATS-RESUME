@@ -1,0 +1,33 @@
+Educational background in supply chain management, operations, engineering, business or a related field
+5+ years experience in demand planning, S&OP, S&OE, supply and production planning, and inventory or service-level performance management
+Experience defining and rolling out standardised processes across multiple sites or countries, including training, documentation and change management
+Demonstrated continuous improvement competences and project management skills
+Able to challenge constructively, create clarity and influence decisions without formal authority in a complex stakeholder environment
+Comfortable working across global and local organisations and able to build alignment between business and technology teams
+Strong facilitation and workshop skills with international groups
+Pro-active, curious, fact-based and hands-on
+Fluent English, and comfortable in an international matrix organisation
+Willingness to travel 20-40 days per year
+Build and maintain end-to-end process documentation for Demand Planning, S&OP, S&OE, Supply and Production Planning, and Inventory Planning, with governed interfaces to Sales, Production Execution and Procurement
+Define the standard use of approved planning hierarchies, forecasting methods, planning horizons, segmentation rules and planning parameters
+Harmonise OPCO planning practices, promote leading practices and reduce unnecessary local customisation
+Approve system changes and formal change requests affecting the process, its governance rules or planning-related data
+Govern execution-relevant master data: product and process definitions, equipment, personnel qualifications and process segments
+Define and maintain Group KPIs for forecast to plan with the focus on forecast accuracy and bias, plan adherence, inventory turns, service level and data accuracy
+Define S&OE planning horizons, inputs, outputs, decision rights, meeting cadence, KPIs and escalation routes
+Benchmark OPCO process performance and process maturity: use planning data to find pain points and standardisation opportunities
+Make sure process controls support service, cost, working capital and sustainability targets
+Coach OPCOs to improve planning: they stay accountable for their results, you for the process
+Facilitate practice sharing on the forecast-to-plan process between OPCOs through expert panels spanning demand planning, supply planning, S&OP, S&OE production and digital/Integrated Business Planning (IBP)
+Explore and assess emerging technologies: advanced planning systems, machine-learning forecasting, scenario planning, AI-supported decision support
+Drive the overall forecast-to-plan roadmap to ensure a holistic view on the end-to-end process in alignment with sales, production, procurement, master data and digital architecture
+Assess how process and system changes impact demand, supply, capacity, inventory, production and intercompany planning across the end-to-end flow
+Initiate and steer projects so that process design, integrations, controls, training, adoption and value are delivered
+Engage OPCO planning leaders, demand planners, supply planners and S&OP teams to understand real needs, constraints and priorities
+Work with peer process owners and with our digital, ERP and master data stakeholders to govern process interfaces and information flows
+Protect the end-to-end planning perspective throughout ERP solution design, testing and deployment; support acceptance criteria, user acceptance testing, process validation and business readiness
+Define business requirements for planning data and information flows between advanced planning systems and ERP, working with DIGI
+Clarify accountability at the critical handovers: demand to supply, supply to production, planning to execution
+Experience with integrated planning and ERP platforms, preferably SAP IBP and SAP ERP/S/4HANA (nice to have)
+Planning analytics: forecast accuracy, bias, plan adherence dashboards, Power BI or similar (nice to have)
+Process modelling in a Business Process Model tool by applying the Business Process Model Notation (BPMN) (nice to have)
