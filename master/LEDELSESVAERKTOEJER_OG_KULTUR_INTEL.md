@@ -9861,3 +9861,23 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #509).** Register **"Ydelseslinjen"** · åbning **AS (ydelsen)** · struktur **"Ydelsen, grænsefladerne, økonomien"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS. Næste åbning efter AS.
 
 **Læring.** (1) Kulturfraser, der begynder med stort ord i opslaget, skal stadig stå midt i sætningen i dokumentet. (2) Citater skal gengives præcist med citationstegn, når de starter med stort. (3) ATS tæller ental: "styregrupper" dækker ikke "styregruppe". (4) En ny bekræftelse kan ophæve en ældre ærlig begrænsning; profil.md skal opdateres med det samme, så arkivet ikke modsiger sig selv.
+
+---
+
+## §119 — Johnson Controls, BMS Commissioning Engineer, Data Centres, Roskilde, WD30278283 (27.12.2026)
+
+**Rollen.** Opslagets titel er BMS Commissioning Engineer, men stillingsbeskrivelsen er en BMS Project Manager, der leder leverance af komplekse datacenterprojekter i byggevirksomhedsmiljøer. Opgaver: lede planlægning, udførelse og levering af store byggeprojekter i datacenterindustrien; detaljerede tidsplaner, budgetter og risikoplaner; fuld finansiel styring med cost control, forecasting, marginanalyse og rapportering; overholdelse af byggesikkerhed og interne kvalitetsstandarder; koordination med designrådgivere, hovedentreprenører og kundens interessenter; indkøb, logistik og ressourceallokering på tværs af flere byggepladser; regelmæssige projektopdateringer til intern ledelse og eksterne kunder.
+
+**Krav.** 3+ års projektledelse i bygge- eller bygningsdriftsbranchen. Dokumenteret succes med komplekse tværfaglige byggeprojekter. Forståelse for byggekontrakter, sikkerhedslovgivning og project controls. Finansiel forståelse med P&L og forecasting. Stærk ledelse, kommunikation og stakeholder engagement. Primært i Københavnsområdet med regelmæssig tilstedeværelse på pladsen.
+
+**Foretrukket.** BMS-kendskab på projektledelsesniveau, en eller flere af JCI Metasys, Easy IO, Tridium Niagara, Trend, Siemens, Schneider. Dansk kørekort. Erfaring fra regulerede miljøer (healthcare, government). MS Project, Primavera. PMP, PRINCE2 eller tilsvarende. Uddannelse i construction management, engineering eller beslægtet. Dansk og engelsk flydende.
+
+**Kultur.** "We focus on what matters", "We win as one team", "We own the outcome", "We improve every day". Work-life balance, continuous learning and development, access to mental health support. Purpose: transforming the environments where people live, work, learn, and play. 150+ lande, mere end 140 års historie.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Har arbejdet med en eller flere af opslagets BMS-platforme, men **hvilke er ikke oplyst** og må ikke navngives. Har leveret projekter i datacenter/kritisk IT. Har leveret i regulerede miljøer. Har brugt MS Project og/eller Primavera. Har ledet idriftsættelse og test som projektleder. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen platformnavne (kun "BMS platforms at project level"), ingen platformcertificering, ingen PMP, ingen ATS-erfaring, ingen påstand om at have arbejdet i JCI's egen leverancemodel. Platformnavnene blev også fjernet fra `words.txt`, fordi en ATS-tælling ellers ville presse en påstand frem.
+
+**Stil (probe 3/3 mod #510).** Register **"Idriftsættelsesprotokollen"** · åbning **AT (protokollen)** · struktur **"Tidsplanen, protokollen, økonomien"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS, AT. Næste åbning efter AT.
+
+**Læring.** (1) Når brugeren kun bekræfter "en eller flere" platforme, må ingen platform navngives, og platformnavnene skal ud af words-filen, ellers tvinger ATS'en en påstand frem. (2) PMP og ATS var ikke bekræftet og blev fjernet frem for opfundet. (3) Opslagets titel og stillingsbeskrivelse kan være forskellige, og brevet skal adressere begge. (4) Kulturfraser med stort begyndelsesbogstav skal citeres eller stå midt i sætningen.
