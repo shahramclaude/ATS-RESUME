@@ -9785,3 +9785,21 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #505).** Register **"Adgangsvejen"** · åbning **AO (adgangen)** · struktur **"Adgangen, løsningen, udrulningen"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO. Næste åbning efter AO.
 
 **Læring.** (1) Kulturfraser med engelsk koncerntekst skal oversættes eller fjernes i et dansk dokument, ellers fejler sprogtjekket. (2) H11 tæller sætningsåbnere på dokumentniveau: fem sætninger med "Hver" på tværs af brev og CV udløser advarslen. (3) CV'et skal have en eksplicit sidebrydning, ellers glider det ind midt på brevets anden side, og brev/CV-strukturen på 4 sider holder ikke. (4) Kulturfraser skal stå i præcis bøjning og midt i sætningen, fx "samle de rette mennesker" opfyldes ikke af "samler de rette mennesker".
+
+---
+
+## §115 — Vestas, Head of Time and Material Sales (m/f/d), Copenhagen S, job 80698 (27.12.2026)
+
+**Rollen.** Service > Global Service Commercial & Products > Time and Material Sales. Global Transactional Sales driver den kommercielle transaktionsagenda på service-aftermarket: strategier og operationelle forbedringer, best practice, globale forbedringsinitiativer på tværs af value chain og regioner, performance monitoring på finansielle, proces- og systemdimensioner. Ansvarsområder: global retning og strategisk udvikling af T&M-forretningen, global T&M operating model transformation, continuous improvement globalt og regionalt, ejerskab af T&M's kommercielle systemer og processer, best practice-deling og samarbejde mellem regioner, ledelse og udvikling af det globale T&M-team, subject matter expert for regionerne, global performance management og stærke kommercielle og finansielle resultater, trusted partner for regionale teams og globale stakeholders.
+
+**Krav.** 10+ års relevant ledelseserfaring i kommercielle, strategi-, forretningsudviklings- eller serviceorganisationer. Bachelor eller master i business, finance, engineering, strategy eller beslægtet. Dokumenteret erfaring med komplekse tværfunktionelle initiativer og bæredygtige forretningsresultater. Kommercielt mindset, strategisk tænkning, continuous improvement, ledelse gennem indflydelse, kommunikation på alle niveauer, proaktivt ejerskab.
+
+**Vestas-specifikt.** Opslaget er engelsk, job family Commercial, arbejdssted Copenhagen S (Regi, 2300). Fair hiring: CV uden foto, fødsels- og gradueringsdatoer, kønspronominer, civilstand og andre ikke-relevante personoplysninger; kontaktoplysninger kræves. Koncernen: 200+ GW installeret, 40+ år i vind, 39.000 ansatte. CEO-citat om diversitet indgår i opslaget.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Har selv solgt og drevet T&M-forretning. Har ledet teams på tværs af lande. Største årlige omsætning/P&L er under 5 mio. kr. Har drevet operating model- og procesforandring på tværs af enheder/lande. Energi- og forsyningserfaring, men ikke vindmøller eller OEM-aftermarket. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen vind- eller OEM-aftermarket-erfaring, ingen globalt funktionsmandat, og P&L-størrelsen er ikke antydet som større end den er. Det står i afsnittet "What I do not bring" og gentages kort i brevet, fordi 10-årskravet i kommerciel/service-retning er der, hvor profilen er tættest på grænsen.
+
+**Stil (probe 3/3 mod #506).** Register **"Den transaktionelle motor"** · åbning **AP (den lille beslutning ved disken)** · struktur **"Modellen, maskinrummet, regionerne"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP. Næste åbning efter AP.
+
+**Læring.** (1) Vestas' fair-hiring-krav betyder CV uden gradueringsårstal: uddannelseslinjer uden år, ansættelsesperioder beholdt. (2) H5 fanger identiske sætninger på tværs af brev og CV, fx "Communication at all levels". (3) Engelske opslag kræver `language_check --lang en`; den danske gate ville ellers fejle. (4) En P&L-størrelse under 5 mio. kr. skal hverken skrives eller antydes, kun "full P&L accountability".

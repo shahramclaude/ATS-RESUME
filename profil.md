@@ -208,3 +208,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Bil og møder:** kørekort og bil til rådighed, og har holdt møder på hospitaler og klinikker.
 - **Kommerciel lancering:** har selv ejet produktlancering og markedsføring med kommercielt resultat i egen virksomhed (portefølje, pris, kampagner).
 - **Ikke bekræftet:** stomi-faglig baggrund, marketinguddannelse, erfaring fra et marketingteam i en medtech-virksomhed. Må ikke påstås.
+
+## T&M-forretning, globalt lederskab og energi, bekræftet 27.12.2026 (Vestas, Head of Time and Material Sales, job 80698)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Time & Material (eftermarked/service på timer og materialer):** har selv solgt og drevet det som selvstændig forretning (egen virksomhed).
+- **Globalt lederskab:** har ledet teams på tværs af lande, ikke kun dansk-baserede teams.
+- **P&L-størrelse:** største årlige omsætning/P&L er **under 5 mio. kr.** Må ikke skrives som tal eller antydes som større; skriv kun "fuldt P&L-ansvar".
+- **Operating model- og procesforandring:** har drevet forandring på tværs af flere enheder/lande.
+- **Energi:** erfaring fra energi- og forsyningsanlæg, **ikke** vindmøller eller OEM-aftermarket. Må ikke påstås.
+- **Vestas CV-krav (fra opslaget):** CV uden foto, fødsels- og gradueringsdatoer, køn og civilstand. Uddannelseslinjer skrives uden årstal; ansættelsesperioder beholdes.
