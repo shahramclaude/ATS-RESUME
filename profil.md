@@ -269,3 +269,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Containment og pulverhåndtering:** har arbejdet med containment/pulverhåndtering. **Tech transfer og WPO-ansvar er IKKE bekræftet** og må ikke påstås.
 - **Lead-ansvar:** har været **lead engineer på udstyrspakker** med ansvar for scope, kvalitet, tid og ressourcer.
 - **Koordinering på tværs af fag:** koordinering af leverancer med automation, HVAC, arkitektur og el er dokumenteret fra tværfaglig projektledelse; må skrives som koordinering, ikke som egen projektering af de andre fag.
+
+## Elteknisk projektering, tavler og BMS/CTS, bekræftet 27.12.2026 (AFRY, El-ingeniør)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Fagligt ansvar for projektering:** har haft det faglige ansvar for projektering af **eltavler, forsyning, distribution og tekniske installationer**.
+- **Egenkontrol:** har udført **egenkontrol** og dokumenteret den i projekter.
+- **BMS/CTS:** har **integreret el med BMS/CTS eller SRO** i projekter.
+- **Sikringsinstallationer:** har **erfaring** med sikringsinstallationer, ikke kun interesse. Arbejdsgiver, periode og konkret anlægstype er ikke oplyst og må ikke opfindes.
+- **Installatøruddannelse:** har den ikke; elautoriseret maskinmester (LV/MV/HV) er svaret, jf. den faste regel.

@@ -9917,3 +9917,19 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #512).** Register **"Specifikationen som kontrakt"** · åbning **AV (grænsefladen)** · struktur **"Krav, grænseflader, kunde"**. Spent åbninger: N, K, D, E, AC, A, AD...AU samt **AV**. Næste åbning efter AV.
 
 **Læring.** (1) `ats_check` tæller kommentarlinjer i ordlisten som manglende nøgleord — fjern `#`-linjer. (2) Dansk bøjning dræber ordret-match: "koordineret" dækker ikke "koordinere", så grundformen skal stå i en sætning. (3) Kulturfraser midt i sætningen skal skrives med lille begyndelsesbogstav, fordi greppen er versalfølsom. (4) Kravmatrix-tabel er fravalgt i de seneste leverancer, fordi formatet er et samlet 4-siders dokument uden tabeller.
+
+---
+
+## §122 — AFRY, El-ingeniør, Projects & Engineering, Herlev (27.12.2026)
+
+**Rollen.** AFRY Projects & Engineering hjælper danske industri- og pharmavirksomheder med at udvikle, modernisere og optimere komplekse tekniske anlæg og installationer. El-ingeniøren har ansvar for projektering og teknisk rådgivning inden for elinstallationer til industrielle anlæg og procesindustri: fagligt ansvar for projektering af eltavler, forsyning, distribution og tekniske installationer, egenkontrol og høj teknisk kvalitet, integration med BMS/CTS og øvrige discipliner, tekniske beslutninger med overholdelse af myndighedskrav, kundekrav og standarder, og understøttelse af projektgennemførelse med fokus på kvalitet, tid og økonomi. Tværfaglige projektteams for pharma, life science og industri. Udgangspunkt Herlev, ni danske lokationer, ansøgninger løbende, kontakt Jan Roos.
+
+**Krav.** Uddannet el-ingeniør, installatør eller maskinmester. 2-5 års erfaring med projektering af elinstallationer, gerne pharma eller industri. Kendskab til dimensionering af elinstallationer og industriinstallationer. Erfaring med eller interesse for sikringsinstallationer. Struktureret, løsningsorienteret og motiveret af teknisk komplekse opgaver. Trives i dialogen med kunder og kolleger og kan omsætte planer og tidslinjer til konkrete handlinger.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Fagligt ansvar for projektering af eltavler, forsyning, distribution og tekniske installationer: ja. Egenkontrol udført og dokumenteret: ja. Integration med BMS/CTS eller SRO: ja. **Sikringsinstallationer: erfaring, ikke kun interesse.** Installatøruddannelse: nej. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen installatøruddannelse, ingen påstand om bestemte sikringsanlæg, ingen opfundne projekter eller kunder. Brevet siger eksplicit, at installatøruddannelsen ikke er der, og at elautorisationen og projekteringsansvaret er det, der kommer i stedet.
+
+**Stil (probe 3/3 mod #513).** Register **"Egenkontrol som faglighed"** · åbning **AW (egenkontrollen)** · struktur **"Projektering, egenkontrol, drift"**. Spent åbninger: N, K, D, E, AC, A, AD...AU, AV samt **AW**. Næste åbning efter AW.
+
+**Læring.** (1) "as-built" udløser sproggaten, fordi bindestregen splitter ordet og "as" tælles som engelsk — skriv "som bygget". (2) H11 fangede "Egenkontrol" som sætningsåbner fem gange. (3) Kulturfraser skal stå med præcis ordstilling fra kulturfilen. (4) Kopieres byggerens hoved, skal docstring og OUT opdateres, ellers overskrives forrige dokument. (5) Lokal branch kan stå på den gamle fork-base: `git rebase --onto origin/<branch> <base> HEAD`, og `--ours` i konflikter sletter egne logtilføjelser, som derfor skal indsættes igen.
