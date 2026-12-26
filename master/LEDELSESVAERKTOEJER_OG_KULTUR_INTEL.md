@@ -9983,3 +9983,21 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #516).** Register **"Forsyningen som et system"** · åbning **AZ (regnestykket over hele anlægget)** · struktur **"Behovet, anlægget, driften"**. Spent åbninger: N, K, D, E, AC, A, AD...AU, AV, AW, AX, AY samt **AZ**. Alle enkelt- og dobbeltbogstavskoder A til AZ er nu brugt; næste dokument skal have et nyt greb uden for A-serien eller en ny variant dokumenteret i registeret.
 
 **Læring.** (1) En kulturfrase kan selv indeholde et forbudt udtryk: "du får i høj grad indflydelse på løsningerne" udløser H1 på "høj grad", så frasen må udgå og erstattes af en anden fra opslaget. (2) Når opslagets uddannelsesvej ikke matcher præcist, skal ligheden forklares fagligt og ikke påstås som identisk. (3) Det ene anlæg, der ikke er projekteret (kedler), skal stå som ærligt punkt tidligt og gerne med henvisning til opslagets egen lempelse.
+
+---
+
+## §294 — FUJIFILM Biotechnologies, Senior Spare Parts Warehouse Assistant, Hillerød (27.12.2026)
+
+**Rollen.** Technical Planning and Spare Parts søger en senior reservedelsassistent til daglig styring af reservedele fra indkøb og leverandørkoordinering til lageroptimering og klargøring af dele til planlagt vedhold. Arbejde tæt sammen med Maintenance, Manufacturing, Metrology samt Label & Packaging og eksterne leverandører. Opgaver: styring af reservedele og lager, klargøring og samling af dele til planlagt vedligehold, overvågning af lagerbeholdning, genbestillingspunkter, ledetider og forbrugsmønstre, leverandørkoordinering, indgående kontrol med certifikater og dokumentation, stamdata og reservedelskataloger, rådgivning af teknikere om alternativer, koordinering af leveringer og placering samt godkendelse af rekvisitioner og ordrer. Hillerød, fuld tid, **frist 31.12.2026**, ansøgning med CV gennem Workday, requisition R0013313.
+
+**Krav.** Erfaring med reservedelsstyring, teknisk lagerdrift, lagerkontrol, indkøb eller vedligeholdelsessupport. Overvågning af lagerbeholdning, ledetider og forbrugsmønstre. Nøjagtig omgang med lagertransaktioner, teknisk dokumentation og stamdata. Samarbejde med interne interessenter og eksterne leverandører. Dansk og engelsk. Foretrukket: reguleret produktions-, farma- eller biotekmiljø, stykliste og reservedelskataloger, min/max og sikkerhedslager, indgående kontrol og certifikater, CMMS.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Reservedelsstyring, teknisk lagerdrift, indkøb, leverandørkontakt, min/max og varemodtagelse: **ja**. **Stykliste/BOM: ikke bekræftet og derfor udeladt** af både dokument og ordliste, selv om opslaget nævner det som en fordel. CMMS: dokumenteret i master-CV'et og må nævnes som kendskab. Motivation: **tættere på driften**, praktisk og struktureret ansvar frem for ledelse. Dokumentet er **dansk**, selv om opslaget er engelsk, og kulturfraserne er **danske gengivelser af et engelsk opslag**.
+
+**Hvad der ikke blev skrevet.** Ingen stykliste/BOM-erfaring, ingen påstand om at have arbejdet hos en bestemt arbejdsgiver med reservedelslager, ingen opfundne tal for nedetid eller besparelser.
+
+**Stil (probe 3/3 mod #517).** Register **"Reservedelen der ikke findes"** · åbning **B (reservedelen der ikke findes)** · struktur **"Lageret, leverandøren, vedligeholdelsen"**. Spent åbninger: alle A-koder til og med AZ samt **B**. Næste dokument skal bruge en ny kode uden for A-serien.
+
+**Nummerering.** Denne note hedder §294, fordi §126 allerede optræder som krydsreference i filen, selv om der ikke findes en sektion med det nummer. Tjek altid det højeste §-nummer i filen, før et nyt tildeles: den nyere batch ligger i §120 til §125 plus denne §294, mens de ældre noter går op til §293.
+
+**Læring.** (1) Engelsk opslag med dansk dokument gør kulturfraserne til oversættelser, som skal stå i `kultur.txt` med en note om, at de er gengivelser. (2) Engelske ord midt i dansk tekst (kitting, sourcing, as-built) udløser sproggaten og skal omskrives til klargøring, indkøb, som bygget. (3) "Muligheden for at" er en H1-skrabelon, så en kulturfrase der begynder sådan må udgå. (4) H6 fangede "Jeg har arbejdet" tre gange på tværs af brev og CV, og H11 fangede "Indkøb" fire gange som CV-bullet-åbner.

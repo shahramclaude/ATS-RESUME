@@ -1,0 +1,75 @@
+reservedelsstyring
+reservedele
+reservedelslager
+reservedelskataloger
+teknisk lagerdrift
+lagerstyring
+lagerkontrol
+lagerbeholdning
+lagerposter
+indkøb
+indkøbsordrer
+indkøbsrekvisitioner
+rekvisitioner
+leverandørkontakt
+leverandører
+leverandørsamarbejde
+leverandørstyring
+varemodtagelse
+genbestilling
+genbestillingspunkter
+min/max
+sikkerhedslager
+ledetider
+forbrugsmønstre
+stamdata
+klargøring
+etikettering
+placering
+indgående kontrol
+certifikater
+dokumentation
+teknisk dokumentation
+CMMS
+vedligeholdelse
+vedligeholdelsesaktiviteter
+vedligeholdelsessupport
+teknikere
+interessenter
+driftsfunktioner
+GMP
+reguleret produktionsmiljø
+farmaceutisk
+biotek
+bioteknologi
+biofarmaceutiske
+Hillerød
+dansk
+engelsk
+samarbejde
+kvalitet
+kontinuerlig forbedring
+forbedring
+struktureret
+servicemindet
+nøjagtig
+planlægning
+komponenter
+alternativer
+priser
+vilkår
+leveringstider
+specifikationer
+SAP
+ERP
+lager
+drift
+nedetid
+pålidelig drift
+tekniske dele
+forbrugsvarer
+procesforbedring
+samarbejde på tværs
+ejerskab
+data
+rapportering
