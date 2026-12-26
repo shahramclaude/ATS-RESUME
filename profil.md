@@ -190,3 +190,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke skrives ind i en 
 - **Q-DAS:** har **ikke** arbejdet i Q-DAS; må kun omtales som system, der skal læres.
 - **8D:** har arbejdet med 8D som metode.
 - **Kalibrering:** har haft ansvar for **kalibreringsprogrammet** (intervaller, sporbarhed, godkendelser), ud over udførende kalibrering.
+
+## Spildevand, procesanlæg og udførelse, bekræftet 26.12.2026 (Jacobs, maskiningeniør med spildevandserfaring)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Maskinprojektering:** har selv dimensioneret og projekteret mekaniske installationer i flere projekter (pumper, røranlæg, ventiler, blæsere).
+- **Byggeledelse og fagtilsyn:** har haft det som eget ansvar på anlægs- og entreprenørprojekter.
+- **Renseanlæg, pumpestationer, slambehandling og biogasanlæg:** erfaring fra både drift og projekter. Driftserfaringen fra renseanlæg kan knyttes til Biofos/Lynetten (dokumenteret); pumpestationer, slam og biogas holdes uden arbejdsgiverbinding, fordi de ikke er dokumenteret i master.
+- **Design & Build:** har gennemført Design & Build-projekter. **FIDIC:** ingen erfaring — må ikke påstås.
+- **Udbudsmateriale og tekniske specifikationer:** har selv skrevet tekniske beskrivelser, specifikationer og udbudsmateriale.
+- Erstatter den tidligere forsigtighedsnote i master om slambehandling: brugeren har nu bekræftet det direkte, men stadig kun som generel erfaring, ikke som dokumenteret renseanlægsproces hos en navngiven arbejdsgiver.
