@@ -9803,3 +9803,23 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #506).** Register **"Den transaktionelle motor"** · åbning **AP (den lille beslutning ved disken)** · struktur **"Modellen, maskinrummet, regionerne"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP. Næste åbning efter AP.
 
 **Læring.** (1) Vestas' fair-hiring-krav betyder CV uden gradueringsårstal: uddannelseslinjer uden år, ansættelsesperioder beholdt. (2) H5 fanger identiske sætninger på tværs af brev og CV, fx "Communication at all levels". (3) Engelske opslag kræver `language_check --lang en`; den danske gate ville ellers fejle. (4) En P&L-størrelse under 5 mio. kr. skal hverken skrives eller antydes, kun "full P&L accountability".
+
+---
+
+## §116 — DSV, Manager, LAN Services, Hedehusene, req. 134974 (27.12.2026)
+
+**Rollen.** Global Branch Services ejer wired og wireless netværk på alle DSV-lokationer. Manager, LAN Services leder et globalt distribueret team på 15 medarbejdere med speciale i wired netværkskonnektivitet, rapporterer til Director of Global Branch Services og arbejder med Global Branch Services, Group IT og andre teknologifunktioner. Ansvarsområder: global teamledelse (led, coach, udvikl 15 medarbejdere på tværs af geografier), strategi og eksekvering (strategiske mål til taktiske roadmaps, prioriteter og handlingsplaner med målbare resultater), serviceperformance og driftssikkerhed (klare mål, KPI-opfølgning, proaktive forbedringer), operational excellence (simplification, standardisation, automation), change management med adoption, resource- og kapacitetsstyring, stakeholder collaboration på tværs af forretning og IT, performance transparency.
+
+**Krav.** Dokumenteret people management, helst i en international IT- eller teknologiorganisation. Procesforbedring og operationel effektivitet med målbare resultater. Strategiske mål til taktiske planer og eksekvering. Mål, KPI'er og performance data. Change management og implementering af nye processer. Solid forståelse for IT-infrastruktur og netværksservices, helst LAN og enterprise networking. Stakeholder management på tværs af teams og organisatoriske grænser. Struktureret, analytisk, resultatorienteret. Klar kommunikation og retning gennem forandring. Flydende engelsk.
+
+**Praktisk fra opslaget.** Deadline 3. januar 2027, men stillingen kan lukke før. **Intet brev: kort motivation i CV'et.** Kontakt: Anne Luise Overoe, Director, Global Branch Services (anne.overoe@dsv.com). DSV: 150.000 kolleger, 90+ lande. Kulturord: ownership, transparency, collaboration, continuous improvement, "Start here. Go anywhere", "What moves you?".
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Netværkserfaringen er OT/industriel (SCADA, SRO, OT-segmentering, fiber, feltnet), ikke enterprise LAN/WLAN. Har haft personale- og driftsansvar for IT-infrastruktur. Op til 25 direkte medarbejdere plus matrixledelse. SLA/KPI-opfølgning og ledelsesrapportering. Motivationen skal vægte team og ledelse. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen enterprise LAN/WLAN på specialniveau, ingen ITIL-certificering, ingen påstand om at have ledet et globalt service-team i DSV-skala. Det står i motivationsafsnittet og i Skills, med det overførbare placeret ved siden af.
+
+**Format.** CV alene på 3 sider, fordi DSV udtrykkeligt ikke vil have brev. Motivationsafsnittet erstatter brevets funktion og ligger først.
+
+**Stil (probe 3/3 mod #507).** Register **"Driftskravet"** · åbning **AQ (porteføljen)** · struktur **"Porteføljen, teamet, beviset"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ. Næste åbning efter AQ.
+
+**Læring.** (1) Når opslaget siger intet brev, er leverancen CV alene med motivationsafsnit. (2) CV-alene-format kræver egen sidebalance: 3 sider på fill over 0,9 nås ved at trimme cirka 50 ord ad gangen; margin- og linjeafstandsskruninger flyttede ikke sidetallet. (3) H11 ramte "service", "that" og "network" som sætningsåbnere, fordi mange bullets starter med samme fagord. (4) Kulturfraser skal stå midt i sætningen i præcis form, fx "leads by example", ikke "leading by example".

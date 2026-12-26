@@ -217,3 +217,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Operating model- og procesforandring:** har drevet forandring på tværs af flere enheder/lande.
 - **Energi:** erfaring fra energi- og forsyningsanlæg, **ikke** vindmøller eller OEM-aftermarket. Må ikke påstås.
 - **Vestas CV-krav (fra opslaget):** CV uden foto, fødsels- og gradueringsdatoer, køn og civilstand. Uddannelseslinjer skrives uden årstal; ansættelsesperioder beholdes.
+
+## Netværk, IT-infrastruktur og teamstørrelse, bekræftet 27.12.2026 (DSV, Manager, LAN Services, 134974)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Netværk:** håndfast erfaring er **industriel/OT**: SCADA og SRO, OT-segmentering, fiber og feltnet. **Enterprise LAN/WLAN på specialniveau er ikke hans baggrund** og skal siges direkte.
+- **IT-infrastruktur som ledelsesområde:** har haft personale- og driftsansvar for IT-infrastruktur (netværk, servere, drift, leverandører).
+- **Teamstørrelse:** op til **25 direkte medarbejdere**, plus flere gennem matrixledelse på tværs af projekter.
+- **SLA/KPI:** har arbejdet med formelle SLA'er, oppetid, KPI-opfølgning og ledelsesrapportering på det.
+- **Motivationsvægt (denne stilling):** CV'ets korte motivation skal vægte team og ledelse.
+- **Format (denne stilling):** DSV beder om CV uden brev, med kort motivation i CV'et. Dokumentet er derfor et CV alene på 3 sider.
