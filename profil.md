@@ -226,3 +226,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **SLA/KPI:** har arbejdet med formelle SLA'er, oppetid, KPI-opfølgning og ledelsesrapportering på det.
 - **Motivationsvægt (denne stilling):** CV'ets korte motivation skal vægte team og ledelse.
 - **Format (denne stilling):** DSV beder om CV uden brev, med kort motivation i CV'et. Dokumentet er derfor et CV alene på 3 sider.
+
+## Maritimt, trivsel og people-programmer, bekræftet 27.12.2026 (Maersk, Head of Marine People Strategy, R204695)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Søtid:** har **ikke** sejlet som besætning. Erfaringen er STCW-kurser (A-III/1, VI/5, VI/6, V/1-1, V/1-2) plus praktisk sejlads med fortøjning, rigging og bådhåndtering. Må aldrig fremstilles som sømandskarriere.
+- **Trivsel, mental health og kultur:** har selv designet og drevet trivsels-, mental health- eller kulturinitiativer (ud over sikkerhed og APV).
+- **Talent og performance:** har bygget kompetenceplaner, performance-samtaler og udviklingsforløb som formelle rammer.
+- **HR-samarbejde:** har arbejdet tæt med HR/People som leder, inkl. rekruttering, APV, sager og udvikling.
+- **Rapporteringsniveau:** har rapporteret til og præsenteret for direktion/bestyrelsesniveau.
+- **Ikke bekræftet:** HR-funktionstitel, people-programmer i Maersk-skala.
