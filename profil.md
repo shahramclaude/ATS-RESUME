@@ -235,3 +235,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **HR-samarbejde:** har arbejdet tæt med HR/People som leder, inkl. rekruttering, APV, sager og udvikling.
 - **Rapporteringsniveau:** har rapporteret til og præsenteret for direktion/bestyrelsesniveau.
 - **Ikke bekræftet:** HR-funktionstitel, people-programmer i Maersk-skala.
+
+## Rådgiverbranchen, projektering og ABR18, bekræftet 27.12.2026 (WSP, Senior Projektleder, Projektering)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Rådgiverbranchen:** har været **ansat i en rådgivende ingeniørvirksomhed** med projektering. Arbejdsgiver og periode er ikke oplyst og må ikke navngives.
+- **ABR18 og ydelsesbeskrivelser:** har arbejdet med **både ABR18 og de gældende ydelsesbeskrivelser** i praksis (aftaler, ændringer, vurdering af ydelsesomfang).
+- **Projekteringsledelse:** har selv ledet projektering med fagdiscipliner, grænseflader, IKT og leverancer.
+- **Økonomi- og risikostyring:** har haft det på **komplekse byggeprojekter** med flere parter, ikke kun egne entrepriser.
+- **Procesledelse og grænseflader:** har ledet proces og grænseflader mellem fag, rådgivere, entreprenører og myndigheder.
+- **Vigtigt:** dette **ophæver** den tidligere formulering i Jacobs-ansøgningen (26.12.2026) om, at han ikke har en årrække i en rådgivervirksomhed. Kommende ansøgninger må gerne bruge rådgiver- og projekteringserfaringen, fortsat uden arbejdsgiverbinding.
