@@ -9843,3 +9843,21 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #508).** Register **"Søfarende er ikke en målgruppe, de er besætningen"** · åbning **AR (porteføljen)** · struktur **"Baseline, programmet, rapporteringen"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR. Næste åbning efter AR.
 
 **Læring.** (1) H6 ramte "I have not" tre gange i det ærlige afsnit: benægtelser skal formuleres forskelligt. (2) Kulturfraser midt i sætningen, også når de er værdilister ("safe, inclusive and respectful environment"). (3) Citater skal gengives ordret, også når pronomenet ser forkert ud i konteksten ("We value the diversity of our talent"). (4) Et scripted replace kan efterlade en ødelagt sætning; læs altid det redigerede afsnit igennem bagefter.
+
+---
+
+## §118 — WSP Danmark, Senior Projektleder, Projektering, Taastrup (27.12.2026)
+
+**Rollen.** Team af projektledere, projekteringsledere, IKT-ledere og byggeledere inden for Byggeri, kontor i Taastrup. Opgaver: sikre at projekterne lever op til kravene til planlægning, dokumentation og udførelse; udarbejde og opdatere tids- og ydelsesplaner; sikre bedst mulig bemanding; koordinere tværfagligt; rådgivning og sparring med rådgivere og entreprenører; planlægge og afholde kundemøder om økonomisk og teknisk fremdrift.
+
+**Krav.** Minimum 4 års dokumenteret projektledelse. **Krav: kommer fra rådgiverbranchen og har projekteringserfaring.** Gode kompetencer inden for økonomi- og risikostyring på komplekse byggeprojekter. Indgående kendskab til ABR18 og gældende ydelsesbeskrivelser. Naturlig gennemslagskraft og overblik i samarbejdet med myndigheder, rådgivere, entreprenører og brugere. Erfaring med procesledelse og koordinering af grænseflader. Dansk flydende. Helst fra en anden rådgivende ingeniørvirksomhed.
+
+**WSP og vilkår.** En af verdens førende rådgivningsvirksomheder inden for ingeniørarbejde, naturvidenskab og infrastruktur, 50+ lande, ca. 85.000 medarbejdere kaldet Visioneers, børsnoteret TSX. Sektorer: transport, infrastruktur, miljø, byggeri, energi, vand. Kulturord: en verden fuld af muligheder, Det er vigtigt for os, at du er glad for at gå på arbejde, en venlig og inkluderende kultur med respekt for hinanden, fleksibilitet er kernen i hvordan vi arbejder, sparring og erfaringsudveksling. Ansøgning: CV + motiveret ansøgning på dansk via portalen, løbende samtaler.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Har været ansat i en rådgivende ingeniørvirksomhed med projektering. Har arbejdet med ABR18 og de gældende ydelsesbeskrivelser. Har selv ledet projekteringen. Har haft økonomi- og risikostyring på komplekse byggeprojekter. Har ledet proces og grænseflader mellem fag, rådgivere, entreprenører og myndigheder. Tilføjet `profil.md`, hvor noten samtidig ophæver den ældre Jacobs-formulering om ingen rådgiverårrække.
+
+**Hvad der ikke blev skrevet.** Ingen navngiven rådgivervirksomhed og ingen periode for rådgiveransættelsen, ingen IKT-leder-titel, ingen påstand om WSP-specifikke sagtyper. Det bæres i stedet af projekteringsledelse, ABR18 og ydelsesbeskrivelser i praksis samt entreprise- og bygherreerfaring.
+
+**Stil (probe 3/3 mod #509).** Register **"Ydelseslinjen"** · åbning **AS (ydelsen)** · struktur **"Ydelsen, grænsefladerne, økonomien"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS. Næste åbning efter AS.
+
+**Læring.** (1) Kulturfraser, der begynder med stort ord i opslaget, skal stadig stå midt i sætningen i dokumentet. (2) Citater skal gengives præcist med citationstegn, når de starter med stort. (3) ATS tæller ental: "styregrupper" dækker ikke "styregruppe". (4) En ny bekræftelse kan ophæve en ældre ærlig begrænsning; profil.md skal opdateres med det samme, så arkivet ikke modsiger sig selv.
