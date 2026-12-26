@@ -9823,3 +9823,23 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #507).** Register **"Driftskravet"** · åbning **AQ (porteføljen)** · struktur **"Porteføljen, teamet, beviset"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ. Næste åbning efter AQ.
 
 **Læring.** (1) Når opslaget siger intet brev, er leverancen CV alene med motivationsafsnit. (2) CV-alene-format kræver egen sidebalance: 3 sider på fill over 0,9 nås ved at trimme cirka 50 ord ad gangen; margin- og linjeafstandsskruninger flyttede ikke sidetallet. (3) H11 ramte "service", "that" og "network" som sætningsåbnere, fordi mange bullets starter med samme fagord. (4) Kulturfraser skal stå midt i sætningen i præcis form, fx "leads by example", ikke "leading by example".
+
+---
+
+## §117 — Maersk, Head of Marine People Strategy, Copenhagen, req. R204695 (27.12.2026)
+
+**Rollen.** Marine People Strategy-teamet sikrer, at Maersk har high performing og engagerede søfarende, som arbejder og lever i et sikkert, inkluderende og respektfuldt miljø om bord på Maersks egen flåde. Teamet støtter Head of Marine People & Culture (MP&C) og arbejder med de øvrige MP&C-funktioner om at omsætte Fleet Management & Technology's people-prioriteter til konkrete programmer, værktøjer og initiativer. Tre hovedområder: Leadership & Culture, Mental Health & Wellbeing, Talent & Performance. Arbejdsform: data som udgangspunkt, samarbejde mellem sea og shore, videndeling mellem MP&C, FMT-ledelsesteams og Maersk Group.
+
+**Ansvar.** Ledelse af MPS-teamet (engagement, stolthed, klar mening med arbejdet). Sætte og indfri ambitiøse KPI'er for de tre områder. Stærk datafundament med baseline og milepæle, synlig progression og målrettede indsatser. Kontinuerlig forbedring og videreudvikling af de tre områder med MP&C-funktionslederne. Støtte, vejledning og coaching af teamet. Dokumentation og transparens om funktionens arbejde, prioriteter og progression. Månedlig, kvartalsvis og årlig rapportering mod MP&C's og FMT's prioriteter og KPI'er.
+
+**Krav.** Stærk ledelse, kommunikation og stakeholder management med evne til at engagere og påvirke senior business leaders. Strategisk og analytisk mindset, indsigt omsat til handlingsplaner og målbare resultater. Passion for søfarendes wellbeing og evne til at gøre vision til praktiske løsninger. Navigere kompleksitet og samarbejde på tværs. Inkluderende arbejdsstil på tværs af funktioner, brands og geografier. Ejerskab og ansvarlighed, proaktiv. Maritim erfaring eller tilsvarende frontline operationelt miljø er en fordel.
+
+**Praktisk.** Workday-ansøgning, frist 4. januar 2027. Site based, fuldtid, DK København. Maersk: vision larger than the ocean, integrator af containerlogistik. Kulturord: safe, inclusive and respectful environment, data som udgangspunkt, collaborating across sea and shore, We value the diversity of our talent.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Har **ikke** sejlet som besætning: maritime grundlag er STCW (A-III/1, VI/5, VI/6, V/1-1, V/1-2) plus praktisk sejlads med fortøjning, rigging og bådhåndtering. Har selv designet og drevet trivsels-, mental health- og kulturinitiativer. Har bygget formelle kompetence- og performancerammer. Har arbejdet tæt med HR som leder. Har rapporteret til direktionen. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen sømandskarriere, ingen HR-funktionstitel, ingen people-programmer i Maersk-skala. Det står i "What I do not bring" og kort i brevets tredje afsnit, med det overførbare placeret ved siden af.
+
+**Stil (probe 3/3 mod #508).** Register **"Søfarende er ikke en målgruppe, de er besætningen"** · åbning **AR (porteføljen)** · struktur **"Baseline, programmet, rapporteringen"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR. Næste åbning efter AR.
+
+**Læring.** (1) H6 ramte "I have not" tre gange i det ærlige afsnit: benægtelser skal formuleres forskelligt. (2) Kulturfraser midt i sætningen, også når de er værdilister ("safe, inclusive and respectful environment"). (3) Citater skal gengives ordret, også når pronomenet ser forkert ud i konteksten ("We value the diversity of our talent"). (4) Et scripted replace kan efterlade en ødelagt sætning; læs altid det redigerede afsnit igennem bagefter.
