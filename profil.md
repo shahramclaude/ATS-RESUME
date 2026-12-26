@@ -277,3 +277,10 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **BMS/CTS:** har **integreret el med BMS/CTS eller SRO** i projekter.
 - **Sikringsinstallationer:** har **erfaring** med sikringsinstallationer, ikke kun interesse. Arbejdsgiver, periode og konkret anlægstype er ikke oplyst og må ikke opfindes.
 - **Installatøruddannelse:** har den ikke; elautoriseret maskinmester (LV/MV/HV) er svaret, jf. den faste regel.
+
+## Byggeledelse, konstruktionsarbejder og sikkerhedsgodkendelse, bekræftet 27.12.2026 (AFRY, Byggeleder, El-infrastruktur)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Byggeledelse:** har haft **fagtilsyn og koordineret entreprenører** på byggepladsen, men har **ikke** været byggeleder med det samlede daglige ansvar for pladsen. Skriv ærligt som fagtilsyn, tilsyn og koordinering, og brug entreprise- og projektledelseserfaringen som det, der bærer.
+- **Konstruktionsarbejder:** erfaringen er **primært tekniske installationer og el-infrastruktur**, i **begrænset omfang** bygge- og anlægsarbejder. Fundamenter og stålkonstruktioner er dokumenteret fra el- og anlægsprojekter; jord- og betonarbejder må ikke fremstilles som selvstændigt ansvar.
+- **Højspændingsanlæg:** har arbejdet med **højspændingsanlæg/stationer i anlægsprojekter**, ikke kun drift og vedligehold.
+- **Rejser mellem byggepladser:** acceptabelt. **Sikkerhedsgodkendelse og baggrundstjek:** accepteret; ingen tidligere godkendelse, klar til myndighedernes proces, intet løfte om udfald.

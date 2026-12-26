@@ -9933,3 +9933,21 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #513).** Register **"Egenkontrol som faglighed"** · åbning **AW (egenkontrollen)** · struktur **"Projektering, egenkontrol, drift"**. Spent åbninger: N, K, D, E, AC, A, AD...AU, AV samt **AW**. Næste åbning efter AW.
 
 **Læring.** (1) "as-built" udløser sproggaten, fordi bindestregen splitter ordet og "as" tælles som engelsk — skriv "som bygget". (2) H11 fangede "Egenkontrol" som sætningsåbner fem gange. (3) Kulturfraser skal stå med præcis ordstilling fra kulturfilen. (4) Kopieres byggerens hoved, skal docstring og OUT opdateres, ellers overskrives forrige dokument. (5) Lokal branch kan stå på den gamle fork-base: `git rebase --onto origin/<branch> <base> HEAD`, og `--ours` i konflikter sletter egne logtilføjelser, som derfor skal indsættes igen.
+
+---
+
+## §123 — AFRY, Byggeleder til El-infrastrukturprojekter, Transmission & Distribution, Herlev (27.12.2026)
+
+**Rollen.** AFRY Transmission & Distribution arbejder med danske energi- og elinfrastrukturprojekter. Byggelederen har en central rolle i gennemførelsen af komplekse anlægs- og højspændingsprojekter: daglig byggeledelse, koordinering og opfølgning på byggepladsen, ledelse af konstruktionsarbejder og koordinering af installation af højspændingsanlæg, koordinering af entreprenører, leverandører, rådgivere og kundens repræsentanter, overholdelse af kontrakter, standarder, myndighedskrav og projektmateriale, opfølgning på tidsplaner, kvalitet, risici, test, commissioning og aflevering, samt rapportering, kontraktuelle forhold, ændringer og ekstraarbejder. Udgangspunkt Herlev, rejser mellem byggepladser, sikkerhedsgodkendelse og baggrundstjek er et krav, ansøgninger løbende, kontakt Karl-Emil Steenholt Eliassen.
+
+**Krav.** Ingeniør, maskinmester, el-installatør, bygningskonstruktør eller tilsvarende. Erfaring fra byggepladser, entrepriser eller tekniske installationsprojekter, herunder byggeledelse, site management eller supervision. Erfaring med konstruktionsarbejder (jord, beton, stål, fundamenter, bygninger eller tekniske installationer). Erfaring med eltekniske installationer eller energiinfrastruktur og kendskab til højspændingsanlæg. Sikkerhedsorienteret tilgang, gode kommunikations- og samarbejdsevner. Fordel: arbejdsmiljø, kvalitetssikring, commissioning, kontraktstyring.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Byggeledelse: har haft **fagtilsyn og koordineret entreprenører**, men har **ikke** båret titlen byggeleder med samlet dagligt ansvar. Konstruktionsarbejder: **primært tekniske installationer og el-infrastruktur**, i **begrænset omfang** bygge- og anlægsarbejder; fundamenter og stålkonstruktioner er dokumenterede, jord og beton ikke som selvstændigt ansvar. **Højspændingsanlæg i anlægsprojekter: ja.** Rejser mellem byggepladser og sikkerhedsgodkendelse: accepteret. Tilføjet `profil.md`.
+
+**Sikkerhedsgodkendelse.** Skrevet som villighed til at gennemgå baggrundstjek og opnå den nødvendige godkendelse, med permanent dansk opholdstilladelse og bopæl/arbejde i Danmark siden 2010. Ingen tidligere godkendelse påstået, intet løfte om udfald. Iransk statsborgerskab er ikke nævnt i dokumentet, men skal nævnes i chatten som en faktor, myndigheden kan spørge til.
+
+**Hvad der ikke blev skrevet.** Ingen påstand om at have været byggeleder, ingen påstand om selvstændigt ansvar for jord- og betonarbejder, ingen opfundne projekter eller kunder. Brevet siger eksplicit: "jeg har ikke båret titlen byggeleder, jeg har båret opgaven".
+
+**Stil (probe 3/3 mod #514).** Register **"Byggepladsen som kontor"** · åbning **AX (morgenmødet klokken syv)** · struktur **"Pladsen, kontrakten, afleveringen"**. Spent åbninger: N, K, D, E, AC, A, AD...AU, AV, AW samt **AX**. Næste åbning efter AX.
+
+**Læring.** (1) Når stillingstitlen selv er gapet, skal erkendelsen stå tidligt og ledsages af den opgave, der faktisk er løst. (2) ATS-listen skal medtage opslagets uddannelsesveje, og de skal nævnes som "to af de fire". (3) "risici" dækker ikke "risiko" — begge former skal stå i teksten. (4) "interessenter" og "systemer" falder ud, hvis man kun skriver entreprenører og anlæg.
