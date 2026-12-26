@@ -10017,3 +10017,23 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #518).** Register **"Evidence at the site"** · åbning **C (filen der skal holde)** · struktur **"Sites, documents, timelines"**. Spent åbninger: alle A-koder til og med AZ samt B og C. Næste dokument skal bruge en ny kode.
 
 **Læring.** (1) Når et kernekrav ikke er opfyldt, skal det stå i brevets første afsnit som "what I do not bring" og ikke gemmes til sidst. (2) ATS-fraser skal skrives ordret, også bindestregsformer: "import/export licences" og ikke "import or export licences". (3) H11 ramte dokumentation, data og cross-functional som sætningsåbnere fire gange hver, fordi fagordene også bliver bullet-åbnere. (4) Et engelsk dokument kan bruge opslagets egne kulturformuleringer næsten ordret, hvor et dansk dokument må oversætte og dermed miste ordret match.
+
+---
+
+## §296 — TDC Brands, RPA Driftsansvarlig, Teglholmsgade 1, København SV (27.12.2026)
+
+**Rollen.** TDC Brands (tidligere Nuuday) søger en RPA Driftsansvarlig til Finance Automation & AI i Group Finance, req10833, opslag 03.12.2026, frist 08.01.2027. Teamet er 4 udviklere, 2 proceskonsulenter og én RPA Driftsansvarlig med mere end 250 processer i drift. Rollen er hands-on drift: daglig overvågning, vedligeholdelse, hændelser og løbende forbedring af eksisterende automatiseringsløsninger, primært RPA på SS&C Blue Prism, som bindeled mellem forretning og udviklere. Udviklerne ejer udvikling og større ændringer; den driftsansvarlige ejer opfølgning, prioritering efter forretningspåvirkning, risiko og deadline, koordinering af infrastrukturændringer, adgang, servicekonti, patching og opgraderinger samt dokumentation, driftsrapportering og klar kommunikation til procesejere og SME'er.
+
+**Teknologier.** SS&C Blue Prism, Microsoft 365 og Power BI, SQL og relationsdatabaser, PowerShell/VBA eller anden scripting, API'er, JSON, XML og integrationer, Jira eller tilsvarende til hændelser, ændringer og backlog.
+
+**Profil.** Erfaring med RPA-drift, applikationssupport, teknisk serviceleverance eller andet forretningskritisk produktionsmiljø. Struktureret arbejde med overvågning, vedligeholdelse, prioritering og opfølgning. Kan analysere logs og data, finde årsager og løse selv eller koordinere. Forståelse for applikationer, databaser, integrationer og virtuelle miljøer. Ejerskab til sagen er lukket, også på tværs af teams. Klar kommunikation til både forretning og teknik. Dansk og engelsk professionelt.
+
+**Ansøgningsformat.** Ikke nødvendigt med motiveret ansøgning, men en kort introduktion i CV'et om, hvorfor man søger. **Intet foto.** Godkendt straffeattest er en betingelse for ansættelse. Kontakt: Daniel Kraft, Senior Vice President, Group Finance.
+
+**Brugerbekræftelser 27.12.2026 (bindende).** **Ingen RPA-erfaring og ingen Blue Prism** — skal siges direkte. **PowerShell, SQL og Python** må skrives som praktisk erfaring; SQL og datamodeller bruges dagligt i AI-arbejdet, Python og Claude API er daglige værktøjer, Power BI er dokumenteret. **Ingen Jira eller ServiceNow** — i stedet vægt på programmering med AI og teknisk nysgerrighed i AI. Format: **CV med kort introduktion**, som opslaget kræver, intet brev og intet foto. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen RPA-drift, ingen Blue Prism, intet Jira/ServiceNow, ingen påstand om at være platformsadministrator på virtuelle miljøer. Alle fire står i dokumentet som eksplicitte ikke-påstande.
+
+**Stil (probe 3/3 mod #519).** Register **"Driftsbordet klokken 06"** · åbning **D** · struktur **"Driften, hændelsen, forbedringen"**. Åbningsgreb D er her brugt som "et team med 250 processer i drift, en platform der skal køre hver nat". Næste dokument skal bruge E eller senere.
+
+**Læring.** (1) H1 matcher som delstreng, så "ikke kunne levere" og "ikke kun på" udløser klischeen "ikke kun". (2) Kulturfraser på dansk er følsomme over for stort begyndelsesbogstav og for indskudte pronominer: "tager ejerskab" må ikke blive "tager jeg ejerskab". (3) Når et CV skal bære både kort introduktion og mange kulturfraser, skal fraserne i en selvstændig sektion, ellers gentager de introduktionen ord for ord.

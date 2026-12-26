@@ -1,0 +1,29 @@
+# TDC Brands — RPA Driftsansvarlig, Teglholmsgade 1, København SV, req10833, opslag 03.12.2026, frist 08.01.2027
+Daglig drift, vedligeholdelse og løbende forbedring af eksisterende automatiseringsløsninger, primært RPA.
+Stabil og driftssikker platform, hvor produktionsløsningerne fungerer som forventet.
+Driftsproblemer håndteres hurtigt og effektivt.
+Del af Finance Automation & AI i Group Finance: 4 udviklere, 2 proceskonsulenter, 1 RPA Driftsansvarlig, 250+ processer i drift.
+Bindeled mellem forretningen og RPA-udviklerne; udviklerne har udvikling og større ændringer.
+Løbende opfølgning og koordinering af nødvendige indsatser for stabil drift.
+Prioritere opgaver ud fra forretningspåvirkning, risiko og deadlines.
+Sikre at procesejere og SME'er er informeret, og at opgaver følges helt til dørs.
+Arbejde reaktivt og forebyggende.
+Fejlfinde selvstændigt, identificere årsager og omsætte erfaringer til forbedringer, dokumentation og mere robuste arbejdsgange.
+Teknisk forståelse, struktur og ansvarsfølelse vægtes højere end erfaring som seniorudvikler.
+Overvåge processer og reagere på fejl og afvigelser.
+Undersøge og håndtere hændelser på tværs af processer, applikationer og virtuelle miljøer.
+Identificere tilbagevendende problemer og omsætte erfaringer fra driften til konkrete forbedringer.
+Vedligeholde RPA-miljøet og koordinere infrastrukturændringer, adgang, servicekonti, patching og opgraderinger.
+Skabe gennemsigtighed gennem dokumentation, driftsrapportering og klar kommunikation.
+Teknologier: SS&C Blue Prism, Microsoft 365 og Power BI, SQL og relationsdatabaser, PowerShell/VBA eller anden scripting, API'er, JSON, XML og integrationer, Jira eller tilsvarende til hændelser, ændringer og backlog.
+Erfaring med RPA-drift, applikationssupport, teknisk serviceleverance eller andet forretningskritisk produktionsmiljø.
+Struktureret arbejde med daglig overvågning, vedligeholdelse, driftsproblemer, prioritering og opfølgning.
+Analysere logs og data, identificere årsager og løse selv eller koordinere løsningen.
+Praktisk forståelse for applikationer, databaser, integrationer og virtuelle miljøer.
+Vurdere forretningspåvirkning og prioritere mellem akutte hændelser og mindre kritiske problemer.
+Tage ejerskab og drive problemer frem til en løsning, også når flere teams er involveret.
+Kommunikere klart med både forretningsmæssige og tekniske interessenter.
+Dansk og engelsk professionelt.
+Blue Prism eller automatisering er en fordel, ikke et krav. AI-udvikling er ikke et krav.
+Hands-on rolle med fokus på drift og vedligeholdelse frem for udvikling af nye løsninger.
+CV med kort introduktion om, hvorfor du søger. Intet foto. Straffeattest skal kunne godkendes.
