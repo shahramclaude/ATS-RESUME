@@ -199,3 +199,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Design & Build:** har gennemført Design & Build-projekter. **FIDIC:** ingen erfaring — må ikke påstås.
 - **Udbudsmateriale og tekniske specifikationer:** har selv skrevet tekniske beskrivelser, specifikationer og udbudsmateriale.
 - Erstatter den tidligere forsigtighedsnote i master om slambehandling: brugeren har nu bekræftet det direkte, men stadig kun som generel erfaring, ikke som dokumenteret renseanlægsproces hos en navngiven arbejdsgiver.
+
+## Sundhedssektoren, lancering og offentlige aktører, bekræftet 26.12.2026 (Coloplast, Heylo Project Lead)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Medtech og pharma:** mere end fem år i pharma- og medtechmiljøer. Den dokumenterede, navngivne del er Novo Nordisk (nov. 2022 til juli 2024); medtech-delen holdes arbejdsgiver-agnostisk.
+- **Digitale løsninger:** har lanceret og udrullet digitale løsninger til eksterne brugere/fagpersoner, ikke kun interne værktøjer.
+- **Offentlige aktører:** har haft kommuner, hospitaler og offentlige betalere som kunder og samarbejdspartnere, herunder i udbud.
+- **Bil og møder:** kørekort og bil til rådighed, og har holdt møder på hospitaler og klinikker.
+- **Kommerciel lancering:** har selv ejet produktlancering og markedsføring med kommercielt resultat i egen virksomhed (portefølje, pris, kampagner).
+- **Ikke bekræftet:** stomi-faglig baggrund, marketinguddannelse, erfaring fra et marketingteam i en medtech-virksomhed. Må ikke påstås.

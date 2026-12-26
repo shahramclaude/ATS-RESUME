@@ -9765,3 +9765,23 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #504).** Register **"Driftsvinduet"** · åbning **AN (begrænsningen)** · struktur **"Anlægget, projekteringen, udførelsen"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN. Næste åbning efter AN.
 
 **Læring.** (1) Engelske kultur-citater i et dansk dokument udløser sprogtjekket (the/we/and/on tælles som engelsk) — oversæt, eller drop fraserne fra kulturlisten. (2) H11 rammer både brevafsnit og CV-bullet-labels: "tekniske" x4 og "Byggeledelse" x4 blev først fanget der. (3) Periode-linjer under stillingsoverskrifter skal have keep_with_next sammen med overskriften. (4) Når brugeren kun bekræfter Design & Build, må FIDIC ikke nævnes som erfaring, men gerne som et ærligt ikke-prøvet punkt.
+
+---
+
+## §114 — Coloplast Danmark, Heylo Project Lead, Humlebæk (26.12.2026)
+
+**Rollen.** Dansk datterselskab i Coloplast-koncernen, ca. 50 ansatte, marketingteam på 10, arbejdssted Humlebæk (delt adresse med globalt hovedkontor). Refererer til Senior Market Manager på stomi. Kontakt: Philip Munch (dkphmu@coloplast.com). Samtaler løbende. Upload af CV + ansøgning via karriereportalen.
+
+**Opgaven.** Stå i spidsen for den danske lancering af Heylo, en digital løsning til mennesker med stomi, der oplever tilbagevendende lækage. Tværgående drivkraft mellem marketing, salg, kundeservice, globale teams og eksterne samarbejdspartnere. Ansvarsområder: fremdrift, prioritering og fælles retning; samarbejde med stomisygeplejersker og offentlige aktører; versionering af løsningen til dansk og ejerskab af produktløsningen i en dansk sundhedssystemkontekst; koordinering af produktevalueringer og omsætning af brugererfaringer til konkrete ændringer; udvikling af adgangsveje i det danske sundhedssystem; adoption og bæredygtig vækst; onboarding, support og interne processer klar til bredere udrulning; læring videre til næste fase af den globale lancering.
+
+**Krav.** Relevant videregående uddannelse og mindst fem års erfaring fra medtech, pharma, sundhedsvæsenet eller beslægtet område. Tværfunktionelle projekter, gerne produktlanceringer eller digitale løsninger målrettet sundhedsprofessionelle. Strategi til planer og synlige resultater. Stærk analytisk og databaseret tilgang. Eksterne partnerskaber, gerne kommuner, betalere eller offentlig-private samarbejder. Dansk og engelsk på professionelt niveau. Adgang til bil.
+
+**Værdier og sprog i opslaget.** "gør en reel forskel", "samarbejde, ansvarlighed og kundefokus", "korte veje fra idé til handling", "fagligt stærkt og engageret team", "skabe præference for Coloplast", "gøre livet lidt lettere", "tryghed og frihed", "selvhjulpne og aktive", "et mere digitalt sundhedsvæsen", "skabe retning og fremdrift", "forretningssans", "nysgerrighed på sundhedsvæsenet".
+
+**Brugerbekræftelser 26.12.2026 (bindende, uden arbejdsgiver og periode).** Mere end fem år i pharma- og medtechmiljøer. Digitale løsninger lanceret og rullet ud til eksterne brugere. Kommuner, hospitaler og offentlige betalere som kunder, også i udbud. Kørekort og bil, og møder på hospitaler og klinikker. Kommerciel produktlancering og markedsføring ejet selv i egen virksomhed. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen stomi-faglig baggrund, ingen marketinguddannelse, ingen erfaring fra et marketingteam i en medtech-virksomhed. Det står direkte i brevet sammen med det, der faktisk bærer rollen: tværfunktionel projektledelse i regulerede miljøer, adgangsveje hos offentlige betalere og udrulning af digitale løsninger til rigtige brugere.
+
+**Stil (probe 3/3 mod #505).** Register **"Adgangsvejen"** · åbning **AO (adgangen)** · struktur **"Adgangen, løsningen, udrulningen"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO. Næste åbning efter AO.
+
+**Læring.** (1) Kulturfraser med engelsk koncerntekst skal oversættes eller fjernes i et dansk dokument, ellers fejler sprogtjekket. (2) H11 tæller sætningsåbnere på dokumentniveau: fem sætninger med "Hver" på tværs af brev og CV udløser advarslen. (3) CV'et skal have en eksplicit sidebrydning, ellers glider det ind midt på brevets anden side, og brev/CV-strukturen på 4 sider holder ikke. (4) Kulturfraser skal stå i præcis bøjning og midt i sætningen, fx "samle de rette mennesker" opfyldes ikke af "samler de rette mennesker".
