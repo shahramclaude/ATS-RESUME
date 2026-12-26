@@ -299,3 +299,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Anlægstyper:** har arbejdet med **køleanlæg, varmepumper, varmeforsyning, trykluft og vandbehandling**. **Kedelanlæg er IKKE projekteret** (kun praktisk arbejde med kedler i drift og vedligehold hos Biofos); det skal stå ærligt.
 - **Forsyningsstrategier og CO2-reduktionsplaner:** har udviklet og gennemført begge.
 - **Arbejdssted i denne stilling:** Herlev.
+
+## Reservedelsstyring, lager og indkøb, bekræftet 27.12.2026 (FUJIFILM Biotechnologies, Senior Spare Parts Warehouse Assistant)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Reservedelsstyring og teknisk lagerdrift:** ja, herunder **indkøb, leverandørkontakt, min/max-styring og varemodtagelse**.
+- **Stykliste/BOM:** IKKE særskilt bekræftet. Må ikke skrives som erfaring; udelades af ordlister og dokument, medmindre brugeren bekræfter det.
+- **CMMS:** dokumenteret i master-CV'et som systemkendskab, må nævnes som kendskab.
+- **Motivation for mere operationel rolle (denne stilling):** ønske om at være **tættere på driften** og have et praktisk, struktureret ansvar frem for ledelse.
+- **Sprogvalg (denne stilling):** dansk dokument, selv om opslaget er engelsk; kulturfraserne er danske gengivelser og skal angives som oversættelse.
