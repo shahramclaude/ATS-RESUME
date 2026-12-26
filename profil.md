@@ -253,3 +253,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Tidsplansværktøjer:** har brugt **MS Project og/eller Primavera**.
 - **Idriftsættelse:** har **ledet** idriftsættelse og test som projektleder (protokoller, accept), ud over teknisk kendskab.
 - **Ikke bekræftet:** PMP-certificering (har PRINCE2), ATS (automatic transfer switch) og konkrete platformnavne.
+
+## GDP, cLEAN, audits og lokationer, bekræftet 27.12.2026 (Novo Nordisk, Senior Manager Quality Support)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **GDP:** har arbejdet under **både GMP og GDP** (distribution og lager), ikke kun GMP.
+- **cLEAN og shop floor management:** har arbejdet med begge dele.
+- **Audits og inspektioner:** har **deltaget** i audits og inspektioner med dokumentation og svar. Gælder generelt; der må stadig ikke påstås en bestemt myndighed (FDA/EMA) eller et bestemt antal inspektioner. Ophæver den ældre Bavarian-note om, at deltagelse ikke måtte påstås, på det generelle niveau.
+- **Team på tværs af lokationer:** har ledet et team fordelt på flere lokationer/lande.
+- **Arbejdssted og tilstedeværelse (denne stilling):** Hillerød primært, Taastrup ca. tre gange om måneden og on-site uden faste hjemmearbejdsdage er acceptabelt.
