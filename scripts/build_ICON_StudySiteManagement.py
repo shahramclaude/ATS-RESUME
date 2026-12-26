@@ -260,7 +260,7 @@ def letter(doc):
     para(doc,
          "ICON states that inclusion and belonging are fundamental to our culture and values, that "
          "the process offers an inclusive and accessible environment for all candidates, and that the "
-         "workplace free of discrimination and harassment is a commitment rather than a phrase. In a sponsor-dedicated role, where you sit between a sponsor, "
+         "standard is a workplace free of discrimination and harassment, not an ambition on paper. In a sponsor-dedicated role, where you sit between a sponsor, "
          "a site and a study team, that matters practically: you have to be able to raise a problem with "
          "a site without making it personal, and with a sponsor without making it a complaint.")
 
