@@ -9881,3 +9881,23 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #510).** Register **"Idriftsættelsesprotokollen"** · åbning **AT (protokollen)** · struktur **"Tidsplanen, protokollen, økonomien"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS, AT. Næste åbning efter AT.
 
 **Læring.** (1) Når brugeren kun bekræfter "en eller flere" platforme, må ingen platform navngives, og platformnavnene skal ud af words-filen, ellers tvinger ATS'en en påstand frem. (2) PMP og ATS var ikke bekræftet og blev fjernet frem for opfundet. (3) Opslagets titel og stillingsbeskrivelse kan være forskellige, og brevet skal adressere begge. (4) Kulturfraser med stort begyndelsesbogstav skal citeres eller stå midt i sætningen.
+
+---
+
+## §120 — Novo Nordisk, Senior Manager, Quality Support, Hillerød (27.12.2026)
+
+**Rollen.** Global Compliance & Transport Control i Global Manufacturing & Supply. Team på ca. ni kolleger fordelt på Hillerød og Taastrup; Hillerød arbejder tæt med lagerdrift og shop floor, Taastrup støtter kvalitetsaktiviteter i den bredere organisation. Rapporterer til Director. Primært Hillerød, Taastrup ca. tre gange om måneden, on-site uden faste hjemmearbejdsdage. Løn 742.600 til 1.091.600 DKK. Frist 31. december 2026.
+
+**Opgaver.** Fuldt ejerskab for Quality Support og pålidelig levering. Lede, coache og udvikle teamet med klare prioriteter, ansvar og ærlig, konstruktiv feedback. Rettidig, compliant levering af afvigelser, change requests, kvalitetsprojekter og daglig support til lagerdrift. Holde teamet inspection- og audit-klar med dokumentation der holder til granskning. Drive kontinuerlig forbedring og simplificering med cLEAN og shop floor management. Identificere og implementere digitalisering, automation og AI, der reducerer manuelt arbejde. Alignere prioriteter med interessenter og holde Hillerød og Taastrup som ét team.
+
+**Krav.** Relevant baggrund, fortrinsvis quality, supply chain eller logistics. Ca. 3-5 års people leadership med coaching, performance management og svære samtaler. Kan lede selvstændigt og sætte klare forventninger. Arbejdskendskab til GMP/GDP, cLEAN og stærkt quality- og compliance-mindset. Alignment på tværs af funktioner og lokationer. Forbedring af arbejdsgange med nysgerrighed på digitalisation og datadrevne tilgange. Professionel dansk og engelsk. Nyttigt: quality systems, afvigelser, CAPA, change control, audits/inspektioner, team på flere lokationer, kendskab til Novo.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Har arbejdet under både GMP og GDP. Har arbejdet med cLEAN og shop floor management. Har deltaget i audits og inspektioner med dokumentation og svar. Har ledet et team på tværs af flere lokationer. On-site-modellen i Hillerød med Taastrup ca. tre gange om måneden er acceptabel. Tilføjet `profil.md`, hvor audit-noten samtidig ophæver den ældre Bavarian-begrænsning på generelt niveau.
+
+**Sprog og kultur-håndtering.** Opslaget er engelsk, dokumentet er dansk. Kulturfraserne er derfor oversat til dansk og dokumenteret som oversættelse i `kultur.txt`, fordi sproggaten kræver ét sprog. Ordlisten er omskrevet til danske former, efter at en bilingual liste gav 38 falske mangler.
+
+**Hvad der ikke blev skrevet.** Ingen årelang QA-karriere i lager- og distributionsmiljøer, ingen påstand om en bestemt myndighedsinspektion eller om Novos interne kvalitetssystem. Det står i brevets tredje afsnit, med GMP-tyngden og driftsforståelsen ved siden af.
+
+**Stil (probe 3/3 mod #511).** Register **"Kvaliteten på gulvet"** · åbning **AU (gulvet)** · struktur **"Gulvet, systemet, menneskerne"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS, AT, AU. Næste åbning efter AU.
+
+**Læring.** (1) Engelsk opslag med dansk dokument kræver dansk ordliste, ellers falske mangler. (2) Kulturfraser skal oversættes og dokumenteres, når dokumentet er på et andet sprog end opslaget. (3) Dansk bøjning dræber ordret-match: skriv grundformen midt i sætningen. (4) H6 og H5 fangede henholdsvis "Jeg har ledet" tre gange og en gentaget sætning om kompetenceudvikling.
