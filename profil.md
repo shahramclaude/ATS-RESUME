@@ -292,3 +292,10 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Netværk på Sjælland:** har et netværk af bygherrer, rådgivere eller entreprenører på Sjælland. Konkrete navne, kunder eller virksomheder må ikke opfindes.
 - **Salg:** har **solgt rådgivningsydelser og udviklet kunderelationer** selv.
 - **VVS:** fortsat ingen VVS-autorisation; samspillet med VVS må beskrives som koordinering i projekter, ikke som eget fagansvar.
+
+## Forsyningsanlæg, CO2-planer og anlægstyper, bekræftet 27.12.2026 (AFRY, Erfaren utility-ingeniør)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Tiårskravet:** bekræfter **over 10 års erfaring med projektering af forsyningsanlæg**. Skrives arbejdsgiver-agnostisk i profil og prioriteringer.
+- **Anlægstyper:** har arbejdet med **køleanlæg, varmepumper, varmeforsyning, trykluft og vandbehandling**. **Kedelanlæg er IKKE projekteret** (kun praktisk arbejde med kedler i drift og vedligehold hos Biofos); det skal stå ærligt.
+- **Forsyningsstrategier og CO2-reduktionsplaner:** har udviklet og gennemført begge.
+- **Arbejdssted i denne stilling:** Herlev.
