@@ -307,3 +307,10 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **CMMS:** dokumenteret i master-CV'et som systemkendskab, må nævnes som kendskab.
 - **Motivation for mere operationel rolle (denne stilling):** ønske om at være **tættere på driften** og have et praktisk, struktureret ansvar frem for ledelse.
 - **Sprogvalg (denne stilling):** dansk dokument, selv om opslaget er engelsk; kulturfraserne er danske gengivelser og skal angives som oversættelse.
+
+## Clinical research, site documentation and ICON (Study Site Management), bekræftet 27.12.2026
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Klinisk erfaring:** kun **indirekte**. Har leveret til kliniske miljøer og studier fra den **tekniske side** (anlæg, dokumentation, compliance). Har **ikke** arbejdet med site start-up, feasibility, IRB/EC-indsendelser eller Regulatory Authority-indsendelser. Disse må ikke skrives som erfaring.
+- **Toårskravet (biopharma/CRO):** anses dækket via Novo Nordisk 2022-2024 plus pharma/medtech-erfaring over fem år. **Ingen CRO-erfaring.**
+- **Sprogvalg (denne stilling):** engelsk dokument.
+- **Vinkel:** ærlig overførselshistorie med vægt på dokumentation, compliance og koordinering mellem parter.
