@@ -9901,3 +9901,19 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #511).** Register **"Kvaliteten på gulvet"** · åbning **AU (gulvet)** · struktur **"Gulvet, systemet, menneskerne"**. Spent åbninger: N, K, D, E, AC, A, AD, AE, AF, AG, AH, AI, AJ, AK, AL, AM, AN, AO, AP, AQ, AR, AS, AT, AU. Næste åbning efter AU.
 
 **Læring.** (1) Engelsk opslag med dansk dokument kræver dansk ordliste, ellers falske mangler. (2) Kulturfraser skal oversættes og dokumenteres, når dokumentet er på et andet sprog end opslaget. (3) Dansk bøjning dræber ordret-match: skriv grundformen midt i sætningen. (4) H6 og H5 fangede henholdsvis "Jeg har ledet" tre gange og en gentaget sætning om kompetenceudvikling.
+
+---
+
+## §121 — AFRY, Erfaren ingeniør til procesudstyr og clean utility, Herlev (27.12.2026)
+
+**Rollen.** AFRY Life Science, Danmark: rådgivning, design og gennemførelse af projekter til pharma- og biotekindustrien. Ingeniøren designer procesteknisk udstyr og clean utility-systemer til pharmaproduktion, det vil sige specificerer og designer udstyret og systemerne, ikke produktionsprocessen selv. Rollen er ingeniør **eller** lead for procesudstyr og clean utility med ansvar for scope, kvalitet, tid og ressourcer, i tværfaglige projektteams, med tæt kundekontakt og workshops. Udviklingsveje: Lead Engineer, Subject Matter Expert, teknisk projektledelse. Kontor i Herlev, projekter rundt om på Sjælland, kørekort og bil en fordel. Løbende samtaler.
+
+**Krav.** Civil- eller diplomingeniør, maskinmester eller tilsvarende inden for kemi, biotek, procesteknik eller mekanik. Minimum 6 års erfaring med design af procesudstyr og/eller clean utility-systemer i pharmabranchen. Solid GMP-forståelse og erfaring med at designe i GMP-regulerede miljøer. Dansk og engelsk på professionelt niveau. God holdspiller i teams og workshops. Fordel: pulverhåndtering, tabletering, containment, tech transfer, WPO-ansvar.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** Clean utility (WFI, PW, procesluft, ren damp): **specificeret og koordineret** i projekter, **ikke** dimensioneret alene. Seksårskravet: bekræfter **mere end seks år** med design- og anlægsarbejde i pharma/medtech. **Containment og pulverhåndtering: ja. Tech transfer: nej. WPO-ansvar: nej. Tabletering: ikke bekræftet.** Lead engineer på udstyrspakker med scope, kvalitet, tid og ressourcer: ja. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen dimensionering af clean utility som egen hovedopgave, ingen tabletering, ingen tech transfer, intet WPO-ansvar, ingen Subject Matter Expert-titel. Det står eksplicit i brevets tredje afsnit med begrundelsen, at en rådgiver der lover alt i første møde koster kunden tid senere.
+
+**Stil (probe 3/3 mod #512).** Register **"Specifikationen som kontrakt"** · åbning **AV (grænsefladen)** · struktur **"Krav, grænseflader, kunde"**. Spent åbninger: N, K, D, E, AC, A, AD...AU samt **AV**. Næste åbning efter AV.
+
+**Læring.** (1) `ats_check` tæller kommentarlinjer i ordlisten som manglende nøgleord — fjern `#`-linjer. (2) Dansk bøjning dræber ordret-match: "koordineret" dækker ikke "koordinere", så grundformen skal stå i en sætning. (3) Kulturfraser midt i sætningen skal skrives med lille begyndelsesbogstav, fordi greppen er versalfølsom. (4) Kravmatrix-tabel er fravalgt i de seneste leverancer, fordi formatet er et samlet 4-siders dokument uden tabeller.

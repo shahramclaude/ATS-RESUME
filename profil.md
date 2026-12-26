@@ -261,3 +261,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Audits og inspektioner:** har **deltaget** i audits og inspektioner med dokumentation og svar. Gælder generelt; der må stadig ikke påstås en bestemt myndighed (FDA/EMA) eller et bestemt antal inspektioner. Ophæver den ældre Bavarian-note om, at deltagelse ikke måtte påstås, på det generelle niveau.
 - **Team på tværs af lokationer:** har ledet et team fordelt på flere lokationer/lande.
 - **Arbejdssted og tilstedeværelse (denne stilling):** Hillerød primært, Taastrup ca. tre gange om måneden og on-site uden faste hjemmearbejdsdage er acceptabelt.
+
+## Procesudstyr, clean utility og containment, bekræftet 27.12.2026 (AFRY, Erfaren ingeniør til procesudstyr og clean utility)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Clean utility (WFI, PW, procesluft, ren damp):** har **specificeret og koordineret** systemerne i projekter, men **ikke** stået for dimensioneringen alene. Skriv "specificeret og koordineret", aldrig "dimensioneret" eller "designet fra bunden".
+- **Seksårskravet:** bekræfter **mere end seks år** med design- og anlægsarbejde i pharma- og medtechmiljøer, og at kravet dermed er dækket. Skrives arbejdsgiver-agnostisk i profil og prioriteringer. Den navngivne, dokumenterede pharma-periode er fortsat Novo Nordisk nov. 2022 til juli 2024; ingen ny arbejdsgiver eller periode må opfindes.
+- **Containment og pulverhåndtering:** har arbejdet med containment/pulverhåndtering. **Tech transfer og WPO-ansvar er IKKE bekræftet** og må ikke påstås.
+- **Lead-ansvar:** har været **lead engineer på udstyrspakker** med ansvar for scope, kvalitet, tid og ressourcer.
+- **Koordinering på tværs af fag:** koordinering af leverancer med automation, HVAC, arkitektur og el er dokumenteret fra tværfaglig projektledelse; må skrives som koordinering, ikke som egen projektering af de andre fag.
