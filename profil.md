@@ -284,3 +284,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Konstruktionsarbejder:** erfaringen er **primært tekniske installationer og el-infrastruktur**, i **begrænset omfang** bygge- og anlægsarbejder. Fundamenter og stålkonstruktioner er dokumenteret fra el- og anlægsprojekter; jord- og betonarbejder må ikke fremstilles som selvstændigt ansvar.
 - **Højspændingsanlæg:** har arbejdet med **højspændingsanlæg/stationer i anlægsprojekter**, ikke kun drift og vedligehold.
 - **Rejser mellem byggepladser:** acceptabelt. **Sikkerhedsgodkendelse og baggrundstjek:** accepteret; ingen tidligere godkendelse, klar til myndighedernes proces, intet løfte om udfald.
+
+## DS 3090, commissioning på bygninger, netværk og salg, bekræftet 27.12.2026 (AFRY, Erfaren Commissioning Rådgiver)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **DS 3090:** har arbejdet efter **DS 3090** i commissioning eller aflevering på bygninger.
+- **Commissioning på bygninger:** har **drevet commissioning på bygninger som den ansvarlige**, fra krav til aflevering. Ikke kun som del af andres aflevering.
+- **Netværk på Sjælland:** har et netværk af bygherrer, rådgivere eller entreprenører på Sjælland. Konkrete navne, kunder eller virksomheder må ikke opfindes.
+- **Salg:** har **solgt rådgivningsydelser og udviklet kunderelationer** selv.
+- **VVS:** fortsat ingen VVS-autorisation; samspillet med VVS må beskrives som koordinering i projekter, ikke som eget fagansvar.
