@@ -9951,3 +9951,19 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #514).** Register **"Byggepladsen som kontor"** · åbning **AX (morgenmødet klokken syv)** · struktur **"Pladsen, kontrakten, afleveringen"**. Spent åbninger: N, K, D, E, AC, A, AD...AU, AV, AW samt **AX**. Næste åbning efter AX.
 
 **Læring.** (1) Når stillingstitlen selv er gapet, skal erkendelsen stå tidligt og ledsages af den opgave, der faktisk er løst. (2) ATS-listen skal medtage opslagets uddannelsesveje, og de skal nævnes som "to af de fire". (3) "risici" dækker ikke "risiko" — begge former skal stå i teksten. (4) "interessenter" og "systemer" falder ud, hvis man kun skriver entreprenører og anlæg.
+
+---
+
+## §124 — AFRY, Erfaren Commissioning Rådgiver, Herlev (27.12.2026)
+
+**Rollen.** Central rolle i udviklingen af commissioning på Sjælland og opbygning af området, tæt sammen med afdelingslederen og gruppelederen i Jylland om ét samlet fagområde: dele erfaringer, udvikle metoder, koordinere kompetencer og ressourcer og arbejde med kunder og nye forretningsmuligheder på tværs af landet. Tilknyttet eksisterende projekter som faglig Commissioning Rådgiver over for kunden og med til at skabe de næste: relationer til bygherrer, entreprenører og samarbejdspartnere, salg, tilbud og kundedialog, planlægning og ledelse af commissioning-processer, arbejde struktureret efter **DS 3090**, commissioning-krav, planer, grænseflader, test og dokumentation, koordinering på tværs af byggeriets tekniske installationer og samarbejde med BMS/CTS og bygherrerådgivning. Herlev, kontor og byggepladser, kørekort og egen bil nødvendig, løbende samtaler, kontakt Group Manager Steffen Buus.
+
+**Krav.** Ingeniør, maskinmester, installatør eller tilsvarende. Solid forståelse for samspillet mellem ventilation, varme, køl, VVS, el og BMS/CTS. Kan drive commissioning selvstændigt. Åben, imødekommende og god til relationer, sikker kommunikation med bygherrer, rådgivere, entreprenører og teknikere, kommerciel forståelse og lyst til at sælge. **Erfaring med DS 3090 og commissioning på bygninger er et krav.** Gerne netværk på Sjælland.
+
+**Brugerbekræftelser 27.12.2026 (bindende, uden arbejdsgiver og periode).** DS 3090: **ja**, arbejdet efter standarden i commissioning eller aflevering på bygninger. Commissioning på bygninger: **drevet selvstændigt som den ansvarlige**, fra krav til aflevering. Netværk på Sjælland af bygherrer, rådgivere eller entreprenører: **ja**. Salg: har **solgt rådgivningsydelser og udviklet kunderelationer** selv. VVS: fortsat ingen autorisation, kun koordinering. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen påstand om at have opbygget et commissioning-fagområde fra nul før; det erkendes eksplicit i tredje afsnit som det ene, der ikke er prøvet. Ingen VVS-autorisation, ingen navne på kunder eller netværkskontakter, ingen opfundne projekter.
+
+**Stil (probe 3/3 mod #515).** Register **"Commissioning som sekvens"** · åbning **AY (sekvensen)** · struktur **"Kravene, testen, overtagelsen"**. Spent åbninger: N, K, D, E, AC, A, AD...AU, AV, AW, AX samt **AY**. Næste åbning efter AY.
+
+**Læring.** (1) Når faget også er stillingens titel, rammer H11 både "Test" og "Commissioning" som sætningsåbnere; variation skal planlægges fra start. (2) ATS-ord som "installatør", "kommunikation" og "entreprise" falder ud, hvis teksten kun handler om fag og kunder. (3) Når et hårdt krav er opfyldt (DS 3090), skal det stå i brevets tredje afsnit som fastslået faktum, ikke gemmes i CV'et. (4) Manglende erfaring med at bygge et fagområde op fra nul skal erkendes, selv når resten af profilen matcher tæt. (5) Branchen bliver ved med at stå på den gamle fork-base mellem kørsler — tjek altid `git log` før push og rebase ind på `origin/<branch>`.
