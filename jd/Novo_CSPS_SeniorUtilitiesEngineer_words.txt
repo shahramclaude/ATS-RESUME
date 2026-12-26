@@ -1,40 +1,68 @@
-GxP
 kvalificering
 validering
+kvalificering og validering
 valideringsdokumentation
 GMP
+GxP
+dokumentation
 compliance
-produktionsmiljø
+reguleret produktionsmiljø
 kravspecifikation
-implementering
-kommunikationsevner
-HVAC
-køle
-ventilationsanlæg
-temperaturstyring
-BMS
-medicinal
-fødevareindustrien
-SAP
-elautorisation
-Facility Support
-lager
-forsendelsesfacilitet
-detailprojekteringsfasen
-temperaturstyringssystemer
+kravspecifikationer
 URS
 DQ
 testplaner
 protokoller
+tekniske projekter
+implementering
+dansk
+engelsk
+HVAC
+køleanlæg
+ventilationsanlæg
+køle- og ventilationsanlæg
+temperaturstyring
+temperaturstyringssystemer
+BMS
+SAP
+elautorisation
+medicinalindustrien
+medicinalvirksomhed
+Facility Support
+lager- og forsendelsesfacilitet
+detailprojektering
+tekniske løsninger
 QA
 rådgivere
 leverandører
 afvigelseshåndtering
 ændringsstyring
 optimering
-Måløv
-Kalundborg
-Bagsværd
+driftssikkerhed
+compliant
+packaging
+shipping
 kliniske forsøg
+sekundær pakning
+distribution
+ingeniør
 maskinmester
-bygningsautomatik
+holdspiller
+samarbejde
+initiativ
+struktureret
+fleksibel
+prioriteter
+idriftsættelse
+kommissionering
+anlæg
+installationer
+byggeprojekt
+drift
+vedligehold
+IQ
+OQ
+PQ
+FAT
+SAT
+test
