@@ -314,3 +314,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Toårskravet (biopharma/CRO):** anses dækket via Novo Nordisk 2022-2024 plus pharma/medtech-erfaring over fem år. **Ingen CRO-erfaring.**
 - **Sprogvalg (denne stilling):** engelsk dokument.
 - **Vinkel:** ærlig overførselshistorie med vægt på dokumentation, compliance og koordinering mellem parter.
+
+## RPA-drift, applikationssupport og scripting, bekræftet 27.12.2026 (TDC Brands, RPA Driftsansvarlig, req10833)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **RPA og Blue Prism:** ingen erfaring. Må ikke skrives som erfaring eller som kendskab til platformen; skriv det som et område, der skal læres.
+- **PowerShell, SQL og Python:** alle tre bekræftet som praktisk erfaring. SQL og datamodeller bruges dagligt i AI-arbejdet; Python og Claude API er daglige værktøjer; Power BI er dokumenteret.
+- **Hændelses- og changeværktøjer:** **ingen Jira eller ServiceNow.** Må ikke påstås; skriv interne systemer og mailbaseret opfølgning.
+- **Vægt i ansøgninger til automationsroller:** programmering med AI og teknisk nysgerrighed i AI må fremhæves, også når opslaget siger, at AI-udvikling ikke er et krav.
+- **Format (denne stilling):** CV med kort introduktion, intet brev, intet foto. Straffeattest kan fremlægges ren.
+- Brugt i `output/Shahram_Ajloo_TDC_RPADriftsansvarlig.docx` (27.12.2026).

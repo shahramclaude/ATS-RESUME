@@ -1,0 +1,61 @@
+RPA
+RPA-drift
+Blue Prism
+automatiseringsløsninger
+automatisering
+RPA-platform
+robotter
+drift
+driftsansvarlig
+stabil drift
+driftsproblemer
+driftsrapportering
+driftsmæssig
+hændelser
+ændringer
+backlog
+fejlsøgning
+fejlfinde
+logs
+overvågning
+vedligeholdelse
+patching
+opgraderinger
+servicekonti
+adgang
+infrastrukturændringer
+virtuelle miljøer
+applikationer
+applikationssupport
+databaser
+relationsdatabaser
+SQL
+integrationer
+API
+JSON
+XML
+PowerShell
+scripting
+Python
+VBA
+Microsoft 365
+Power BI
+forretningspåvirkning
+prioritering
+procesejere
+SME
+forretningskritisk
+produktionsmiljø
+teknisk serviceleverance
+Finance Automation
+Group Finance
+TDC Brands
+dokumentation
+gennemsigtighed
+koordinering
+leverandører
+SLA
+dansk
+engelsk
+ejerskab
+interessenter
