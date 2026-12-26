@@ -244,3 +244,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Økonomi- og risikostyring:** har haft det på **komplekse byggeprojekter** med flere parter, ikke kun egne entrepriser.
 - **Procesledelse og grænseflader:** har ledet proces og grænseflader mellem fag, rådgivere, entreprenører og myndigheder.
 - **Vigtigt:** dette **ophæver** den tidligere formulering i Jacobs-ansøgningen (26.12.2026) om, at han ikke har en årrække i en rådgivervirksomhed. Kommende ansøgninger må gerne bruge rådgiver- og projekteringserfaringen, fortsat uden arbejdsgiverbinding.
+
+## BMS-platforme, datacenter og idriftsættelse, bekræftet 27.12.2026 (Johnson Controls, BMS Commissioning Engineer, WD30278283)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **BMS-platforme:** har arbejdet med **en eller flere** af de platforme opslaget nævner (JCI Metasys, Easy IO, Tridium Niagara, Trend, Siemens, Schneider). **Hvilke(t) er ikke oplyst** — de må ikke navngives, før brugeren angiver dem. Skriv "BMS platforms at project level".
+- **Datacenter/kritisk IT:** har leveret projekter i datacenter eller kritisk IT-infrastruktur.
+- **Regulerede miljøer:** har leveret projekter i regulerede miljøer (GMP, healthcare, government).
+- **Tidsplansværktøjer:** har brugt **MS Project og/eller Primavera**.
+- **Idriftsættelse:** har **ledet** idriftsættelse og test som projektleder (protokoller, accept), ud over teknisk kendskab.
+- **Ikke bekræftet:** PMP-certificering (har PRINCE2), ATS (automatic transfer switch) og konkrete platformnavne.
