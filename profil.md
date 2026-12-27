@@ -1,5 +1,7 @@
 # profil.md — bekræftede tilføjelser (Shahram Ajloo)
 
+**Permanent arbejdsprotokol: se `master/PROTOKOL.md`. Den læses ved opstart i hver session og bruges ved alle jobs.**
+
 Kun bekræftede oplysninger fra brugeren. Har forrang over master-CV'et, hvis den er nyere og modstrider.
 Master-CV'et (`master/MASTER_RESUME_SHAHRAM_AJLOO.md`) er ikke ændret.
 
@@ -349,3 +351,14 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Budget og regnskab:** har ejet **både anlægsbudgetter og regnskabsopfølgning**.
 - **Praktik:** ca. 25-30 aftenmøder om året og egen bil til rådighed er accepteret og må nævnes.
 - Brugt i `output/Shahram_Ajloo_Boligkontoret_Driftschef.docx` (27.12.2026).
+
+## Permanent jobfokus og ledelsesvægt, genbekræftet 27.12.2026
+
+Brugerens permanente instruks for alle fremtidige ansøgninger og CV'er. Hele teksten står i `master/PROTOKOL.md` afsnit 0. Kernen her:
+
+- Brev og CV handler aldrig om kandidaten som person, men om stillingen, opgaverne og de bedste løsninger til ansvarsområderne. Målet er invitation til samtale.
+- Sproget tilpasses den enkelte virksomhed efter grundig research af kultur, værdier, mission og behov. Form og greb varieres fra gang til gang.
+- Alle krav, forventninger og kompetencer i opslaget findes, besvares og indarbejdes. Intet overses eller behandles overfladisk.
+- Vis hvordan dokumenteret erfaring og tekniske færdigheder løser udfordringerne og når målene. Ingen beskrivelser af kandidaten som intelligent, talentfuld, ambitiøs eller imponerende; praktisk værdi og veldokumenterede resultater i stedet.
+- Læg vægt på ledelse: samle og styre teknikere og ingeniører, motivere medarbejdere, løse tekniske og personalemæssige problemer og konflikter, optimere tekniske løsninger og skabe økonomiske besparelser som foreslåede tiltag med opfølgning.
+- Beskriv konkret, hvordan verificerede værktøjer kan optimere nuværende og nye projekter, anlæg og installationer, øge effektiviteten, reducere CO2-udledning og forbedre bæredygtigheden. Forslag og mulige gevinster fremstilles som forslag, ikke som opnåede resultater eller garantier, og tilpasses altid stillingens faktiske mandat.
