@@ -413,3 +413,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **SRO/PLC:** har både betjent og tilpasset SRO/PLC-anlæg, ud over SCADA-overvågning.
 - **Tilstand og levetid:** har brugt tilstandsvurderinger og levetidsanalyser til at prioritere vedligeholdelse og investeringer.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_ProcesansvarligDamp.docx` (27.12.2026).
+
+## Associate Director, QA (DMN), bekræftet 27.12.2026 (Novo Nordisk, Hillerød)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Device og kombinationsprodukter:** kun tilstødende erfaring (udstyr til lægemidler under GMP). Ingen hands-on erfaring med device manufacturing QA eller kombinationsprodukter må påstås. Frigivelse af samlede kombinationsprodukter til klinisk forsyning er afdelingens ansvar og nævnes ikke som personlig erfaring.
+- **QA-ejerskab:** kvalitetskrav, afvigelser og dokumentation fulgt og lukket som projekt-/commissioningleder under GMP med nul kritiske afvigelser ved overdragelse. Ingen formel QA-funktion (godkendelser/afvigelses-/CAPA-ejerskab som QA) må påstås.
+- **Teamopbygning:** har bygget teams op fra bunden med roller, mål og arbejdsrytme, og ledet etablerede teams på tværs af faggrupper.
+- **Gradniveau:** stående regel gælder også her — gradniveau nævnes ikke i brevet, ingen ækvivalenspåstand (opslaget siger "master's degree or equivalent"); uddannelserne står i CV'et som de er (to EQF 6).
+- Audit-/inspektionsdeltagelse og ISO 9001/QMS-praksis jf. bekræftelserne ovenfor (27.12.2026, Senior Manager Quality Support) og masterlinjen om dokumenterede procesaudits gælder fortsat på generelt niveau; ingen bestemt myndighed eller antal.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_AssociateDirectorQA.docx` (27.12.2026).
