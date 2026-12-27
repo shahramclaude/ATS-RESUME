@@ -1,0 +1,45 @@
+project director
+front-end engineering design
+feed
+api capital projects
+investment need
+study brief
+decision criteria
+feasibility
+concept selection
+expansion
+rebuild
+new-build
+total cost
+manufacturing readiness
+project organisation
+nne
+multidisciplinary reviews
+basis of design
+utility loads
+interfaces
+gmp
+process safety
+containment
+cross-contamination
+cleanability
+commissioning
+qualification
+validation
+technology transfer
+existing conditions
+utility capacity
+tie-ins
+shutdown windows
+permitting
+long-lead equipment
+gate 3
+investment recommendation
+cost estimate
+contingency
+execution strategy
+handover
+greenfield
+funding decision
+asset owner
+design maturity
