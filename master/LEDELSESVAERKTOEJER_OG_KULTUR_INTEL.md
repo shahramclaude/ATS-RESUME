@@ -10073,3 +10073,19 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #521).** Register **"Systemet bag havariet"** · åbning **F** · struktur **"Anlæggene, data, beslutningen"** plus sektionen "Det lokale ansvar". Næste dokument skal bruge G eller senere.
 
 **Læring.** (1) En tredje navneblok i samme dokument udløser H5 som blokerende dublet; sidebrydninger i CV'et skal ikke gentage kontaktblokken. (2) Fagord som sætningsåbnere ("Forebyggende vedligehold…") udløser H11, også når de fordeler sig over brev og CV. (3) Et brev på cirka 70 linjer giver en næsten tom side 2, så brevets længde skal ramme enten cirka 55 linjer eller cirka 95 til 110 linjer.
+
+---
+
+## §299 — Boligkontoret Danmark, Driftschef, afdelingskontoret i Holte (27.12.2026)
+
+**Organisationen.** Boligkontoret Danmark er et non-profit, alment administrationsselskab, der virker som administrator og konsulent for almene boligforeninger og boligselskaber og udfører administrative, økonomiske og tekniske opgaver for alment boligbyggeri under opførelse og i drift. Selskabet administrerer godt 35.000 lejeboliger samt ældre- og plejeboliger for boligselskaber over hele landet og yder IT-drift for boligselskaber med godt 40.000 boliger. Afdelingskontoret i Holte har 24 kolleger, høj medarbejdertrivsel og et udtalt socialt fællesskab. Frist søndag 17.01.2027, samtaler løbende, tiltrædelse 01.03.2027, løn efter overenskomst mellem BL og Faglig Puls.
+
+**Rollen.** Driftschef med ledelsesmæssigt ansvar for de lokale ledere og overordnet ansvar for de ejendomsfunktionærer, der varetager daglig drift og vedligeholdelse i boligafdelingerne. Kerneopgaver: effektiv drift af høj kvalitet og serviceydelser med ordentlighed og nærvær, samarbejde og kommunikation med beboervalgte bestyrelser, tovholder på renoveringsprojekter, forbedringsarbejder med tilbudsindhentning og anlægsbudgetter, leverandørkontakt, regnskabs- og budgetopfølgning, forpligtende team-samarbejde på afdelingskontoret, udvikling af driften i samarbejde med bestyrelserne, administrative opgaver og ad hoc-sager, samt at kunne skelne mellem politik og drift.
+
+**Krav.** Stærke lederevner, administrativ erfaring og driftsmæssig ekspertise. Synlig leder, der lytter til medarbejdernes ønsker og behov, og som sætter det gode arbejdsmiljø højt. Klare rammer og medarbejdernes kompetencer i spil på tværs af driftsområdet. Ledelses- eller driftsmæssig baggrund eller anden relevant uddannelse inden for ledelse, renovering og drift af bygninger. Kendskab til den almene sektor og beboerdemokrati er en fordel, ellers læres det. Kørekort og egen bil, ca. 25-30 aftenmøder årligt.
+
+**Brugerbekræftelser 27.12.2026 (bindende).** Bestyrelsesarbejde i anden form, **ikke** almene boliger eller beboerdemokrati — det skrives som noget, der skal læres hos Boligkontoret. Renoveringer: **fagtilsyn og koordinering af entreprenører, ikke tovholderrollen** (i tråd med AFRY-noten om at byggeleder ikke er bekræftet). Budget: **både anlægsbudget og regnskabsopfølgning** er eget ansvar. 25-30 aftenmøder om året og egen bil accepteres og nævnes i dokumentet.
+
+**Stil (probe 3/3 mod #522).** Register **"Vandhanen der virker"** · åbning **G** · struktur **"Menneskene, økonomien, bygningerne"**. Næste dokument skal bruge H eller senere.
+
+**Læring.** (1) ATS-checken kræver hele ord og accepterer kun bøjninger fra en fast liste: "boligafdelingerne", "ejendomsfunktionærerne" og "den daglige drift" dækker ikke "boligafdelinger", "ejendomsfunktionærer" og "daglig drift". Skriv grundformen et sted i teksten. (2) Når et opslag har mange sektorord, er et kort afsnit om sektoren billigere end at presse ordene ind i eksisterende bullets. (3) Kulturfraser presser fylden opad, så svage CV-bullets skal fjernes i samme runde.
