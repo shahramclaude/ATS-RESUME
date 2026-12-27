@@ -362,3 +362,13 @@ Brugerens permanente instruks for alle fremtidige ansøgninger og CV'er. Hele te
 - Vis hvordan dokumenteret erfaring og tekniske færdigheder løser udfordringerne og når målene. Ingen beskrivelser af kandidaten som intelligent, talentfuld, ambitiøs eller imponerende; praktisk værdi og veldokumenterede resultater i stedet.
 - Læg vægt på ledelse: samle og styre teknikere og ingeniører, motivere medarbejdere, løse tekniske og personalemæssige problemer og konflikter, optimere tekniske løsninger og skabe økonomiske besparelser som foreslåede tiltag med opfølgning.
 - Beskriv konkret, hvordan verificerede værktøjer kan optimere nuværende og nye projekter, anlæg og installationer, øge effektiviteten, reducere CO2-udledning og forbedre bæredygtigheden. Forslag og mulige gevinster fremstilles som forslag, ikke som opnåede resultater eller garantier, og tilpasses altid stillingens faktiske mandat.
+
+## Equipment Scientist, bekræftet 27.12.2026 (Novo Nordisk, Måløv)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Fyldemaskiner og autoklaver:** har arbejdet praktisk med begge dele (FAT/SAT, installation, kvalificering eller service ikke fordelt på de to).
+- **Analytiske instrumenter og PAT:** har arbejdet med begge dele i laboratorie- eller pilotmiljø.
+- **URS:** har været med til at udarbejde URS og udstyrsspecifikationer sammen med forskere eller brugere.
+- **SOP'er og driftsvejledninger:** har selv udarbejdet eller haft ejerskab af dem.
+- **Tegninger:** arbejder til daglig med eltegninger, instrumenttegninger og P&ID'er.
+- **Formulering, procesudvikling og udstyrsejerskab:** har bidraget til formulering, procesudvikling eller trialplanlægning, og har været ansvarlig ejer af udstyr fra planlægning til stabil daglig drift.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_EquipmentScientist.docx` (27.12.2026).

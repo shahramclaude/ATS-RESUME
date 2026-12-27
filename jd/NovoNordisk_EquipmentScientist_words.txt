@@ -1,0 +1,57 @@
+Equipment Scientist
+equipment
+process equipment
+laboratory
+pilot facility
+Injectable Sandbox
+user requirements
+specifications
+FAT/SAT
+FAT
+SAT
+installation
+qualification
+IQ/OQ/PQ
+IQ/OQ
+calibration
+verification
+instruments
+instrumentation
+electrical drawings
+P&ID
+tanks
+CIP systems
+CIP
+filling machines
+autoclaves
+analytical instruments
+PAT
+automation
+SCADA
+PLC
+maintenance
+troubleshooting
+service
+vendors
+trial planning
+operating ranges
+scale-up
+formulation
+process development
+documentation
+SOPs
+operating instructions
+safety
+GxP
+GMP
+pharmaceutical production
+pharmaceutical
+project planning
+technical projects
+upgrades
+handover
+Danish
+English
+Måløv
+CMC
+Drug Product Development
