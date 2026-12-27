@@ -332,3 +332,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Otteårskrav i pharma:** samme linje som ICON — Novo Nordisk 2022-2024 plus mere end fem år i pharma og medtech, uden at strække det til otte år i en farmaceutisk supply chain.
 - **Format (denne stilling):** engelsk CV med kort introduktion, intet brev, intet foto. Baggrundstjek accepteres.
 - Brugt i `output/Shahram_Ajloo_LEO_ExternalManufacturingLead.docx` (27.12.2026).
+
+## Kraftværksvedligehold, RCM og vedligeholdelsessystemer, bekræftet 27.12.2026 (Ørsted, System Manager, Avedøreværket)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **RCM, FMECA og reliability:** brugeren har svaret "Alle" og bekræfter dermed alle tre som erfaring, ikke kun som metoder der skal læres. Kan skrives som anvendt tilgang til forebyggende vedligehold.
+- **FMEA, HAZOP, HAZID og FTA:** fortsat bekræftet som praktisk anvendt (se HAZOP-noten).
+- **Vedligeholdelsesplaner og servicekontrakter:** brugeren har ejet og opbygget begge dele selv.
+- **Vedligeholdelsessystemer:** **SAP og IBM Maximo** kan navngives, ud over CMMS-kendskab.
+- **Kraftværk:** uændret — **ingen ansættelse på kraftværk eller kraftvarmeværk**, ingen dampturbiner i praksis, kedelerfaringen er praktisk arbejde på Biofos/Lynetten. Må ikke opgraderes uden ny, udtrykkelig bekræftelse.
+- Brugt i `output/Shahram_Ajloo_Orsted_SystemManager.docx` (27.12.2026).

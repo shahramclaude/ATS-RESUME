@@ -10055,3 +10055,21 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #520).** Register **"The partner who has to say yes"** · åbning **E** · struktur **"Supply, partners, evidence"**. Næste dokument skal bruge F eller senere.
 
 **Læring.** (1) Engelske kulturfraser er nemmere at ramme ordret end danske, fordi opslagets egne sætninger kan genbruges. (2) ATS-fraser skal skrives i den form opslaget bruger: "regulatory filings" og ikke "a regulatory filing". (3) Et CV med kort introduktion ramte fire sider ved cirka 2160 ord, så tre sider kræver cirka 2050 ord og en hård prioritering af resultat-bullets.
+
+---
+
+## §298 — Ørsted Bioenergy & Thermal Power, System Manager til optimering af kraftværksvedligehold, Avedøreværket (27.12.2026)
+
+**Rollen.** Ørsted søger en System Manager til optimering af kraftværksvedligehold på Avedøreværket, frist 17.01.2027 23:59 CET, on-site, 37 timer, fast stilling, juridisk enhed Ørsted Bioenergy & Thermal Power A/S. Lønspænd kr 47.840 til 71.760, forventet niveau omkring midten. Rollen er hovedaktør i at kortlægge og definere forebyggende vedligehold på tværs af kraftværkerne i Bioenergy, med ansvar for et eller flere tekniske anlæg (kedel, turbine, fjernvarmeanlæg med mere). Som lokal System Manager varetages lokal tilstedeværelse på et af værkerne og fungerer som indgangsvinkel til System Management, med nogen indenlandsk rejseaktivitet. Teamet er System Management under Maintenance, Risk and Planning med 9 System Managers.
+
+**Opgaver.** Sikre at forebyggende vedligehold inden for eget ansvarsområde er ensartet, opdateret og baseret på korrekte informationer og data. Ansvarlig for at investeringsforslag til ekstraordinære vedligeholdelsesopgaver er risikovurderet, gennemarbejdet og rettidigt overdraget til projektledere. Sikre at vedligeholdelsesplaner, servicekontrakter og kritiske reservedele implementeres ved overdragelse af projekter til driftsorganisationen. Gennemføre og følge op på anlægsgennemgang. Bidrage til at forhindre havarier og til at bringe viden i spil mellem værkerne.
+
+**Krav.** Erfaring med vedligehold af større procesanlæg og mod på at udvikle tilgangen til optimalt vedligehold via RCM, FMECA og reliability. Gå forrest og kommunikere bredt på tværs af fagområder, afdelinger og personligheder. Selvstændig, selvdrevet, prioriterende. Struktureret med fokus på sikkerhed, kvalitet og detaljer. Baggrund som maskinmester, ingeniør eller lignende. Flydende dansk i skrift og tale og engelsk i skrift og tale.
+
+**Kultur.** Åben og uformel tone, åbenhed, tryghed og tillid, dialog og vidensdeling, fokus på sundhed, dokumenteret høj medarbejdertilfredshed og motivation, løbende muligheder for læring og udvikling, samt eksplicit velkomst af kandidater, der ikke matcher alle punkter.
+
+**Brugerbekræftelser 27.12.2026 ("Alle" på fire spørgsmål).** RCM, FMECA og reliability skrives som erfaring, ikke kun som noget der skal læres. Vedligeholdelsesplaner og servicekontrakter er ejet og opbygget selv. Vedligeholdelsessystemer: **SAP og IBM Maximo** kan navngives, ud over CMMS-kendskab. **Kraftværksansættelse og dampturbiner er ikke opgraderet**, fordi `profil.md` fortsat siger ingen ansættelse på kraftværk og ingen dampturbiner i praksis; brevet siger det direkte i andet afsnit og holder kedelerfaringen til Biofos/Lynetten. Hvis brugeren har kraftværkserfaring, skal profilen opdateres først.
+
+**Stil (probe 3/3 mod #521).** Register **"Systemet bag havariet"** · åbning **F** · struktur **"Anlæggene, data, beslutningen"** plus sektionen "Det lokale ansvar". Næste dokument skal bruge G eller senere.
+
+**Læring.** (1) En tredje navneblok i samme dokument udløser H5 som blokerende dublet; sidebrydninger i CV'et skal ikke gentage kontaktblokken. (2) Fagord som sætningsåbnere ("Forebyggende vedligehold…") udløser H11, også når de fordeler sig over brev og CV. (3) Et brev på cirka 70 linjer giver en næsten tom side 2, så brevets længde skal ramme enten cirka 55 linjer eller cirka 95 til 110 linjer.
