@@ -1,39 +1,37 @@
-Head of Engineering
-engineering
-architecture
-SaaS
-TypeScript
-Node.js
-PostgreSQL
-AWS
-APIs
+head of engineering
+saas platforms
+distributed systems
+backend architecture
+databases
+apis
 integrations
 cloud infrastructure
-backend
-data platform
-IoT
-telemetry
-time-series
-sensors
-gateways
-DevOps
-CI/CD
-automated testing
+typescript
+node.js
+postgresql
+aws
 code review
-pull request
-reliability
-observability
-security
+pull requests
 technical debt
-leadership
-teams
-people management
-technology strategy
-AI
-energy
+architecture
+people leadership
+engineering teams
+ci/cd
+automated testing
+observability
+devops
+reliability
+security
+iot
+telemetry
+time-series data
+gateways
+building-management systems
+ai-native
+energy management
 meters
-buildings
-EMS
-delivery
+engineering quality
+delivery performance
+technical direction
+simplify
 customer value
-Køge
