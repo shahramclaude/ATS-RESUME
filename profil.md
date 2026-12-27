@@ -1,5 +1,7 @@
 # profil.md — bekræftede tilføjelser (Shahram Ajloo)
 
+**Permanent arbejdsprotokol: se `master/PROTOKOL.md`. Den læses ved opstart i hver session og bruges ved alle jobs.**
+
 Kun bekræftede oplysninger fra brugeren. Har forrang over master-CV'et, hvis den er nyere og modstrider.
 Master-CV'et (`master/MASTER_RESUME_SHAHRAM_AJLOO.md`) er ikke ændret.
 
