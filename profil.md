@@ -397,3 +397,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Levende produktion:** har planlagt og gennemført arbejde i levende produktion med nedlukningsvinduer, hvor driften skulle fortsætte eller vinduer overholdes.
 - **Områdeklargøring:** har klargjort produktionsområder/lokaler til nyt udstyr (forsyninger, eltilslutning, gulv, adgangsvej, afgrænsning) før installation.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectManagerFacility.docx` (27.12.2026).
+
+## Change Manager, Quality Systems (Vault Quality), bekræftet 27.12.2026 (Novo Nordisk, Ballerup)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Veeva Vault:** ingen hands-on Veeva-erfaring. Kun tilstødende QMS-systemer (fx SAP, CMMS, Dalux FM). Veeva må ikke påstås som erfaring.
+- **Customer complaint handling:** kun tilstødende kvalitet/CAPA-erfaring. Ingen direkte ejerskab af klagehåndteringsprocesser må påstås.
+- **Impact og adoption:** har udført konsekvens-/påvirkningsvurderinger og målt adoption efter ændringer med nye arbejdsformer eller systemer.
+- **Træning:** har udarbejdet træningsmateriale/job aids og gennemført træning af brugere, herunder dokumentation af gennemførelse.
+- **Erfaringsår:** 5 år eller mere samlet erfaring med ledelse af forandringer/implementeringer (people-side adoption, træning og forankring).
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_ChangeManagerVaultQuality.docx` (27.12.2026).
