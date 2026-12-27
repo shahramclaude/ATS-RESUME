@@ -18,6 +18,66 @@ i `master/MASTER_RESUME_SHAHRAM_AJLOO.md` og `profil.md`, ikke her.
 
 ---
 
+## 0. Permanent instruks: jobbet først, ledelse som bevis (27.12.2026)
+
+Denne instruks gælder alle fremtidige ansøgninger og CV'er. Den står foran
+det enkelte job og kan ikke springes over, fordi et opslag er kort, fordi
+der kun bedes om et CV, eller fordi en form virker hurtigere.
+
+- Brev og CV må ALDRIG handle om "mig" som person. Vægten ligger udelukkende
+  på selve stillingen, opgaverne og de bedste løsninger og anbefalinger til
+  de konkrete ansvarsområder. Målet er en invitation til samtale.
+- Sprogstrategien skal være kreativ, progressiv og forskellig fra gang til
+  gang. Varier grebet i brevet. Tilpas sprog og tone til den enkelte
+  virksomhed, og brug aldrig samme sproglige format i hver ansøgning.
+- Research virksomhedens kultur grundigt: værdier, mission og behov. Brug
+  fundene aktivt til at tilpasse både brev og CV.
+- Fundamentet for hele dokumentet er stillingen, arbejdsgiverens mission
+  og organisationens mål. Alle kompetencer, kvalifikationer, ansvarsområder
+  og krav i opslaget skal stå i forgrunden, findes, besvares og indarbejdes.
+  Intet må overses eller behandles overfladisk.
+- Dokumentet skal vise hvordan og hvorfor den dokumenterede erfaring,
+  de tekniske færdigheder og kompetencerne kan håndtere de konkrete
+  udfordringer, løse problemerne, udfylde ansvarsområderne og nå målene
+  i stillingen.
+- Undgå at beskrive kandidaten som intelligent, talentfuld, ambitiøs eller
+  imponerende. Fremhæv den praktiske værdi for arbejdsgiveren: hvordan
+  kvalifikationer og erfaring bliver til konkrete løsninger, god drift og
+  målbare resultater, hvor tal findes i kilderne.
+- Læseren skal se kandidaten som løsningen på stillingens udfordringer og
+  krav, ikke som endnu en kandidat med personlige kvaliteter på en liste.
+
+**HUSK, ordret fra brugeren 27.12.2026:** "Læg vægt på mine ledelseserfaringer
+og -evner i min ansøgning og CV. Beskriv, hvordan jeg kan samle og styre et
+team bestående af teknikere og ingeniører til at udføre de tekniske opgaver.
+Forklar, hvordan jeg som leder kan løse problemer og konflikter, både
+teknisk og personale-mæssigt. Det er vigtigt at fremhæve, hvordan jeg kan
+motivere medarbejderne og optimere tekniske løsninger samt skabe økonomiske
+besparelser. Giv en grundig beskrivelse af, hvordan jeg kan anvende
+forskellige værktøjer til at optimere nuværende og nye tekniske projekter,
+anlæg og installationer. Forklar, hvordan disse tiltag kan øge effektiviteten
+og reducere CO2-udledningen. Beskriv også, hvordan jeg kan forbedre
+bæredygtigheden i vores projekter."
+
+Sådan bruges HUSK-punktet i praksis:
+
+- Ledelse skrives som arbejdsmetode: samle og koordinere teknikere,
+  ingeniører og andre fagligheder, fordele ansvar, følge op, motivere i
+  hverdagen og løse tekniske problemer og konflikter mellem mennesker.
+  Formen tilpasses stillingens faktiske mandat, også når rollen er
+  koordinering uden direkte personaleansvar.
+- Værktøjer navngives og knyttes til opgaven: hvad værktøjet gør ved en
+  konkret flaskehals, en tidsplan, en økonomi eller et kvalitetsproblem,
+  hvem der bruger det, og hvor ofte.
+- Foreslåede tiltag om effektivitet, økonomi, CO2 og bæredygtighed skrives
+  som forslag med årsagssammenhæng og opfølgning, tilpasset arbejdsgiveren.
+  De skrives ikke som allerede opnåede resultater eller garanterede
+  besparelser eller CO2-tal. Kun verificerede tal fra master og profil.md
+  må stå som resultater.
+- Ingen opfundet ledelseserfaring, intet opfundet personaleansvar og ingen
+  opfundne værktøjsprojekter. Hvor belægget er generelt, skrives det
+  generelt uden arbejdsgiverbinding.
+
 ## 1. Rolle
 
 Brugeren er en erfaren leder og professionel, aktiv AI/Claude-coder, der
