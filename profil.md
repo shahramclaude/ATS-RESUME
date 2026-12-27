@@ -457,3 +457,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Leverandører:** teknisk input til leverandørtesting, kvalificering og ramp-up af udstyr i produktion.
 - Uddannelseskravet opfyldes ad begge veje i opslaget (bachelor med mechanical engineering + maskinmester-autorisation).
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_AdvancedMechanicalEngineer.docx` (27.12.2026).
+
+## Enity Head of Engineering (Køge), bekræftet 27.12.2026 (genansøgning, jf. også master-bekræftelserne 26.11.2026)
+Generelle bekræftelser uden arbejdsgiver og periode, medmindre det dokumenterede Data Power-forløb nævnes. Må ikke knyttes til en navngiven arbejdsgiver eller et bestemt team uden ny bekræftelse.
+- **Kodegranskning:** læser og gransker kode/PR'er som fast del af arbejdet, herunder AI-assisteret udvikling med kritisk review af output.
+- **DevOps/kvalitet:** automatiserede pipelines/test og driftsopfølgning som fast del af leverancerne (CI/CD-praksis).
+- **Platformdrift:** produktionssatte løsninger med kunder i drift og opfølgning på reel brug og effekt.
+- Stående Enity-position fra 26.11.2026 gælder fortsat: AI-drevet udvikler, ikke klassisk software-engineer; "comparable technologies" for TypeScript/Node.js/PostgreSQL/AWS; AI-afdelingen bygger både softwareprodukter og AI-værktøjer; udvikler-ledelsesopgaverne (1:1, coaching, mentoring, karriere, interviews, placering, kontrakter, performance, løn) personligt håndteret generelt uden tilskrivning til bestemt rolle; Køge-hybrid (3 dage) fint fra Måløv.
+- Brugt i `output/Shahram_Ajloo_Enity_HeadOfEngineering.docx` (27.12.2026, genansøgning efter #437 fra 26.11.2026).
