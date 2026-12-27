@@ -10037,3 +10037,21 @@ ChemoMetec, Frontmatec, Coor).
 **Stil (probe 3/3 mod #519).** Register **"Driftsbordet klokken 06"** · åbning **D** · struktur **"Driften, hændelsen, forbedringen"**. Åbningsgreb D er her brugt som "et team med 250 processer i drift, en platform der skal køre hver nat". Næste dokument skal bruge E eller senere.
 
 **Læring.** (1) H1 matcher som delstreng, så "ikke kunne levere" og "ikke kun på" udløser klischeen "ikke kun". (2) Kulturfraser på dansk er følsomme over for stort begyndelsesbogstav og for indskudte pronominer: "tager ejerskab" må ikke blive "tager jeg ejerskab". (3) Når et CV skal bære både kort introduktion og mange kulturfraser, skal fraserne i en selvstændig sektion, ellers gentager de introduktionen ord for ord.
+
+---
+
+## §297 — LEO Pharma, External Manufacturing Lead, Ballerup (27.12.2026)
+
+**Rollen.** LEO Pharma søger en External Manufacturing Lead til External Manufacturing i Ballerup, Job ID 5116, opslag 21.12.2026, fast stilling, kontakt Shane Buckley (Senior External Manufacturing Lead). Ansvaret er eksterne høj-værdi supply chains for kundespecifikke produkter fra eksterne partnere, som er kritiske for LEO Pharmas forsyning til markedet. Kerneopgaver: sikre uafbrudt produktforsyning og forvalte strategiske relationer til kontraktproducenter (CMO'er) med løbende forbedringer, lede tværfaglige supply chain execution-teams (Technical, Quality, Regulatory, Planning, Procurement, Finance), sikre overgang af supply chain-ansvar fra projektledere til kommerciel forsyning, styre klager, afvigelser og change controls i overensstemmelse med GxP og regulatory filings, risk management, forhandle med eksterne partnere og repræsentere LEO i strategiske samarbejder, supply chain-strategi for porteføljen, være primær repræsentant ved eskaleringer til seniorledelsen samt bidrage til kontinuerlig optimering og standardisering.
+
+**Krav.** Universitetsgrad eller Master of Science inden for engineering, supply chain eller business med minimum otte års relevant erfaring i den farmaceutiske industri. Solid business acumen og betydelig erfaring med farmaceutisk produktion og supply chain. Erfaring i cGMP, kvalitet og stærkt reguleret miljø. Dokumenteret evne til at lede komplekse, globale, tværfaglige initiativer med eller uden direkte rapporter. Klar kommunikation til tekniske og ikke-tekniske interessenter. Respektfulde, tillidsfulde relationer på tværs af kulturer, funktioner og niveauer. Problemknusning i fællesskab.
+
+**Ansøgningsformat.** Intet brev nødvendigt, men gerne et par sætninger i CV'et om, hvorfor stillingen har interessen. Baggrundstjek kan blive gennemført af tredjepart.
+
+**Brugerbekræftelser 27.12.2026 (bindende).** **Ingen CMO-erfaring og ingen ekstern produktionserfaring** — siges direkte. **Otteårskravet** håndteres som ved ICON: Novo Nordisk 2022-2024 plus mere end fem år i pharma og medtech, uden at påstå otte år i en farmaceutisk supply chain. **Engelsk dokument.** Format som opslaget: CV med kort introduktion, intet brev. Tilføjet `profil.md`.
+
+**Hvad der ikke blev skrevet.** Ingen CMO-accountability, ingen ekstern produktionserfaring, ingen ejerskab af kommerciel supply chain. Står som eksplicitte ikke-påstande i både introduktion og i leverandørsektionen.
+
+**Stil (probe 3/3 mod #520).** Register **"The partner who has to say yes"** · åbning **E** · struktur **"Supply, partners, evidence"**. Næste dokument skal bruge F eller senere.
+
+**Læring.** (1) Engelske kulturfraser er nemmere at ramme ordret end danske, fordi opslagets egne sætninger kan genbruges. (2) ATS-fraser skal skrives i den form opslaget bruger: "regulatory filings" og ikke "a regulatory filing". (3) Et CV med kort introduktion ramte fire sider ved cirka 2160 ord, så tre sider kræver cirka 2050 ord og en hård prioritering af resultat-bullets.
