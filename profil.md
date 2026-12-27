@@ -372,3 +372,13 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Tegninger:** arbejder til daglig med eltegninger, instrumenttegninger og P&ID'er.
 - **Formulering, procesudvikling og udstyrsejerskab:** har bidraget til formulering, procesudvikling eller trialplanlægning, og har været ansvarlig ejer af udstyr fra planlægning til stabil daglig drift.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_EquipmentScientist.docx` (27.12.2026).
+
+## Project Manager NPI, bekræftet 27.12.2026 (Novo Nordisk, Hillerød)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Kombinationsprodukter og device-udvikling:** kun tilstødende erfaring (udstyr til lægemidler). Ingen hands-on erfaring med kombinationsprodukter eller device-udvikling må påstås.
+- **Tech transfer:** kun overdragelse ved commissioning. Formel tech transfer er IKKE bekræftet og må ikke påstås; teknologioverførselsgrænsen fra polycaprolacton-sagen består.
+- **Validering:** har arbejdet med valideringsaktiviteter ud over IQ/OQ/PQ-kvalificering.
+- **Færdigvareproduktion:** har arbejdet i drift/produktion af færdige lægemidler, ikke kun projekter i et produktionsmiljø.
+- **Indflydelse uden at være den dybeste ekspert:** har ledet projekter, hvor den tunge faglighed lå hos andre specialister, og rollen var plan, koordinering og beslutningsstøtte.
+- **Agile arbejdsformer:** bruger agile ritualer i praksis.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectManager.docx` (27.12.2026).
