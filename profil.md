@@ -448,3 +448,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Erfaringsår:** 20+ år samlet engineering/projektledelse (2003-nu) med dokumenteret CAPEX-ledelse; ingen påstand om 15 år i formel FEED-fase.
 - API/drug-substance, formel FEED-ledelse og API tech transfer-ejerskab påstås fortsat ikke (jf. Technical Lead-bekræftelserne samme dag; tech transfer kun overdragelse ved commissioning).
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectDirectorFEED.docx` (27.12.2026).
+
+## Advanced Mechanical Engineering Professional (Kalundborg), bekræftet 27.12.2026 (Novo Nordisk, Maintenance & Engineering)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse. Format: CV alene uden foto, motivationslinjer i CV'et.
+- **Linjeerfaring:** kun tilstødende udstyr (fyldemaskiner/autoklaver og produktionsudstyr ved commissioning og i drift). Ingen erfaring med primær farmaceutisk emballage (blister mv.) må påstås — profil-grænsen består.
+- **CR/CAPA:** har defineret og implementeret tekniske CAPA-/ændringsactions og verificeret effekt i projekter og drift; formelt QA-ejerskab påstås fortsat ikke.
+- **Data:** har brugt downtime-, fejl- og OEE-data (MTBF/MTTR) i CMMS til at prioritere vedligehold og forbedringer.
+- **Leverandører:** teknisk input til leverandørtesting, kvalificering og ramp-up af udstyr i produktion.
+- Uddannelseskravet opfyldes ad begge veje i opslaget (bachelor med mechanical engineering + maskinmester-autorisation).
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_AdvancedMechanicalEngineer.docx` (27.12.2026).
