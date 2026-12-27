@@ -422,3 +422,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Gradniveau:** stående regel gælder også her — gradniveau nævnes ikke i brevet, ingen ækvivalenspåstand (opslaget siger "master's degree or equivalent"); uddannelserne står i CV'et som de er (to EQF 6).
 - Audit-/inspektionsdeltagelse og ISO 9001/QMS-praksis jf. bekræftelserne ovenfor (27.12.2026, Senior Manager Quality Support) og masterlinjen om dokumenterede procesaudits gælder fortsat på generelt niveau; ingen bestemt myndighed eller antal.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_AssociateDirectorQA.docx` (27.12.2026).
+
+## Senior Facility Operations Technician (Kalundborg), bekræftet 27.12.2026 (Novo Nordisk, API Business Support)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Brand, sikring og adgangskontrol:** har arbejdet praktisk med brandsikkerhed, sikringsanlæg og adgangskontrol i bygninger (installation, eftersyn/service eller projektering indgår). Videoovervågning er ikke bekræftet og må ikke påstås. Samarbejde med DBI som part må ikke påstås.
+- **Bygningsansvar:** har haft direkte ansvar for bygningers drift, vedligehold og stand — bygningsansvar-lignende erfaring, jf. ejendomsdriftsnoterne ovenfor. Ingen bestemte bygninger, antal lokationer eller perioder må opfindes.
+- **Dalux FM og driftssystemer:** daglig brug af Dalux FM i drift (opgaver/eftersyn/tilstand) ud over den generelle bekræftelse 21.12.2026; tilsvarende CMMS/SAP-arbejde og helpdesk-lignende opfølgning på henvendelser og reklamationer.
+- **Serviceaftaler:** fulgt op på serviceaftaler/leverandører med responstid og kvalitet som KPI'er og indgået økonomiske aftaler inden for aftalt budget under P&L-ansvar.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_SeniorFacilityOperationsTechnician.docx` (27.12.2026).
