@@ -439,3 +439,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Beslutningsgrundlag:** scope, antagelser, budget/tidsplan og risici fulgt som projektstyringsgrundlag på tværs af engineering, indkøb og anlæg; overdragelse til drift/næste fase dokumenteret. Formel G2/Charter-proces må ikke påstås.
 - **Gradniveau:** stående regel gælder — niveau nævnes ikke i brevet, ingen ækvivalenspåstand; uddannelserne står i CV'et som de er.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_TechnicalLeadAPICapitalProjects.docx` (27.12.2026).
+
+## Project Director FEED API Capital Projects, bekræftet 27.12.2026 (Novo Nordisk, Bagsværd)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Investeringsbeslutninger:** har præsenteret beslutningsgrundlag med scope, økonomi, tidsplan, antagelser og risici for ledelse/senior beslutningstagere, herunder investeringsbeslutninger i produktporteføljeansvar. Formelle Gate 3-/fundingsbeslutninger med Novo-navn må ikke påstås.
+- **Ejer-siden:** har arbejdet på ejer-/klientsiden med styring af engineering/leverandører og udfordring af estimater og tidsplaner, jf. den generelle Owner's Engineer-bekræftelse i master. Ingen bestemt Owner's Engineer-titel, energitype eller projektnavne må påstås.
+- **Greenfield og brownfield:** erfaring med både nye anlæg/installationer fra specifikation og udvidelser/ændringer på driftssteder i levende produktion.
+- **Erfaringsår:** 20+ år samlet engineering/projektledelse (2003-nu) med dokumenteret CAPEX-ledelse; ingen påstand om 15 år i formel FEED-fase.
+- API/drug-substance, formel FEED-ledelse og API tech transfer-ejerskab påstås fortsat ikke (jf. Technical Lead-bekræftelserne samme dag; tech transfer kun overdragelse ved commissioning).
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectDirectorFEED.docx` (27.12.2026).
