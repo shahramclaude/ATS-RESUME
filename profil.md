@@ -323,3 +323,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Vægt i ansøgninger til automationsroller:** programmering med AI og teknisk nysgerrighed i AI må fremhæves, også når opslaget siger, at AI-udvikling ikke er et krav.
 - **Format (denne stilling):** CV med kort introduktion, intet brev, intet foto. Straffeattest kan fremlægges ren.
 - Brugt i `output/Shahram_Ajloo_TDC_RPADriftsansvarlig.docx` (27.12.2026).
+
+## Ekstern produktion, CMO og leverandørstyring, bekræftet 27.12.2026 (LEO Pharma, External Manufacturing Lead, job 5116)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Ekstern produktion og CMO:** ingen erfaring. Har ikke været ansvarlig for ekstern produktion, ikke forvaltet en kontraktproducent og ikke ejet en kommerciel supply chain. Må ikke skrives som erfaring.
+- **Leverandør- og kontraktstyring:** ja, fra teknisk side — indkøb, leverandørkontakt, udbud, kontraktforhandling om omfang, pris og tidsplan samt gennemgang af leverandørers design, certifikater og dokumentation.
+- **Afvigelser, CAPA og change control:** daglig praksis i reguleret miljø (se også QC/laboratorie-noten). Ingen påstand om FDA-/EMA-inspektioner som deltager, men nul kritiske fund ved inspektion er dokumenteret fra Novo.
+- **Otteårskrav i pharma:** samme linje som ICON — Novo Nordisk 2022-2024 plus mere end fem år i pharma og medtech, uden at strække det til otte år i en farmaceutisk supply chain.
+- **Format (denne stilling):** engelsk CV med kort introduktion, intet brev, intet foto. Baggrundstjek accepteres.
+- Brugt i `output/Shahram_Ajloo_LEO_ExternalManufacturingLead.docx` (27.12.2026).
