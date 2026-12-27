@@ -382,3 +382,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Indflydelse uden at være den dybeste ekspert:** har ledet projekter, hvor den tunge faglighed lå hos andre specialister, og rollen var plan, koordinering og beslutningsstøtte.
 - **Agile arbejdsformer:** bruger agile ritualer i praksis.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectManager.docx` (27.12.2026).
+
+## Project Manager – Operations (PM), bekræftet 27.12.2026 (Novo Nordisk, DPME, Lyngby, req 349798)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse. Gælder ud over bekræftelserne til Senior-rollen fra 25.12.2026 (rejse 50 % globalt, kapacitetsmodeller i Excel/Python, rådgivningslignende leverancer, master's-håndtering).
+- **Målretning:** ansøgningen målrettes sideløbende med Senior-ansøgningen fra 25.12.2026, tilpasset PM-niveauet i opslaget.
+- **Ramp-up:** har selv drevet ramp-up/indkøring af produktionslinje eller anlæg frem mod stabil målperformance.
+- **Transformation:** har som hovedansvarlig ledet komplekse tværgående transformations-/forandringsopgaver med målbare resultater.
+- **Automotive:** ingen erfaring. Må ikke påstås; pharma og øvrig produktion bruges i stedet.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectManagerOperations.docx` (27.12.2026).
