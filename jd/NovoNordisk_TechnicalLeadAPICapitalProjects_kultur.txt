@@ -1,0 +1,7 @@
+technical authority
+sound basis of design
+challenge design maturity
+track open decisions and risks to closure
+make clear what the next design phase must resolve
+consistent engineering briefs, review criteria and handover practices
+trusted technical judgement
