@@ -406,3 +406,10 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Træning:** har udarbejdet træningsmateriale/job aids og gennemført træning af brugere, herunder dokumentation af gennemførelse.
 - **Erfaringsår:** 5 år eller mere samlet erfaring med ledelse af forandringer/implementeringer (people-side adoption, træning og forankring).
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_ChangeManagerVaultQuality.docx` (27.12.2026).
+
+## Procesansvarlig damp/kondensat (Thermal Operations), bekræftet 27.12.2026 (Novo Nordisk, Kalundborg)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse. Supplerer damp-/kedelnoterne fra 28.11.2026.
+- **Damp og kondensat:** praktisk driftserfaring med damp- og kondensatanlæg, ikke kun kedler og termisk drift isoleret.
+- **SRO/PLC:** har både betjent og tilpasset SRO/PLC-anlæg, ud over SCADA-overvågning.
+- **Tilstand og levetid:** har brugt tilstandsvurderinger og levetidsanalyser til at prioritere vedligeholdelse og investeringer.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_ProcesansvarligDamp.docx` (27.12.2026).
