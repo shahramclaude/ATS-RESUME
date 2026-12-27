@@ -1,0 +1,42 @@
+technical lead
+api capital projects
+feed
+front-end engineering design
+basis of design
+concept selection
+user requirements
+utility needs
+facility layout
+interfaces
+constructability
+existing equipment
+tie-ins
+shutdown
+utility headroom
+long-lead equipment
+gmp
+cleaning
+cross-contamination
+containment
+process safety
+commissioning
+qualification
+validation
+technology transfer
+design reviews
+gate 2
+project charter
+cost estimate
+handover
+engineering risks
+mechanical engineering
+api
+drug substance
+capital projects
+feasibility
+design maturity
+trade-offs
+english
+nne
+quality & compliance
+project controls

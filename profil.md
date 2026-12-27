@@ -430,3 +430,12 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Dalux FM og driftssystemer:** daglig brug af Dalux FM i drift (opgaver/eftersyn/tilstand) ud over den generelle bekræftelse 21.12.2026; tilsvarende CMMS/SAP-arbejde og helpdesk-lignende opfølgning på henvendelser og reklamationer.
 - **Serviceaftaler:** fulgt op på serviceaftaler/leverandører med responstid og kvalitet som KPI'er og indgået økonomiske aftaler inden for aftalt budget under P&L-ansvar.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_SeniorFacilityOperationsTechnician.docx` (27.12.2026).
+
+## Technical Lead, API Capital Projects (FEED), bekræftet 27.12.2026 (Novo Nordisk, Bagsværd)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Tidlige designfaser:** URS/kravspecifikation og tidlige tekniske definitioner har indgået i projekter. Ingen formel FEED-fase, Gate 2-proces eller basis-of-design-ejerskab med de titler må påstås.
+- **API/drug substance:** ingen direkte API- eller drug-substance-påstand. Dokumenteret grundlag er generel GMP-procesudstyr-commissioning og -kvalificering.
+- **Eksisterende udstyr:** har vurderet tilstand og genbrug/modifikation i drift og projekter, herunder utility-kapacitet, tie-ins og nedlukningsbehov i levende produktion.
+- **Beslutningsgrundlag:** scope, antagelser, budget/tidsplan og risici fulgt som projektstyringsgrundlag på tværs af engineering, indkøb og anlæg; overdragelse til drift/næste fase dokumenteret. Formel G2/Charter-proces må ikke påstås.
+- **Gradniveau:** stående regel gælder — niveau nævnes ikke i brevet, ingen ækvivalenspåstand; uddannelserne står i CV'et som de er.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_TechnicalLeadAPICapitalProjects.docx` (27.12.2026).

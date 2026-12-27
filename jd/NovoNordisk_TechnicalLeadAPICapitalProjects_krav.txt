@@ -1,0 +1,23 @@
+Technical Lead, API Capital Projects, Bagsværd, req 349550
+Apply by 27 December. Salary DKK 847,000-1,245,100.
+
+Lead the owner's technical work on major active pharmaceutical ingredient (API) investments at Novo Nordisk. Turn manufacturing needs into a concept recommendation and a sound basis of design for both new facilities and changes at operating sites. As technical authority within the Front-End Engineering Design (FEED) team, advise the FEED Lead on which option to advance, how mature the design is and which engineering risks still need to be resolved.
+
+What you'll do
+- Turn capacity, product and process requirements into a study brief, concept selection criteria and a basis of design. Document key user requirements, equipment and utility needs, facility layout and interfaces between systems.
+- Lead the technical comparison of concepts with Manufacturing, site engineering and project controls. Assess equipment and layout options, constructability, operating implications and what must be verified before an option can advance.
+- For operating sites, verify existing equipment condition and suitability for reuse, modification or replacement. Check utility headroom, tie-ins and shutdown needs. For new builds, test site and infrastructure assumptions and identify long-lead equipment.
+- Bring Quality & Compliance, Manufacturing and Environment, Health & Safety into design reviews. Address GMP, cleaning, cross-contamination, containment and process safety. Agree the design inputs for risk-based commissioning and qualification, validation and technology transfer.
+- Work closely with NNE to bring in senior specialists and engineering capacity across disciplines. Define technical deliverables and review criteria with NNE and other partners, challenge design maturity and track open decisions and risks to closure or assignment.
+- Provide the technical evidence for the 90-day recommendation, project charter and Gate 2 (G2) decision. With Project Controls, document the scope and design assumptions behind the cost estimate, construction programme and schedule to manufacturing readiness. Make clear what the next design phase must resolve.
+- Hand over the basis of design, requirements, key decisions, interfaces and remaining engineering risks to the execution project manager and design team. Agree who will close outstanding actions.
+
+What you'll bring
+- A master's degree in engineering or a related technical discipline and typically 10 or more years of relevant engineering or technical project leadership experience. A process, chemical or mechanical engineering background is particularly relevant.
+- Direct experience in GMP API or other regulated drug-substance manufacturing, with a record of leading technical definition or design reviews for capital projects from feasibility through concept design or FEED.
+- Depth in API process equipment or facility engineering, with the ability to integrate process, mechanical, automation and controls, utilities and facility design. Installation, commissioning, qualification and validation shape engineering decisions.
+- Experience challenging engineering deliverables and explaining technical trade-offs to site teams and decision-makers. Clear written and spoken English.
+- Manufacturing operations background with technical projects involving equipment or facility design, modification or start-up.
+
+Who you'll work with
+Report to the FEED Lead, small dedicated team within API Capital Projects in Global Manufacturing & Supply. Close work with NNE, FEED Project Manager, site teams, Quality & Compliance, Project Controls, suppliers and external engineering partners. Bases in Bagsvaerd with regular meetings in Kalundborg, Hillerod and other Novo sites, occasional travel outside Denmark. Help build the FEED function: consistent engineering briefs, review criteria and handover practices across API projects.
