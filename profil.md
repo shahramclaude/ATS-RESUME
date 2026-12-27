@@ -341,3 +341,11 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Vedligeholdelsessystemer:** **SAP og IBM Maximo** kan navngives, ud over CMMS-kendskab.
 - **Kraftværk:** uændret — **ingen ansættelse på kraftværk eller kraftvarmeværk**, ingen dampturbiner i praksis, kedelerfaringen er praktisk arbejde på Biofos/Lynetten. Må ikke opgraderes uden ny, udtrykkelig bekræftelse.
 - Brugt i `output/Shahram_Ajloo_Orsted_SystemManager.docx` (27.12.2026).
+
+## Ejendomsdrift, sektorkendskab og aftenmøder, bekræftet 27.12.2026 (Boligkontoret Danmark, Driftschef, Holte)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Almene boliger og beboerdemokrati:** ingen erfaring. Har arbejdet med bestyrelser og udvalg i andre sammenhænge, men ikke i alment boligbyggeri. Skriv kendskabet som noget, der skal opbygges.
+- **Renoveringsprojekter:** har stået med **fagtilsyn og koordinering af entreprenører**, ikke den samlede tovholderrolle. Må ikke skrives som tovholder eller byggeleder.
+- **Budget og regnskab:** har ejet **både anlægsbudgetter og regnskabsopfølgning**.
+- **Praktik:** ca. 25-30 aftenmøder om året og egen bil til rådighed er accepteret og må nævnes.
+- Brugt i `output/Shahram_Ajloo_Boligkontoret_Driftschef.docx` (27.12.2026).
