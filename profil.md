@@ -390,3 +390,10 @@ Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en na
 - **Transformation:** har som hovedansvarlig ledet komplekse tværgående transformations-/forandringsopgaver med målbare resultater.
 - **Automotive:** ingen erfaring. Må ikke påstås; pharma og øvrig produktion bruges i stedet.
 - Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectManagerOperations.docx` (27.12.2026).
+
+## Facility & Technical Projects, bekræftet 27.12.2026 (Novo Nordisk, NPI & PE/DMN, Hillerød)
+Generelle bekræftelser uden arbejdsgiver og periode. Må ikke knyttes til en navngiven arbejdsgiver uden ny bekræftelse.
+- **Renovering og ombygning:** har stået som samlet tovholder/projektleder på renoverings- eller ombygningsprojekter (plan, budget og entreprenører), ud over fagtilsyn og koordinering. Udvider Boligkontoret-noten fra samme dag til generel erfaring; den jobspecifikke grænse dér står stadig for den sag.
+- **Levende produktion:** har planlagt og gennemført arbejde i levende produktion med nedlukningsvinduer, hvor driften skulle fortsætte eller vinduer overholdes.
+- **Områdeklargøring:** har klargjort produktionsområder/lokaler til nyt udstyr (forsyninger, eltilslutning, gulv, adgangsvej, afgrænsning) før installation.
+- Brugt i `output/Shahram_Ajloo_NovoNordisk_ProjectManagerFacility.docx` (27.12.2026).
