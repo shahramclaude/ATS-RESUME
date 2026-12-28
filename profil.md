@@ -535,3 +535,7 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **Tovholder generelt direkte:** samlet tovholder/projektleder på renoverings- og ombygningsprojekter generelt (plan, budget og entreprenører) jf. den generelle bekræftelse i profil.md; den jobspecifikke Boligkontoret-grænse (fagtilsyn alene) gjaldt kun den sag og nævnes ikke i denne ansøgning. Fagtilsyn skrives fortsat som fagtilsyn/koordinering uden samlet byggeledertitel.
 - **Beboerdemokrati åbent (båret over fra KAB landskabs-sagen samme dag):** ingen erfaring fra almene boliger/beboerdemokrati (grænsen i profil.md står); kendskabet opbygges i rollen og skrives åbent.
 - **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## COWI Renewable Energy — Senior Electrical Project Manager (Lyngby, req. 61793), bekræftet 28.12.2026
+- **Alle sektorområder direkte generelt:** elektrisk infrastruktur, power systems, transmission og distribution, industrielle anlæg, datacentre, hydrogen, PtX, energy storage og sol skrives som direkte generel erfaring på generelt niveau (datacentre direkte dokumenteret; højspændingsgrænserne i profil.md står: delprojektering af tracéer, ingen navngivne stationer, spændingsniveauer eller hele tracéer). **Vindmøller udelades** (grænsen i profil.md om vindmøller står urørt).
+- **Format/sprog:** engelsk brev + CV (opslagets sprog). Uddannelser kun i CV'et uden niveau-påstand (stående regel).
