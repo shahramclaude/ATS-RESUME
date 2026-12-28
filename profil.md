@@ -513,3 +513,9 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **Politisk/kommunal direkte generelt:** Biofos kommunejet forsyning med kommuner som ejere plus politiske beslutningsprocesser generelt; ingen ansættelse i en kommune påstås.
 - **Udbud/projektering/byggeledelse direkte generelt med EU-udbud åbent:** projekteringsledelse, fagtilsyn og koordinering af entreprenører samt udbudsmateriale skrevet selv som eget arbejde; offentlige EU-udbud står åbent som oplæringsområde, og samlet byggeleder-ansvar påstås ikke (grænsen i profil.md om fagtilsyn står).
 - **Format:** dansk brev + CV (standard). Uddannelser kun i CV'et uden niveau-påstand (stående regel fra HOFOR-sagerne).
+
+## VEKS — projektleder til transmissionsprojekt (overskudsvarme Kalundborg), bekræftet 28.12.2026
+- **Termisk direkte generelt:** kedler, damp og fjernvarme som direkte praktisk erfaring på generelt niveau (jf. masterens termisk-bekræftelse), varmeregulering som reguleret forsyningsvirkelighed fra Biofos-tiden; ingen ansættelse på kraftværk/kraftvarmeværk (grænserne i profil.md står), kedelanlæg ikke projekteret af egen hånd.
+- **Bestyrelsesniveau direkte generelt:** beslutningsgrundlag og rapportering på direktion/bestyrelsesniveau som dokumenteret arbejdsform generelt, uden formel sekretariatstitel eller organisation.
+- **Skala ærlig metode:** kompleksitet, styring og beslutningsprocesser direkte generelt; de dokumenterede projekter er væsentligt mindre i kroner end transmissionsledningen, og der påstås ingen milliardprojekter.
+- **Format:** dansk brev + CV uden alder/foto (standardformatet overholder opslagets krav). Uddannelser kun i CV'et uden niveau-påstand (stående regel).
