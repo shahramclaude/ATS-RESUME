@@ -1,0 +1,21 @@
+NOVO NORDISK — Implementation Lead, novoFMS (Monitoring & Control Solutions, Taastrup)
+Ansøgning senest 10. januar 2027, løbende gennemgang. Ca. 4 dage på stedet om ugen i Taastrup, begrænset rejse.
+Rapporterer til Product Manager Claus Veistrup; internationalt kerneteam op til 10 kolleger.
+
+ROLLEN
+- Global onboarding/indførelse af novoFMS på sites, der endnu ikke er på systemet: fra planlægning til idriftsættelse
+- novoFMS overvåger miljøparametre (temperatur, luftfugtighed, luftstrøm, tryk) i fryserer, lagre og produktion; data understøtter produktsikring og frigivelsesbeslutninger
+- Erstatte lokale ældre systemer med én global standard; klar RACI: hvad sites ejer lokalt vs centralt Product Team
+- Bygge/vedligeholde rulleplan for alle implementeringer; parallelle forløb, ressourcer prioriteres; bidrage til planlægning af opgraderinger og versioner
+- Følge milepæle, tidsplan og økonomiske mål; opdatere styregrupper/ledelsesgrupper skriftligt og mundtligt
+- Samle sites, IT-kolleger, eksterne udbydere og softwareleverandører; orkestrere global deployment-leverandør
+- Træne kolleger, dokumentere systemet, overdrage ejerskab til line of business; opfølgning efter implementering bekræfter realiseret værdi
+- Holde implementeringer i linje med kvalitetsstandarder og regulatoriske krav; IT-sikkerhed efter behov
+
+PROFIL
+- Bachelor eller tilsvarende (felt ikke krævet); mindst 4 års PM-erfaring, helst 4-5, gerne digital/IT-miljø
+- Forstå IT/OT-infrastruktur; tale med factory-IT-operatører, der ikke er PM'er af profession
+- Erfaring med agile arbejdsformer; stærk stakeholder management og klare aftaler
+- Erfaring med roadmaps og koordinering af flere parallelle implementeringer
+- Tværs af kulturer og tidszoner; flydende engelsk mundtligt og skriftligt
+- Useful: pharma/reguleret industri; basal GEP-/valideringsforståelse; teknisk uddannelse eller PM-certificering (PRINCE2)
