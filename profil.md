@@ -539,3 +539,7 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 ## COWI Renewable Energy — Senior Electrical Project Manager (Lyngby, req. 61793), bekræftet 28.12.2026
 - **Alle sektorområder direkte generelt:** elektrisk infrastruktur, power systems, transmission og distribution, industrielle anlæg, datacentre, hydrogen, PtX, energy storage og sol skrives som direkte generel erfaring på generelt niveau (datacentre direkte dokumenteret; højspændingsgrænserne i profil.md står: delprojektering af tracéer, ingen navngivne stationer, spændingsniveauer eller hele tracéer). **Vindmøller udelades** (grænsen i profil.md om vindmøller står urørt).
 - **Format/sprog:** engelsk brev + CV (opslagets sprog). Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## Novo Nordisk — Implementation Lead, novoFMS (Monitoring & Control Solutions, Taastrup), bekræftet 28.12.2026
+- **Validering direkte generelt:** GMP/GDP-levering og valideringsaktiviteter ud over IQ/OQ/PQ direkte generelt inkl. nul kritiske afvigelser ved overdragelse; formelt QA-ejerskab (godkendelser/CAPA) påstås fortsat ikke (grænsen i profil.md står).
+- **Format/sprog:** dansk brev + CV valgt af brugeren på trods af engelsk opslag (flydende engelsk skrives fortsat som dokumenteret kompetence). Uddannelser kun i CV'et uden niveau-påstand (stående regel).
