@@ -473,3 +473,12 @@ Generelle bekræftelser uden arbejdsgiver og periode, medmindre det dokumentered
 - **Uddannelse:** stillingens "relevante akademiske uddannelse" imødekommes uden niveau- eller ækvivalenspåstand i brevet; uddannelserne står i CV'et som de er (samme standing regel som ved Novo-sagerne).
 - **Titel/lokation:** opslagsuddrag uden titel, frist og lokation; ansøgningen adresseres generisk til TEKNIQ som ledelses- og direktionsunderstøttelse. Ingen titel, lokation eller frist må opfindes.
 - Brugt i `output/Shahram_Ajloo_TEKNIQ_Direktionsunderstoettelse.docx` (27.12.2026).
+
+## HOFOR Seniorprojektleder regn- og spildevand (Vand Projektudvikling København), bekræftet 27.12.2026
+Generelle bekræftelser til denne ansøgning; profil.md-bekræftelserne om regn-/spildevands-/skybrudsprojekter, VVM/miljøtilladelser, politiske beslutningsprocesser, rådgiverstyring (ABR 18) og styregrupper gælder fortsat generelt uden arbejdsgiverbinding.
+- **Uddannelse:** kandidat-/diplomniveau imødekommes uden niveau- eller ækvivalenspåstand i motivationsindledningen; uddannelserne står i CV'et som de er (standing rule, bekræftet til denne stilling).
+- **Erfaringens ærlige total:** 20+ års samlet projektledelse nævnes åbent med 4,5 års forsyningsdrift (Biofos/Lynetten, dokumenteret ansættelse) ved siden af — ingen påstand om 10+ år udelukkende i forsyningsprojekter.
+- **Tidlige faser:** skrives som direkte erfaring (kravspecifikation/tidlige tekniske definitioner, beslutningsgrundlag, myndigheds- og interessentprocesser før anlæg) — uden formel FEED-/Gate-titel eller organisationspåstand.
+- **Udbud:** grænsen står åbent i motivationsindledningen: offentlige EU-udbud efter forsyningsvirksomhedsdirektivet er et oplæringsområde; udbud/tilbud og aftalearbejde fra entreprenørsiden er dokumenteret.
+- **Format:** motiveret CV alene på dansk, intet foto, jf. opslaget. Frist 17. januar 2027.
+- Brugt i `output/Shahram_Ajloo_HOFOR_SeniorprojektlederRegnvand.docx` (27.12.2026).
