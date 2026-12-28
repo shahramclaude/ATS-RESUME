@@ -525,3 +525,8 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **Højspænding generelt med grænser:** MV/HV-stationer praktisk, højspændingsanlæg i anlægsprojekter, delprojektering af højspændingskabeltracéer og de generelle MV/HV-områder på generelt niveau; hele tracéet, navngivne stationer og spændingsniveauer påstås ikke (grænserne i profil.md:131 står).
 - **Maskinmester-sporet:** opslaget lister maskinmester som adgang; dokumentet skriver elautoriseret maskinmester (LV/MV/HV) og aldrig "autoriseret elinstallatør" (stående grænse, masteren).
 - **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## KAB — projektleder landskabs- og anlægsprojekter (Område for Byggeri), bekræftet 28.12.2026
+- **Beboerdemokrati åbent:** ingen erfaring fra almene boliger/beboerdemokrati (grænsen i profil.md om almene boliger står); kendskabet opbygges i rollen og skrives åbent i brevet. Formidling til beslutningstagere, bestyrelser og udvalg i andre sammenhænge er dokumenteret og bæres frem.
+- **Landskab via terræn direkte generelt:** landskabsarbejder og landskabsbearbejdning skrives via terræn, blå-grønne løsninger og skybrudsvand på terræn på generelt niveau ved siden af LAR og klimatilpasning (COWI-bekræftelsen om terræn/blå-grønne løsninger gælder generelt).
+- **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
