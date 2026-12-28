@@ -519,3 +519,9 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **Bestyrelsesniveau direkte generelt:** beslutningsgrundlag og rapportering på direktion/bestyrelsesniveau som dokumenteret arbejdsform generelt, uden formel sekretariatstitel eller organisation.
 - **Skala ærlig metode:** kompleksitet, styring og beslutningsprocesser direkte generelt; de dokumenterede projekter er væsentligt mindre i kroner end transmissionsledningen, og der påstås ingen milliardprojekter.
 - **Format:** dansk brev + CV uden alder/foto (standardformatet overholder opslagets krav). Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## Bravida — projektleder til el-infrastruktur, El-Infrastruktur Øst (Brøndby), bekræftet 28.12.2026
+- **Ledelse på pladsen direkte generelt:** ledelse af egne elektrikere og montører på skiftende byggepladser som daglig praksis generelt; formænd skrives som den daglige ledelse på pladsen, som projektlederen arbejder sammen med (formandstitel påstås ikke som egen titel).
+- **Højspænding generelt med grænser:** MV/HV-stationer praktisk, højspændingsanlæg i anlægsprojekter, delprojektering af højspændingskabeltracéer og de generelle MV/HV-områder på generelt niveau; hele tracéet, navngivne stationer og spændingsniveauer påstås ikke (grænserne i profil.md:131 står).
+- **Maskinmester-sporet:** opslaget lister maskinmester som adgang; dokumentet skriver elautoriseret maskinmester (LV/MV/HV) og aldrig "autoriseret elinstallatør" (stående grænse, masteren).
+- **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
