@@ -507,3 +507,9 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **Portefølje:** porteføljestyring skrives direkte generelt (37-projekters portefølje i én samlet plan, selvbyggede kapacitetsmodeller Excel/Python, Monte Carlo).
 - **Kultur/arbejdsmiljø:** trivsels- og kulturinitiativer designet og drevet selv skrives direkte generelt ved siden af dokumenteret APV-/sikkerhedsarbejde.
 - Brugt i `output/Shahram_Ajloo_HOFOR_ProjektchefPortefolje.docx` (28.12.2026).
+
+## Hvidovre Kommune — projektleder energi- og klimaprojekter ved ejendomsområdet, bekræftet 28.12.2026
+- **Alle energiområder direkte generelt:** brugeren bekræfter erfaring i alle energiområder, herunder energidata og forbrugsopfølgning i EMS-systemer af Ento-typen, energimærker og energirenoveringer samt bygningsdrift — beskrevet på generelt niveau uden navngivet systemansættelse eller konkrete projekter.
+- **Politisk/kommunal direkte generelt:** Biofos kommunejet forsyning med kommuner som ejere plus politiske beslutningsprocesser generelt; ingen ansættelse i en kommune påstås.
+- **Udbud/projektering/byggeledelse direkte generelt med EU-udbud åbent:** projekteringsledelse, fagtilsyn og koordinering af entreprenører samt udbudsmateriale skrevet selv som eget arbejde; offentlige EU-udbud står åbent som oplæringsområde, og samlet byggeleder-ansvar påstås ikke (grænsen i profil.md om fagtilsyn står).
+- **Format:** dansk brev + CV (standard). Uddannelser kun i CV'et uden niveau-påstand (stående regel fra HOFOR-sagerne).
