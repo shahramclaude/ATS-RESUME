@@ -490,3 +490,12 @@ Generelle bekræftelser til denne ansøgning uden arbejdsgiver- eller projektbin
 - **Kontor:** ingen basispåstand (kontor efter aftale); kun base Måløv i CV'et.
 - **Format:** motiveret CV alene i sædvanlig stil efter brugerønske ("Lav samme stil som du plejer"), intet foto; opslaget siger blot CV og motivation til samtalen.
 - Brugt i `output/Shahram_Ajloo_COWI_SpecialistProjektlederVand.docx` (28.12.2026).
+
+## Artelia Projektleder klimatilpasning og spildevand (Afløb & Klima, København), bekræftet 28.12.2026
+Generelle bekræftelser til denne ansøgning uden arbejdsgiver- eller projektbinding og uden opfundne tal.
+- **Opgaveområder:** alle områder i opslaget skrives som direkte erfaring på generelt niveau, herunder separering, bassinprojekter, LAR-løsninger og renovering af afløbssystemer (COWI-bekræftelsen af bassiner/pumpestationer gælder fortsat generelt).
+- **Globalt setup:** har styret opgaver til eksterne/offshore enheder generelt (opgavetildeling, deadlines og kvalitetstjek); ingen påstand om Filippinerne-enheden konkret eller navngivne enheder. Ledet teams på tværs af lande/lokationer og engelsk i internationale fora er dokumenteret i profil.md.
+- **Kontor:** ingen basispåstand (kontor efter aftale); kun base Måløv og København som arbejdsområde i brevet.
+- **Format:** dansk ansøgningsbrev + CV (standard ved opslag uden formatkrav), jf. brugerens valg 28.12.2026.
+- Stående grænser: FIDIC ingen erfaring (må ikke påstås); konkrete renseprocesopgaver fra masteren påstås ikke enkeltvis udført; CAD skrives forsigtigt (AutoCAD delvis fra el-/maskinteknisk design, master).
+- Brugt i `output/Shahram_Ajloo_Artelia_ProjektlederKlimatilpasningSpildevand.docx` (28.12.2026).
