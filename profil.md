@@ -499,3 +499,11 @@ Generelle bekræftelser til denne ansøgning uden arbejdsgiver- eller projektbin
 - **Format:** dansk ansøgningsbrev + CV (standard ved opslag uden formatkrav), jf. brugerens valg 28.12.2026.
 - Stående grænser: FIDIC ingen erfaring (må ikke påstås); konkrete renseprocesopgaver fra masteren påstås ikke enkeltvis udført; CAD skrives forsigtigt (AutoCAD delvis fra el-/maskinteknisk design, master).
 - Brugt i `output/Shahram_Ajloo_Artelia_ProjektlederKlimatilpasningSpildevand.docx` (28.12.2026).
+
+## HOFOR Projektchef regn- og spildevandsportefølje (Vand Projektudvikling Omegn), bekræftet 28.12.2026
+Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (uddannelser kun i CV'et uden niveau-påstand, format motiveret CV alene på dansk uden foto) gælder fortsat.
+- **Forsyningserfaring:** 10+ års erfaring med forsyningsprojekter bredt regnet (Biofos-drift 4,5 år dokumenteret + direkte regn-/spildevandserfaring generelt + anlægsprojekter i forsyningslignende infrastruktur), skrevet på generelt niveau med den ærlige sammensætning synlig. Ingen påstand om 10 års ansættelse i forsyning.
+- **Ledelse gennem andre:** ledelse og udvikling af projektledere samt faglig sparring om økonomiske og kontraktuelle forhold skrives som direkte generel erfaring uden arbejdsgiverbinding (grundlag: profil.md ledelse/udvikling af projektledere, coachingområdet generelt).
+- **Portefølje:** porteføljestyring skrives direkte generelt (37-projekters portefølje i én samlet plan, selvbyggede kapacitetsmodeller Excel/Python, Monte Carlo).
+- **Kultur/arbejdsmiljø:** trivsels- og kulturinitiativer designet og drevet selv skrives direkte generelt ved siden af dokumenteret APV-/sikkerhedsarbejde.
+- Brugt i `output/Shahram_Ajloo_HOFOR_ProjektchefPortefolje.docx` (28.12.2026).
