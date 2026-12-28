@@ -482,3 +482,11 @@ Generelle bekræftelser til denne ansøgning; profil.md-bekræftelserne om regn-
 - **Udbud:** grænsen står åbent i motivationsindledningen: offentlige EU-udbud efter forsyningsvirksomhedsdirektivet er et oplæringsområde; udbud/tilbud og aftalearbejde fra entreprenørsiden er dokumenteret.
 - **Format:** motiveret CV alene på dansk, intet foto, jf. opslaget. Frist 17. januar 2027.
 - Brugt i `output/Shahram_Ajloo_HOFOR_SeniorprojektlederRegnvand.docx` (27.12.2026).
+
+## COWI Specialist/projektleder vand og klimatilpasning (req. 61323), bekræftet 28.12.2026
+Generelle bekræftelser til denne ansøgning uden arbejdsgiver- eller projektbinding og uden opfundne tal.
+- **Rolle:** projektleder primært med specialistgrund i spildevand, pumper og renseanlæg.
+- **Områder:** brugeren bekræfter "Alle områder og kompetencer" i opslaget, herunder afløb/klima/spildevand, grundvand og terrænnært grundvand, blå-grønne løsninger og skybrudsvand på terræn, renovering og projektering af bygværker, bassiner og pumpestationer, skybrudstunneller og store infrastrukturprojekter samt miljøkonsekvensvurderinger — beskrevet på generelt niveau. Stående grænser gælder fortsat: konkrete renseprocesopgaver fra masteren (titrering, kemikaliedosering, nitrifikation mv.) påstås ikke enkeltvis udført; FIDIC ingen erfaring. Grundlaget for pumpestationer/projektering er profil.md (maskinprojektering af pumper/rør/ventiler/blæsere, byggeledelse/fagtilsyn, renseanlæg/pumpestationer/slam/biogas fra drift og projekter generelt, udbudsmateriale selv skrevet) plus dokumenteret Biofos/Lynetten-drift.
+- **Kontor:** ingen basispåstand (kontor efter aftale); kun base Måløv i CV'et.
+- **Format:** motiveret CV alene i sædvanlig stil efter brugerønske ("Lav samme stil som du plejer"), intet foto; opslaget siger blot CV og motivation til samtalen.
+- Brugt i `output/Shahram_Ajloo_COWI_SpecialistProjektlederVand.docx` (28.12.2026).
