@@ -530,3 +530,8 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **Beboerdemokrati åbent:** ingen erfaring fra almene boliger/beboerdemokrati (grænsen i profil.md om almene boliger står); kendskabet opbygges i rollen og skrives åbent i brevet. Formidling til beslutningstagere, bestyrelser og udvalg i andre sammenhænge er dokumenteret og bæres frem.
 - **Landskab via terræn direkte generelt:** landskabsarbejder og landskabsbearbejdning skrives via terræn, blå-grønne løsninger og skybrudsvand på terræn på generelt niveau ved siden af LAR og klimatilpasning (COWI-bekræftelsen om terræn/blå-grønne løsninger gælder generelt).
 - **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## KAB — seniorbyggeprojektleder til større helhedsplaner (Område for Byggeri), bekræftet 28.12.2026
+- **Tovholder generelt direkte:** samlet tovholder/projektleder på renoverings- og ombygningsprojekter generelt (plan, budget og entreprenører) jf. den generelle bekræftelse i profil.md; den jobspecifikke Boligkontoret-grænse (fagtilsyn alene) gjaldt kun den sag og nævnes ikke i denne ansøgning. Fagtilsyn skrives fortsat som fagtilsyn/koordinering uden samlet byggeledertitel.
+- **Beboerdemokrati åbent (båret over fra KAB landskabs-sagen samme dag):** ingen erfaring fra almene boliger/beboerdemokrati (grænsen i profil.md står); kendskabet opbygges i rollen og skrives åbent.
+- **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
