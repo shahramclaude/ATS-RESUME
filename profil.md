@@ -549,3 +549,10 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 - **S&OP/SCM står:** S&OP/S&OE/demand planning og supply chain/logistik direkte generelt som tidligere bekræftet; ekstern produktion/CMO påstås fortsat ikke (grænsen i profil.md står).
 - **Tilstedeværelse standard:** base Måløv i CV'et, Vestsjælland som arbejdsområde; daglig fysisk tilstedeværelse skrives som vilkår, rollen kræver, uden pendlings- eller flyttepåstande.
 - **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## Novafos — teamleder til OT/SRO (IT & Automation, Birkerød), bekræftet 28.12.2026
+- **PLC/SRO/SCADA ført videre generelt (fra #467, 29.11.2026, nu bekræftet generelt):** PLC er alt undtagen kodeskrivning (valg, projektering, drift, fejlfinding og ledelse af opgaverne); SRO/SCADA fra drift og fejlfinding til opbygning og idriftsættelse. PLC-programmering påstås fortsat ikke og skrives som den ene del, der ikke er. Ledelse af håndværkere, lærlinge, specialister, ingeniører og en teamleder føres videre generelt; de 25 specialister hos Novo var faglig ledelse, ikke personaleansvar (grænsen står).
+- **IT/OT-afgrænsning:** OT-siden direkte generelt (SCADA/SRO, OT-segmentering, fiber og feltnet, praktisk PSIS og IT/OT); enterprise-IT skrives som samarbejdsflade med EL/IT/Digitalisering, ikke som specialpåstand — grænsen i profil.md om enterprise LAN/WLAN på specialniveau står. NIS2 og OT-synlighed spejles som arbejdets ramme, uden påstand om konkrete Novafos-systemer.
+- **Pendling ført videre:** kørekort B med bil til rådighed (dokumenteret), Måløv til Birkerød ca. 20 km dagligt i bil. Måløv/Ballerup er en af Novafos' ni ejerkommuner (kontekst).
+- **Skala ærligt:** 16 vandværker, 18 renseanlæg og 1300+ pumpestationer er større end Biofos; anlægskendskabet opbygges gennem teamet i rollen.
+- **Format:** frisk dansk brev + CV efter standarden (genopslået rolle, frist 03.01.2027); ikke genbrug af #467-dokumentet. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
