@@ -543,3 +543,9 @@ Generelle bekræftelser til denne ansøgning; de tidligere HOFOR-bekræftelser (
 ## Novo Nordisk — Implementation Lead, novoFMS (Monitoring & Control Solutions, Taastrup), bekræftet 28.12.2026
 - **Validering direkte generelt:** GMP/GDP-levering og valideringsaktiviteter ud over IQ/OQ/PQ direkte generelt inkl. nul kritiske afvigelser ved overdragelse; formelt QA-ejerskab (godkendelser/CAPA) påstås fortsat ikke (grænsen i profil.md står).
 - **Format/sprog:** dansk brev + CV valgt af brugeren på trods af engelsk opslag (flydende engelsk skrives fortsat som dokumenteret kompetence). Uddannelser kun i CV'et uden niveau-påstand (stående regel).
+
+## General Manager Danmark (via KAR+CO, anonym virksomhed, Vestsjælland), bekræftet 28.12.2026
+- **P&L/forretning direkte generelt:** fuldt P&L-ansvar og virksomhedsledelse direkte generelt; springet til samlet dansk forretning er organisationens størrelse (ca. 80 medarbejdere), ikke ansvarstypen. Dokumenterede teamstørrelser står som de er; ingen 80-mands-påstand.
+- **S&OP/SCM står:** S&OP/S&OE/demand planning og supply chain/logistik direkte generelt som tidligere bekræftet; ekstern produktion/CMO påstås fortsat ikke (grænsen i profil.md står).
+- **Tilstedeværelse standard:** base Måløv i CV'et, Vestsjælland som arbejdsområde; daglig fysisk tilstedeværelse skrives som vilkår, rollen kræver, uden pendlings- eller flyttepåstande.
+- **Format:** dansk brev + CV. Uddannelser kun i CV'et uden niveau-påstand (stående regel).
